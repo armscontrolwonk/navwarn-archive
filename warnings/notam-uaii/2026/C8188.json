@@ -1,0 +1,94 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-01T01:00:00Z",
+ "extra": {
+  "fir": "UAII",
+  "kind": "drone",
+  "location": "UAII",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.8,
+   "lon": 71.4167,
+   "radius_nm": 6
+  },
+  "qcode": "QWULW",
+  "queried_fir": "UAII",
+  "shape": "polygon",
+  "starts_at": "2026-11-30T19:00:00Z",
+  "upper": "7000FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-11-29T20:39:30Z",
+ "id": "notam-uaii/2026/C8188",
+ "issued_at": "2026-11-29T13:12:00Z",
+ "last_seen": "2026-11-29T20:39:30Z",
+ "number": "C8188",
+ "positions": [
+  [
+   42.79083,
+   71.30194
+  ],
+  [
+   42.76806,
+   71.34528
+  ],
+  [
+   42.76222,
+   71.36917
+  ],
+  [
+   42.79861,
+   71.38139
+  ],
+  [
+   42.79528,
+   71.42889
+  ],
+  [
+   42.78583,
+   71.46806
+  ],
+  [
+   42.78833,
+   71.46833
+  ],
+  [
+   42.79528,
+   71.46833
+  ],
+  [
+   42.79528,
+   71.49917
+  ],
+  [
+   42.79167,
+   71.505
+  ],
+  [
+   42.80861,
+   71.54028
+  ],
+  [
+   42.84972,
+   71.52139
+  ],
+  [
+   42.79083,
+   71.30194
+  ]
+ ],
+ "series": "notam-uaii",
+ "source": {
+  "fetched_at": "2026-11-29T20:42:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE",
+ "text": "C8188/26 NOTAMN\nQ) UAII/QWULW/IV/BO /W /000/070/4248N07125E006\nA) UAII B) 2611301900 C) 2612010100\nE) UNMANNED ACFT WILL TAKE PLACE\nAREA BOUNDED BY:\n424727N 0711807E - 424605N 0712043E - 424544N 0712209E - 424755N \n0712253E - 424743N 0712544E - 424709N 0712805E - 424718N 0712806E - \n424743N 0712806E - 424743N 0712957E - 424730N 0713018E - 424831N \n0713225E - 425059N 0713117E - 424727N 0711807E\nF) GND G) 7000FT AMSL",
+ "year": 2026
+}
