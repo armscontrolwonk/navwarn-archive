@@ -1,0 +1,82 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-06T17:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 49.49306,
+    "lon": 43.81861,
+    "radius_nm": 1.08
+   },
+   {
+    "lat": 49.45361,
+    "lon": 43.81806,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 49.6167,
+   "lon": 43.55,
+   "radius_nm": 17
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "01-06 0600-1700",
+  "starts_at": "2026-12-01T06:00:00Z",
+  "upper": "880M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-11-29T07:38:21Z",
+ "id": "notam-urrv/2026/N1307",
+ "issued_at": "2026-11-29T06:05:00Z",
+ "last_seen": "2026-11-29T07:38:21Z",
+ "number": "N1307",
+ "positions": [
+  [
+   49.51944,
+   43.96278
+  ],
+  [
+   49.84611,
+   43.30222
+  ],
+  [
+   49.3875,
+   43.58667
+  ],
+  [
+   49.38861,
+   43.80556
+  ],
+  [
+   49.51944,
+   43.96278
+  ],
+  [
+   49.49306,
+   43.81861
+  ],
+  [
+   49.45361,
+   43.81806
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-11-29T07:40:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N1307/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/030/4937N04333E017\nA)URRV B)2612010600 C)2612061700\nD)01-06 0600-1700\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 493110N0435746E-495046N0431808E-492315N0433512E-\n         492319N0434820E-493110N0435746E\n   440M AMSL-880M AMSL.\n2. WI CIRCLE RADIUS 2KM CENTRE 492935N0434907E\n   GND-880M AMSL.\n3. WI CIRCLE RADIUS 2KM CENTRE 492713N0434905E\n   GND-880M AMSL.\nF)GND  G)880M AMSL",
+ "year": 2026
+}
