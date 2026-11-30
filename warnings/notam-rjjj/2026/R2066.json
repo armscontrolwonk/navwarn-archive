@@ -1,0 +1,47 @@
+{
+ "cancels": [
+  "notam-rjjj/2026/R2061"
+ ],
+ "expires_at": "2026-11-30T11:57:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "aip",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 31.6,
+   "lon": 130.65,
+   "radius_nm": 120
+  },
+  "qcode": "QWWXX",
+  "queried_fir": "RJJJ",
+  "starts_at": "2026-11-30T06:05:00Z",
+  "upper": "FL060",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-rjjj/2026/R2066",
+ "issued_at": "2026-11-30T06:05:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "R2066",
+ "positions": [
+  [
+   31.5925,
+   130.65667
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "VOLCANIC ACTIVITY INFO",
+ "text": "R2066/26 NOTAMR R2061/26\nQ)RJJJ/QWWXX/IV/NBO/W/000/060/3136N13039E120\nA)RJJJ B)2611300605 C)2611301157\nE)VOLCANIC ACTIVITY INFO\nSAKURAJIMA(AIRA CALDERA)(KAGOSHIMA-SHI)\nPSN/313533N1303924E(REF AIP ENR5.3)\nVA CLD OBS AT 0520\nWI N3134 E13040 - N3137 E13039 - N3139 E13052 - N3136 E13053 -\nN3134 E13040 SFC/FL060\nF)SFC G)FL060",
+ "year": 2026
+}

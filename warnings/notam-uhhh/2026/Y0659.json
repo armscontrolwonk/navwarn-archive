@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-03T05:00:00Z",
+ "extra": {
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.3333,
+   "lon": 131.9667,
+   "radius_nm": 14
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "02 03 0000-0500",
+  "shape": "polygon",
+  "starts_at": "2026-12-02T00:00:00Z",
+  "upper": "6000M AMSL",
+  "upper_fl": 200
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-uhhh/2026/Y0659",
+ "issued_at": "2026-11-30T05:41:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "Y0659",
+ "positions": [
+  [
+   42.4,
+   132.25
+  ],
+  [
+   42.25,
+   132.25
+  ],
+  [
+   42.25,
+   131.68333
+  ],
+  [
+   42.30833,
+   131.68333
+  ],
+  [
+   42.4,
+   132.25
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO DANGER AREA ACT:",
+ "text": "Y0659/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/200/4220N13158E014\nA)UHHH B)2612020000 C)2612030500\nD)02 03 0000-0500\nE)TEMPO DANGER AREA ACT:\n422400N1321500E-421500N1321500E-421500N1314100E-\n421830N1314100E-422400N1321500E.\nF)GND  G)6000M AMSL",
+ "year": 2026
+}

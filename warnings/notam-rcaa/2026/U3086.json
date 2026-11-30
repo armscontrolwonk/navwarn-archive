@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 22.7833,
+   "lon": 121.35,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T16:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-rcaa/2026/U3086",
+ "issued_at": "2026-11-30T02:16:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "U3086",
+ "positions": [
+  [
+   22.79778,
+   121.36722
+  ],
+  [
+   22.73139,
+   121.38667
+  ],
+  [
+   22.7325,
+   121.3575
+  ],
+  [
+   22.83139,
+   121.32722
+  ],
+  [
+   22.79778,
+   121.36722
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3086/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/080/2247N12121E004\nA) RCAA\nB) 2612031600 C) 2701311600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261104002203\n2.LCA:DONGHE TOWNSHIP, TAITUNG COUNTY\n3.COOR TEL:0935-486490, 0922-383451\n4.AREA AS FLW:\n224752N 1212202E\n224353N 1212312E\n224357N 1212127E\n224953N 1211938E\n224752N 1212202E\nF) SFC G) 8000FT AMSL",
+ "year": 2026
+}

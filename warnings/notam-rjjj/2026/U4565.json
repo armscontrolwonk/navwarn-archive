@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T14:59:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.8333,
+   "lon": 138.0667,
+   "radius_nm": 5
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "1500/1459",
+  "shape": "polygon",
+  "starts_at": "2026-11-30T15:00:00Z",
+  "upper": "11812FT AMSL",
+  "upper_fl": 119
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-rjjj/2026/U4565",
+ "issued_at": "2026-11-30T06:02:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "U4565",
+ "positions": [
+  [
+   35.80556,
+   138.12694
+  ],
+  [
+   35.85389,
+   137.99111
+  ],
+  [
+   35.81056,
+   137.99
+  ],
+  [
+   35.81056,
+   137.99833
+  ],
+  [
+   35.85333,
+   137.99861
+  ],
+  [
+   35.85389,
+   137.99111
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4565/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/119/3550N13804E005\nA)RJJJ B)2611301500 C)2701201459\nD)1500/1459\nE)UNMANNED ACFT:\n(1)AREA: RADIUS 961M CENTER 354820N1380737E \n(2)AREA: BOUNDED BY FLW POINTS\n355114N1375928E - 354838N1375924E - 354838N1375954E - 355112N1375955E\n- 355114N1375928E \n(INA-SHI IN NAGANO)\nWT: 0.3 KG\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)11812FT AMSL",
+ "year": 2026
+}

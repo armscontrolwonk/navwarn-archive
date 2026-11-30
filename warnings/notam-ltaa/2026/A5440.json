@@ -1,0 +1,49 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-01T09:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "20000FT AMSL",
+  "lower_fl": 200,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.0833,
+   "lon": 36.35,
+   "radius_nm": 84
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "starts_at": "2026-12-01T07:00:00Z",
+  "upper": "22000FT AMSL",
+  "upper_fl": 220
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-ltaa/2026/A5440",
+ "issued_at": "2026-11-30T07:36:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "A5440",
+ "positions": [
+  [
+   36.82833,
+   35.63917
+  ],
+  [
+   39.32306,
+   37.08722
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FLIGHT WILL TAKE PLACE WI ADANA MILITARY TMA",
+ "text": "A5440/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /200/220/3805N03621E084\nA) LTAA B) 2612010700 C) 2612010900\nE) TEST FLIGHT WILL TAKE PLACE WI ADANA MILITARY TMA\nROUTE: 364942N0353821E 391923N0370514E 3NM EITHER SIDE OF A LINE\nF) 20000FT AMSL G) 22000FT AMSL",
+ "year": 2026
+}

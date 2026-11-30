@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T11:30:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "firing",
+  "location": "VABF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 20.55,
+   "lon": 72.5667,
+   "radius_nm": 10
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "VABF",
+  "schedule": "07 14 18 21 24 28 31 0230-1130",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T02:30:00Z",
+  "upper": "5000FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-vabf/2026/A1954",
+ "issued_at": "2026-11-30T06:23:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "A1954",
+ "positions": [
+  [
+   20.43333,
+   72.45
+  ],
+  [
+   20.43333,
+   72.66666
+  ],
+  [
+   20.66639,
+   72.66639
+  ],
+  [
+   20.66666,
+   72.45
+  ],
+  [
+   20.43333,
+   72.45
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AERIAL FIRING PRACTICE BY INDIAN COAST GUARD",
+ "text": "A1954/26 NOTAMN\nQ) VABF/QWMLW/IV/NBO/W/000/050/2033N07234E010\nA) VABF B) 2612070230 C) 2612311130\nD) 07 14 18 21 24 28 31 0230-1130\nE) AERIAL FIRING PRACTICE BY INDIAN COAST GUARD\n   ACFT WILL BE CARRIED OUT WI THE AREA BOUNDED\n   BY CO-ORDINATES AS PER WGS 84 SYSTEM:\n   202559.99N 0722659.99E- 202559.98N 0723959.97E-\n   203959.00N 0723959.00E- 203959.97N 0722659.99E-\n   202559.99N 0722659.99E\nF) GND G) 5000FT AMSL",
+ "year": 2026
+}

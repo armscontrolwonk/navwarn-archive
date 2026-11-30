@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2026-11-30T10:30:00Z",
+ "extra": {
+  "fir": "UNKL",
+  "kind": "restricted",
+  "location": "UNKL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 53.65,
+   "lon": 91.15,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNKL",
+  "shape": "polygon",
+  "starts_at": "2026-11-30T07:30:00Z",
+  "upper": "500M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-unkl/2026/L5915",
+ "issued_at": "2026-11-30T04:05:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "L5915",
+ "positions": [
+  [
+   53.58333,
+   91.21667
+  ],
+  [
+   53.66667,
+   91.3
+  ],
+  [
+   53.7,
+   91.18333
+  ],
+  [
+   53.66667,
+   91.16667
+  ],
+  [
+   53.68333,
+   91.08333
+  ],
+  [
+   53.61667,
+   91.0
+  ],
+  [
+   53.55,
+   91.18333
+  ],
+  [
+   53.58333,
+   91.21667
+  ]
+ ],
+ "series": "notam-unkl",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "L5915/26 NOTAMN\nQ)UNKL/QRTCA/IV/BO/W/000/020/5339N09109E006\nA)UNKL B)2611300730 C)2611301030\nE)AIRSPACE CLSD WI AREA:\n533500N0911300E-534000N0911800E-534200N0911100E-534000N0911000E-\n534100N0910500E-533700N0910000E-533300N0911100E-533500N0911300E.\nF)GND  G)500M AMSL",
+ "year": 2026
+}

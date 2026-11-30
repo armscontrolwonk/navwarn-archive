@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T08:36:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.0,
+   "lon": 140.35,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2221/0836",
+  "shape": "polygon",
+  "starts_at": "2026-12-24T22:21:00Z",
+  "upper": "1319FT AMSL",
+  "upper_fl": 14
+ },
+ "first_seen": "2026-11-30T08:36:48Z",
+ "id": "notam-rjjj/2026/U4555",
+ "issued_at": "2026-11-30T01:22:00Z",
+ "last_seen": "2026-11-30T08:36:48Z",
+ "number": "U4555",
+ "positions": [
+  [
+   36.00056,
+   140.35333
+  ],
+  [
+   35.99917,
+   140.35278
+  ],
+  [
+   35.99806,
+   140.35722
+  ],
+  [
+   35.99972,
+   140.35778
+  ],
+  [
+   36.00056,
+   140.35333
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-11-30T08:39:41Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4555/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/014/3600N14021E001\nA)RJJJ B)2612242221 C)2701200836\nD)2221/0836\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n360002N1402112E - 355957N1402110E - 355953N1402126E - 355959N1402128E\n- 360002N1402112E \n(INASHIKI-SHI, INASHIKI-GUN IN IBARAKI)\nWT: 15KG\nFLT TIME: HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)1319FT AMSL",
+ "year": 2026
+}
