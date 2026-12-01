@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T13:30:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 54.67222,
+    "lon": 39.96944,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 54.6667,
+   "lon": 39.9667,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "schedule": "02 1000-1330, 03-05 0700-1330",
+  "starts_at": "2026-12-02T10:00:00Z",
+  "upper": "500M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-uuwv/2026/H4876",
+ "issued_at": "2026-11-30T13:26:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "H4876",
+ "positions": [
+  [
+   54.67222,
+   39.96944
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 544020N0395810E.",
+ "text": "H4876/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/020/5440N03958E002\nA)UUWV B)2612021000 C)2612051330\nD)02 1000-1330, 03-05 0700-1330\nE)AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 544020N0395810E.\nF)SFC  G)500M AMSL",
+ "year": 2026
+}

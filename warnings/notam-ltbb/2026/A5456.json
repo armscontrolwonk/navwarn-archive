@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T16:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "firing",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.4667,
+   "lon": 26.1333,
+   "radius_nm": 13
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTBB",
+  "schedule": "DAILY 0400-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T04:00:00Z",
+  "upper": "51000FT AMSL",
+  "upper_fl": 510
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-ltbb/2026/A5456",
+ "issued_at": "2026-11-30T13:09:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "A5456",
+ "positions": [
+  [
+   40.3175,
+   26.21778
+  ],
+  [
+   40.3175,
+   25.96611
+  ],
+  [
+   40.61556,
+   25.96611
+  ],
+  [
+   40.61556,
+   26.08222
+  ],
+  [
+   40.59583,
+   26.33333
+  ],
+  [
+   40.36667,
+   26.33333
+  ],
+  [
+   40.3175,
+   26.21778
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE.",
+ "text": "A5456/26 NOTAMN\nQ) LTBB/QWMLW/IV/BO /W /000/510/4028N02608E013\nA) LTBB B) 2612030400 C) 2612051600\nD) DAILY 0400-1600\nE) GUN FIRING WILL TAKE PLACE.\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA(LTTSA-27R): 401903N0261304E 401903N0255758E 403656N0255758E \n403656N0260456E  403545N0262000E 402200N0262000E 401903N0261304E\nF) SFC G) 51000FT AMSL",
+ "year": 2026
+}

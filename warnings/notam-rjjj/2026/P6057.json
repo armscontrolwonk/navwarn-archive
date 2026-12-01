@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "exercise",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.8333,
+   "lon": 125.6167,
+   "radius_nm": 32
+  },
+  "qcode": "QWELW",
+  "queried_fir": "RJJJ",
+  "schedule": "2300/0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T23:00:00Z",
+  "upper": "6000FT AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-rjjj/2026/P6057",
+ "issued_at": "2026-11-30T13:08:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "P6057",
+ "positions": [
+  [
+   26.0,
+   125.08333
+  ],
+  [
+   26.0,
+   126.16667
+  ],
+  [
+   25.66667,
+   126.16667
+  ],
+  [
+   25.66667,
+   125.08333
+  ],
+  [
+   26.0,
+   125.08333
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "SAR TRNG:",
+ "text": "P6057/26 NOTAMN\nQ)RJJJ/QWELW/IV/BO/W/000/060/2550N12537E032\nA)RJJJ B)2612072300 C)2612110800\nD)2300/0800\nE)SAR TRNG:\nAREA: BOUNDED BY FLW POINTS\n260000N1250500E - 260000N1261000E - 254000N1261000E -\n254000N1250500E - 260000N1250500E\n(THE-HIGH-SEAS)\nACFT: H60 X 1,H25B X 1\nWX COND: VMC ONLY\nRMK: (1)DROPPING MARINE LOCATION MARKER X 3,SEA MARKER X 3\n(2)SOURCE/JSDF-A(ROAH)\nNAHA RESCUE TEL 098-857-1191(EXTENSION:3805)\nF)SFC G)6000FT AMSL",
+ "year": 2026
+}

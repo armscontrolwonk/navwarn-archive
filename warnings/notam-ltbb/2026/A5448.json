@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-28T16:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "exercise",
+  "location": "LTBB",
+  "lower": "14000FT AMSL",
+  "lower_fl": 140,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.9,
+   "lon": 27.5833,
+   "radius_nm": 16
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTBB",
+  "schedule": "0600-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-01T06:00:00Z",
+  "upper": "18000FT AMSL",
+  "upper_fl": 180
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-ltbb/2026/A5448",
+ "issued_at": "2026-11-30T11:35:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "A5448",
+ "positions": [
+  [
+   37.01667,
+   27.33333
+  ],
+  [
+   36.68333,
+   27.71667
+  ],
+  [
+   36.75,
+   27.78333
+  ],
+  [
+   37.11667,
+   27.43333
+  ],
+  [
+   37.01667,
+   27.33333
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "EXERCISE WILL TAKE PLACE WI MILAS TMA:",
+ "text": "A5448/26 NOTAMN\nQ) LTBB/QWELW/IV/BO /W /140/180/3654N02735E016\nA) LTBB B) 2612010600 C) 2702281600\nD) 0600-1600\nE) EXERCISE WILL TAKE PLACE WI MILAS TMA:\n370100N0272000E 364100N0274300E 364500N0274700E \n370700N0272600E 370100N0272000E\nF) 14000FT AMSL G) 18000FT AMSL",
+ "year": 2026
+}

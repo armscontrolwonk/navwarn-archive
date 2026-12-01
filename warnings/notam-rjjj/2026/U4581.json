@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-04T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 39.85,
+   "lon": 141.0167,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/0700",
+  "shape": "polygon",
+  "starts_at": "2026-12-01T22:00:00Z",
+  "upper": "6989FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-rjjj/2026/U4581",
+ "issued_at": "2026-12-01T01:15:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "U4581",
+ "positions": [
+  [
+   39.84778,
+   140.97528
+  ],
+  [
+   39.87278,
+   140.97972
+  ],
+  [
+   39.87722,
+   141.03278
+  ],
+  [
+   39.86472,
+   141.05333
+  ],
+  [
+   39.84694,
+   140.99306
+  ],
+  [
+   39.84778,
+   140.97528
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4581/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/070/3951N14101E003\nA)RJJJ B)2612012200 C)2612040700\nD)2200/0700\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n395052N1405831E - 395222N1405847E - 395238N1410158E - 395153N1410312E\n- 395049N1405935E - 395052N1405831E \n(HACHIMANTAI-SHI,TAKIZAWA-SHI IN IWATE)\nWT: 0.9KG\nF)SFC G)6989FT AMSL",
+ "year": 2026
+}

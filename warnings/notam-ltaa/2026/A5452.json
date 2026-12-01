@@ -1,0 +1,65 @@
+{
+ "cancels": [
+  "notam-ltaa/2026/A5424"
+ ],
+ "expires_at": "2026-12-02T15:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "31000FT AMSL",
+  "lower_fl": 310,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 37.1667,
+   "lon": 33.8,
+   "radius_nm": 38
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "01 0900-1400, 02 0700-1500",
+  "shape": "polygon",
+  "starts_at": "2026-11-30T12:00:00Z",
+  "upper": "31000FT AMSL",
+  "upper_fl": 310
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-ltaa/2026/A5452",
+ "issued_at": "2026-11-30T12:00:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "A5452",
+ "positions": [
+  [
+   36.66667,
+   33.36667
+  ],
+  [
+   37.65,
+   33.35
+  ],
+  [
+   37.65833,
+   34.25
+  ],
+  [
+   36.66667,
+   34.25
+  ],
+  [
+   36.66667,
+   33.36667
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRBORNE EARLY WARNING AND CONTROL FLIGHT WILL TAKE PLACE WI:",
+ "text": "A5452/26 NOTAMR A5424/26\nQ) LTAA/QWELW/IV/BO /W /310/310/3710N03348E038\nA) LTAA B) 2611301200 C) 2612021500\nD) 01 0900-1400, 02 0700-1500\nE) AIRBORNE EARLY WARNING AND CONTROL FLIGHT WILL TAKE PLACE WI:\n364000N0332200E 373900N0332100E 373930N0341500E \n364000N0341500E 364000N0332200E\nF) 31000FT AMSL G) 31000FT AMSL",
+ "year": 2026
+}

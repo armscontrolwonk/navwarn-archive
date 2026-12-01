@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-01T10:30:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "restricted",
+  "location": "LRBB",
+  "lower": "600FT AMSL",
+  "lower_fl": 6,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.4833,
+   "lon": 25.95,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-01T08:20:00Z",
+  "upper": "800FT AMSL",
+  "upper_fl": 8
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-lrbb/2026/D4496",
+ "issued_at": "2026-11-30T12:37:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "D4496",
+ "positions": [
+  [
+   44.49972,
+   25.92278
+  ],
+  [
+   44.47306,
+   25.92278
+  ],
+  [
+   44.47389,
+   25.975
+  ],
+  [
+   44.49972,
+   25.975
+  ],
+  [
+   44.49972,
+   25.92278
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESERVED AREA ACTIVATED. ",
+ "text": "D4496/26 NOTAMN\nQ) LRBB/QRTCA/IV/BO /W /006/008/4429N02557E002\nA) LRBB B) 2612010820 C) 2612011030\nE) TEMPORARY RESERVED AREA ACTIVATED. \n   MIL FLT WILL TAKE INTO THE FLW AREA:\n   442959N0255522E-442823N0255522E-442826N0255830E-442959N0255830E\n   442959N0255522E\n   FLT WILL BE COOR BTN CIV AND MIL ATC. NATIONAL DAY.\nF) 600FT AMSL G) 800FT AMSL",
+ "year": 2026
+}

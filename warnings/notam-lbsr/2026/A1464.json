@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T16:00:00Z",
+ "extra": {
+  "fir": "LBSR",
+  "kind": "drone",
+  "location": "LBSR",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.1,
+   "lon": 25.5833,
+   "radius_nm": 17
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "LBSR",
+  "schedule": "14 15 21-23 0700-1600 16 17 0700-2200",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T07:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-12-01T02:27:03Z",
+ "id": "notam-lbsr/2026/A1464",
+ "issued_at": "2026-11-30T09:07:00Z",
+ "last_seen": "2026-12-01T02:27:03Z",
+ "number": "A1464",
+ "positions": [
+  [
+   42.31389,
+   25.36389
+  ],
+  [
+   42.12583,
+   25.80417
+  ],
+  [
+   41.89444,
+   25.81667
+  ],
+  [
+   41.88056,
+   25.7125
+  ],
+  [
+   42.075,
+   25.68194
+  ],
+  [
+   42.25,
+   25.29583
+  ],
+  [
+   42.31389,
+   25.36389
+  ]
+ ],
+ "series": "notam-lbsr",
+ "source": {
+  "fetched_at": "2026-12-01T02:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY SEGREGATED AREA ESTABLISHED FOR",
+ "text": "A1464/26 NOTAMN\nQ)LBSR/QRMCA/IV/BO/W/000/080/4206N02535E017\nA)LBSR\nB)2612140700 C)2612231600\nD)14 15 21-23 0700-1600\n  16 17 0700-2200\nE)TEMPORARY SEGREGATED AREA ESTABLISHED FOR\nUNMANNED MIL ACFT SYSTEM FLT WI:\n421850N 0252150E-420733N 0254815E-\n415340N 0254900E-415250N 0254245E-\n420430N 0254055E-421500N 0251745E-\n421850N 0252150E.\nSAFETY BUFFERS INCLUDED AS FLW:\n- HORIZONTAL - 0,5NM\n- VERTICAL   - 500FT.\nF)GND G)8000FT AMSL",
+ "year": 2026
+}
