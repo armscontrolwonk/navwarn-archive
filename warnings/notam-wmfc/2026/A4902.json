@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-01T13:30:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.15,
+   "lon": 101.7,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DEC 23-26 1230-1330 30 1230-1500 31 1500-1630 JAN 01 1230-1330",
+  "starts_at": "2026-12-23T12:30:00Z",
+  "upper": "600FT AGL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/A4902",
+ "issued_at": "2026-12-01T12:18:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A4902",
+ "positions": [
+  [
+   3.15278,
+   101.70267
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:-",
+ "text": "A4902/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/007/0309N10142E001\nA) WMFC B) 2612231230 C) 2701011330 \nD)DEC 23-26 1230-1330\n    30    1230-1500\n    31    1500-1630\nJAN 01    1230-1330\nE)UA ACT WILL TAKE PLACE WI THE FLW COORD:-\n\n   030910.00N 1014209.61E\n   (MENARA KUALA LUMPUR)\nF) SFC                             G) 600FT AGL",
+ "year": 2026
+}

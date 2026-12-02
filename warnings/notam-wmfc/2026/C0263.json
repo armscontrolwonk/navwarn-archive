@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T16:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 1.4167,
+   "lon": 103.6167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "29-30 1200-1900 31 1200-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T12:00:00Z",
+  "upper": "890FT AGL",
+  "upper_fl": 9
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/C0263",
+ "issued_at": "2026-12-01T12:28:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "C0263",
+ "positions": [
+  [
+   1.42889,
+   103.62889
+  ],
+  [
+   1.42833,
+   103.62917
+  ],
+  [
+   1.42889,
+   103.63028
+  ],
+  [
+   1.42917,
+   103.63
+  ],
+  [
+   1.42889,
+   103.62889
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:",
+ "text": "C0263/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/009/0125N10337E001\nA) WMFC B) 2612291200 C) 2612311600 \nD)29-30 1200-1900\n   31 1200-1600\nE)UA ACT WILL TAKE PLACE WI THE FLW COORD:\n\n012544.00N 1033744.00E - 012542.00N 1033745.00E -\n012544.00N 1033749.00E - 012545.00N 1033748.00E -\n012544.00N 1033744.00E\n\n(LEGOLAND, JOHOR)\nF) SFC                             G) 890FT AGL",
+ "year": 2026
+}

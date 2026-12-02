@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.5833,
+   "lon": 102.7333,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "0100-0900",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T01:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/A4900",
+ "issued_at": "2026-12-01T11:24:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A4900",
+ "positions": [
+  [
+   2.62583,
+   102.71222
+  ],
+  [
+   2.63556,
+   102.73972
+  ],
+  [
+   2.56417,
+   102.77278
+  ],
+  [
+   2.54056,
+   102.72972
+  ],
+  [
+   2.62583,
+   102.71222
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORDS:",
+ "text": "A4900/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/005/0235N10244E002\nA) WMFC B) 2612160100 C) 2612160900 \nD)0100-0900\nE)UA ACT WILL TAKE PLACE WI THE FLW COORDS:\n\n023733.00N 1024244.00E - 023808.00N 1024423.00E -\n023351.00N 1024622.00E - 023226.00N 1024347.00E -\n023733.00N 1024244.00E\n\n(MUAR RIVER SEGAMAT,JOHOR)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

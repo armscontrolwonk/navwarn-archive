@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T07:30:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.95,
+   "lon": 138.1667,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "2300/0730",
+  "shape": "polygon",
+  "starts_at": "2026-12-11T23:00:00Z",
+  "upper": "8400FT AMSL",
+  "upper_fl": 84
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rjjj/2026/P6071",
+ "issued_at": "2026-12-02T02:08:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "P6071",
+ "positions": [
+  [
+   36.94361,
+   138.15361
+  ],
+  [
+   36.94444,
+   138.15417
+  ],
+  [
+   36.96056,
+   138.19306
+  ],
+  [
+   36.95528,
+   138.19639
+  ],
+  [
+   36.93139,
+   138.16694
+  ],
+  [
+   36.93083,
+   138.16167
+  ],
+  [
+   36.94361,
+   138.15361
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER",
+ "text": "P6071/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/084/3657N13810E002\nA)RJJJ B)2612112300 C)2612130730\nD)2300/0730\nE)FRNG EXER\n1.WEAPON: 81MORTAR 120MORTAR\n2.AREA: BOUNDED BY FLW POINTS\n365637N1380913E - 365640N1380915E - 365738N1381135E - 365719N1381147E\n- 365553N1381001E - 365551N1380942E - 365637N1380913E\n(MYOKO-SHI,JOETSU-SHI IN NIIGATA)\n(SEKIYAMA MANEUVERING AREA)\n3.RMK: SOURCE/JSDF-G(RJTS)\nSOMAGAHARA BASE OPERATIONS\nTEL 0279-54-2011(EXTENSION 2576)\nF)SFC G)8400FT AMSL",
+ "year": 2026
+}

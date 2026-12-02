@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T16:10:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.1333,
+   "lon": 101.7,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DEC 3 1200-1559, DEC 4-5 1200-1610",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T12:00:00Z",
+  "upper": "1000FT AGL",
+  "upper_fl": 12
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/A4886",
+ "issued_at": "2026-12-01T07:31:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A4886",
+ "positions": [
+  [
+   3.14167,
+   101.70222
+  ],
+  [
+   3.14083,
+   101.70389
+  ],
+  [
+   3.13917,
+   101.70306
+  ],
+  [
+   3.14,
+   101.70139
+  ],
+  [
+   3.14167,
+   101.70222
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE AT THE FLW COORDS:",
+ "text": "A4886/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/012/0308N10142E001\nA) WMFC B) 2612031200 C) 2612051610 \nD)DEC 3   1200-1559,\nDEC 4-5 1200-1610\nE)UA ACT WILL TAKE PLACE AT THE FLW COORDS:\n\n030830.00N 1014208.00E - 030827.00N 1014214.00E - \n030821.00N 1014211.00E - 030824.00N 1014205.00E -\n030830.00N 1014208.00E \n\n(STADIUM MERDEKA,KUALA LUMPUR)\nF) SFC                             G) 1000FT AGL",
+ "year": 2026
+}

@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-03T07:00:00Z",
+ "extra": {
+  "fir": "UEEE",
+  "kind": "restricted",
+  "location": "UEEE",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 66.4,
+   "lon": 112.0333,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UEEE",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T04:00:00Z",
+  "upper": "700M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-ueee/2026/Y0713",
+ "issued_at": "2026-12-01T05:56:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "Y0713",
+ "positions": [
+  [
+   66.41417,
+   112.00639
+  ],
+  [
+   66.41972,
+   112.03167
+  ],
+  [
+   66.38028,
+   112.05917
+  ],
+  [
+   66.37722,
+   112.03417
+  ],
+  [
+   66.41417,
+   112.00639
+  ]
+ ],
+ "series": "notam-ueee",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Y0713/26 NOTAMN\nQ)UEEE/QRTCA/IV/BO/W/000/030/6624N11202E002\nA)UEEE B)2612030400 C)2612030700\nE)AIRSPACE CLSD WI AREA:\n662451N1120023E-662511N1120154E-662249N1120333E-\n662238N1120203E-662451N1120023E\nF)SFC  G)700M AMSL",
+ "year": 2026
+}

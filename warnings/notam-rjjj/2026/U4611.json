@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.6333,
+   "lon": 145.1,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2026-12-06T00:00:00Z",
+  "upper": "516FT AMSL",
+  "upper_fl": 6
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rjjj/2026/U4611",
+ "issued_at": "2026-12-02T02:25:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "U4611",
+ "positions": [
+  [
+   43.64889,
+   145.10611
+  ],
+  [
+   43.64333,
+   145.1125
+  ],
+  [
+   43.64028,
+   145.10722
+  ],
+  [
+   43.63639,
+   145.10389
+  ],
+  [
+   43.63111,
+   145.1025
+  ],
+  [
+   43.63,
+   145.1
+  ],
+  [
+   43.635,
+   145.09194
+  ],
+  [
+   43.64889,
+   145.10611
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4611/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/006/4338N14506E002\nA)RJJJ B)2612060000 C)2612250700\nD)0000/0700\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n433856N1450622E - 433836N1450645E - 433825N1450626E - 433811N1450614E\n- 433752N1450609E - 433748N1450600E - 433806N1450531E -\n433856N1450622E \n(SHIBETSU-GUN IN HOKKAIDO)\nWT: 34.9KG\nNUMBER:3\nF)SFC G)516FT AMSL",
+ "year": 2026
+}

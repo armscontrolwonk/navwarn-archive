@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 4.8333,
+   "lon": 101.1,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T01:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/A4896",
+ "issued_at": "2026-12-01T10:52:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A4896",
+ "positions": [
+  [
+   4.89611,
+   101.08611
+  ],
+  [
+   4.85889,
+   101.07833
+  ],
+  [
+   4.82139,
+   101.08
+  ],
+  [
+   4.78944,
+   101.10111
+  ],
+  [
+   4.79083,
+   101.11667
+  ],
+  [
+   4.89333,
+   101.12417
+  ],
+  [
+   4.89611,
+   101.08611
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI FLW COORD",
+ "text": "A4896/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/007/0450N10106E003\nA) WMFC B) 2612140100 C) 2612140900 \nE)UA ACT WILL TAKE PLACE WI FLW COORD\n\n045346.00N 1010510.00E - 045132.00N 1010442.00E -\n044917.00N 1010448.00E - 044722.00N 1010604.00E -\n044727.00N 1010700.00E - 045336.00N 1010727.00E -\n045346.00N 1010510.00E\n\n(ELPHIL ESTATE SUNGAI SIPUT,PERAK)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

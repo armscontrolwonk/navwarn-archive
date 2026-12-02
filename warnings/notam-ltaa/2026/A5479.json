@@ -1,0 +1,87 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T10:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.9667,
+   "lon": 36.75,
+   "radius_nm": 54
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0500-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-04T05:00:00Z",
+  "upper": "26000FT AMSL",
+  "upper_fl": 260
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-ltaa/2026/A5479",
+ "issued_at": "2026-12-01T07:36:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A5479",
+ "positions": [
+  [
+   41.6025,
+   36.01139
+  ],
+  [
+   41.76056,
+   36.34556
+  ],
+  [
+   41.7675,
+   36.62111
+  ],
+  [
+   41.73167,
+   36.81222
+  ],
+  [
+   41.60222,
+   37.11417
+  ],
+  [
+   41.35778,
+   37.23694
+  ],
+  [
+   41.69194,
+   37.87111
+  ],
+  [
+   42.19194,
+   37.88889
+  ],
+  [
+   42.32611,
+   35.98361
+  ],
+  [
+   41.82917,
+   35.59944
+  ],
+  [
+   41.6025,
+   36.01139
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FLIGHT WILL TAKE PLACE WI AREA:",
+ "text": "A5479/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /000/260/4158N03645E054\nA) LTAA B) 2612040500 C) 2612081000\nD) 0500-1000\nE) TEST FLIGHT WILL TAKE PLACE WI AREA:\n413609N0360041E 414538N0362044E 414603N0363716E \n414354N0364844E 413608N0370651E 412128N0371413E 414131N0375216E \n421131N0375320E 421934N0355901E 414945N0353558E 413609N0360041E\nF) SFC G) 26000FT AMSL",
+ "year": 2026
+}

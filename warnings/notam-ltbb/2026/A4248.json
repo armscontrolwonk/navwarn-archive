@@ -17,13 +17,13 @@
   "queried_fir": "LTBB",
   "shape": "polygon",
   "starts_at": "2026-10-01T06:01:00Z",
-  "upper": "35000FT AMSL",
+  "upper": "35000FT AMSL)",
   "upper_fl": 350
  },
  "first_seen": "2026-10-26T18:39:41Z",
  "id": "notam-ltbb/2026/A4248",
- "issued_at": "2026-09-24T12:38:00Z",
- "last_seen": "2026-11-16T06:42:38Z",
+ "issued_at": "2026-12-01T03:42:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
  "number": "A4248",
  "positions": [
   [
@@ -51,17 +51,23 @@
    26.25861
   ]
  ],
+ "revisions": [
+  {
+   "issued_at": "2026-09-24T12:38:00Z",
+   "seen": "2026-11-16T06:42:38Z",
+   "text": "A4248/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /030/350/4042N02629E020\nA) LTBB B) 2610010601 C) 2701010600\nE) UNMANNED ACFT WILL TAKE PLACE WI AREA: 404615N0261531E \n403640N0260513E 403605N0262720E 404640N0265343E 404745N0265340E \n404615N0261531E\nF) 3000FT AMSL G) 35000FT AMSL"
+  }
+ ],
  "series": "notam-ltbb",
  "source": {
-  "fetched_at": "2026-11-16T06:45:29Z",
+  "fetched_at": "2026-12-02T02:58:16Z",
   "name": "daip",
   "parser_version": 1,
   "raw_path": "raw/daip/notams.jsonl",
   "url": "https://www.daip.jcs.mil/daip/mobile/index"
  },
- "status": "withdrawn",
+ "status": "active",
  "subject": "UNMANNED ACFT WILL TAKE PLACE WI AREA: 404615N0261531E ",
- "text": "A4248/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /030/350/4042N02629E020\nA) LTBB B) 2610010601 C) 2701010600\nE) UNMANNED ACFT WILL TAKE PLACE WI AREA: 404615N0261531E \n403640N0260513E 403605N0262720E 404640N0265343E 404745N0265340E \n404615N0261531E\nF) 3000FT AMSL G) 35000FT AMSL",
- "withdrawn_at": "2026-11-16T22:15:37Z",
+ "text": "A4248/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /030/350/4042N02629E020\nA) LTBB B) 2610010601 C) 2701010600\nE) UNMANNED ACFT WILL TAKE PLACE WI AREA: 404615N0261531E \n403640N0260513E 403605N0262720E 404640N0265343E 404745N0265340E \n404615N0261531E\nF) 3000FT AMSL G) 35000FT AMSL)",
  "year": 2026
 }

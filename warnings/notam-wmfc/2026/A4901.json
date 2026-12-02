@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-12T10:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.15,
+   "lon": 101.7,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 0000-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-18T00:00:00Z",
+  "upper": "1000FT AGL",
+  "upper_fl": 12
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-wmfc/2026/A4901",
+ "issued_at": "2026-12-01T11:40:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A4901",
+ "positions": [
+  [
+   3.16417,
+   101.69389
+  ],
+  [
+   3.16583,
+   101.71556
+  ],
+  [
+   3.15306,
+   101.72389
+  ],
+  [
+   3.13806,
+   101.72056
+  ],
+  [
+   3.13639,
+   101.70944
+  ],
+  [
+   3.14139,
+   101.69361
+  ],
+  [
+   3.14833,
+   101.69167
+  ],
+  [
+   3.16417,
+   101.69389
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORDS:",
+ "text": "A4901/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/012/0309N10142E001\nA) WMFC B) 2612180000 C) 2701121000 \nD)DLY 0000-1000\nE)UA ACT WILL TAKE PLACE WI THE FLW COORDS:\n\n030951.00N 1014138.00E - 030957.00N 1014256.00E -\n030911.00N 1014326.00E - 030817.00N 1014314.00E -\n030811.00N 1014234.00E - 030829.00N 1014137.00E -\n030854.00N 1014130.00E - 030951.00N 1014138.00E\n\n(SEKITAR KUALA LUMPUR)\nF) SFC                             G) 1000FT AGL",
+ "year": 2026
+}

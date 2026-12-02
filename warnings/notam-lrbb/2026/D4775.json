@@ -1,0 +1,45 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-02T14:30:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "restricted",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.1333,
+   "lon": 28.6667,
+   "radius_nm": 3
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "LRBB",
+  "starts_at": "2026-12-02T08:00:00Z",
+  "upper": "FL110",
+  "upper_fl": 110
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-lrbb/2026/D4775",
+ "issued_at": "2026-12-01T19:17:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "D4775",
+ "positions": [
+  [
+   44.13167,
+   28.66583
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DANGER AREA ACTIVATED:",
+ "text": "D4775/26 NOTAMN\nQ) LRBB/QRDCA/IV/BO /W /000/110/4408N02840E003\nA) LRBB B) 2612020800 C) 2612021430\nE) DANGER AREA ACTIVATED:\n   MIL FLT WILL TAKE PLACE INTO A CIRCLE CENTERED ON POINT OF\n   COORD 440754N0283957E WITH 3NM RADIUS\n   FLT WILL BE COOR BTN CIV AND MIL ATC\n   EXPECT RADAR VECTORING\nF) GND G) FL110",
+ "year": 2026
+}

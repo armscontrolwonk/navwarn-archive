@@ -1,0 +1,114 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-04T14:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.99833,
+    "lon": 56.18806,
+    "radius_nm": 0.32
+   },
+   {
+    "lat": 58.00389,
+    "lon": 56.23417,
+    "radius_nm": 0.76
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 58.0,
+   "lon": 56.2167,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "03 04 0600-1400",
+  "starts_at": "2026-12-03T06:00:00Z",
+  "upper": "170M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-ussv/2026/Z8418",
+ "issued_at": "2026-12-01T12:04:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "Z8418",
+ "positions": [
+  [
+   58.0025,
+   56.19333
+  ],
+  [
+   58.00167,
+   56.18
+  ],
+  [
+   57.99472,
+   56.175
+  ],
+  [
+   57.99222,
+   56.19083
+  ],
+  [
+   57.99389,
+   56.19611
+  ],
+  [
+   57.99278,
+   56.20333
+  ],
+  [
+   57.99222,
+   56.20472
+  ],
+  [
+   57.99222,
+   56.23028
+  ],
+  [
+   57.99361,
+   56.24806
+  ],
+  [
+   57.99583,
+   56.25472
+  ],
+  [
+   58.01167,
+   56.23972
+  ],
+  [
+   58.00417,
+   56.19528
+  ],
+  [
+   58.0025,
+   56.19333
+  ],
+  [
+   57.99833,
+   56.18806
+  ],
+  [
+   58.00389,
+   56.23417
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8418/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/010/5800N05613E002\nA)USSV B)2612030600 C)2612041400\nD)03 04 0600-1400\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 580009N0561136E-580006N0561048E-575941N0561030E-\n         575932N0561127E-575938N0561146E-575934N0561212E-\n         575932N0561217E-575932N0561349E-575937N0561453E-\n         575945N0561517E-580042N0561423E-580015N0561143E-\n         580009N0561136E\n   160M AMSL-170M AMSL.\n2. WI CIRCLE RADIUS 0.6KM CENTRE 575954N0561117E\n   GND-170M AMSL.\n3. WI CIRCLE RADIUS 1.4KM CENTRE 580014N0561403E\n   GND-170M AMSL.\nF)GND  G)170M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,55 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T07:30:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.9167,
+   "lon": 137.4333,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "05-06 12-13 19-20 26-2027 JAN 04 09-11 16-17 23-24 30-31 0000/0730",
+  "shape": "polygon",
+  "starts_at": "2026-12-05T00:00:00Z",
+  "upper": "3117FT AMSL",
+  "upper_fl": 32
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rjjj/2026/U4599",
+ "issued_at": "2026-12-01T09:02:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "U4599",
+ "positions": [
+  [
+   36.92472,
+   137.41667
+  ],
+  [
+   36.89778,
+   137.39917
+  ],
+  [
+   36.95167,
+   137.46833
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4599/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/032/3655N13726E004\nA)RJJJ B)2612050000 C)2701310730\nD)05-06 12-13 19-20 26-2027 JAN 04 09-11 16-17\n23-24 30-31 0000/0730\nE)UNMANNED ACFT:\n(1)AREA: RADIUS 1025M CENTER 365529N1372500E \n(2)AREA: RADIUS 1010M CENTER 365352N1372357E \n(3)AREA: RADIUS 918M CENTER 365706N1372806E \n(SHIMONIIKAWA-GUN, KUROBE-SHI IN TOYAMA)\nWT: 0.9KG\nF)SFC G)3117FT AMSL",
+ "year": 2026
+}

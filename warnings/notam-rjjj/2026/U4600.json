@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T07:36:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.5833,
+   "lon": 137.9333,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "02-04 10 2300/0736",
+  "shape": "polygon",
+  "starts_at": "2026-12-02T23:00:00Z",
+  "upper": "2914FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rjjj/2026/U4600",
+ "issued_at": "2026-12-01T10:30:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "U4600",
+ "positions": [
+  [
+   35.59944,
+   137.94389
+  ],
+  [
+   35.58222,
+   137.9575
+  ],
+  [
+   35.57583,
+   137.93861
+  ],
+  [
+   35.58389,
+   137.91972
+  ],
+  [
+   35.59944,
+   137.94389
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4600/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/030/3535N13756E002\nA)RJJJ B)2612022300 C)2612110736\nD)02-04 10 2300/0736\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n353558N1375638E - 353456N1375727E - 353433N1375619E - 353502N1375511E\n- 353558N1375638E \n(SHIMOINA-GUN IN NAGANO)\nWT: 24.9KG\nFLT TIME: 2300/SS\nCONTACT INFORMATION: 050-1722-1348\nF)SFC G)2914FT AMSL",
+ "year": 2026
+}

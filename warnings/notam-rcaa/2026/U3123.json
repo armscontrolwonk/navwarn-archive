@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "FL200",
+  "lower_fl": 200,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 22.45,
+   "lon": 121.15,
+   "radius_nm": 5
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "FL220",
+  "upper_fl": 220
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rcaa/2026/U3123",
+ "issued_at": "2026-12-01T03:19:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "U3123",
+ "positions": [
+  [
+   22.48333,
+   121.09
+  ],
+  [
+   22.48333,
+   121.21667
+  ],
+  [
+   22.41667,
+   121.21667
+  ],
+  [
+   22.41667,
+   121.07056
+  ],
+  [
+   22.48333,
+   121.09
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3123/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/200/220/2227N12109E005\nA) RCAA\nB) 2612311600 C) 2703311600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261027000302\n2.LCA:TAIMALI TOWNSHIP, TAITUNG COUNTY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C22, ACFT ARE CTN ADZ.\n4.COOR TEL:04-27023051, 0985-304927\n5.AREA AS FLW:\n222900N 1210524E\n222900N 1211300E\n222500N 1211300E\n222500N 1210414E\n222900N 1210524E\nF) FL200 G) FL220",
+ "year": 2026
+}

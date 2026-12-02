@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T10:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "exercise",
+  "location": "VOMF",
+  "lower": "FL055",
+  "lower_fl": 55,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 17.3333,
+   "lon": 78.5833,
+   "radius_nm": 11
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VOMF",
+  "schedule": "0930-1030",
+  "shape": "polygon",
+  "starts_at": "2026-12-05T09:30:00Z",
+  "upper": "FL085",
+  "upper_fl": 85
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-vomf/2026/A3724",
+ "issued_at": "2026-12-01T10:48:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "A3724",
+ "positions": [
+  [
+   17.49806,
+   78.50833
+  ],
+  [
+   17.49806,
+   78.68333
+  ],
+  [
+   17.175,
+   78.68333
+  ],
+  [
+   17.175,
+   78.50833
+  ],
+  [
+   17.49806,
+   78.50833
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD DUE RAKSHA EXPO BOUNDED BY COORD:",
+ "text": "A3724/26 NOTAMN\nQ) VOMF/QWELW/IV/BO/W/055/085/1720N07835E011\nA) VOMF B) 2612050930 C) 2612081030\nD) 0930-1030\nE) AIRSPACE CLSD DUE RAKSHA EXPO BOUNDED BY COORD:\n   172953N0783030E- \n\n   172953N0784100E-\n   171030N0784100E-\n   171030N0783030E-\n   172953N0783030E\nF) FL055 G) FL085",
+ "year": 2026
+}

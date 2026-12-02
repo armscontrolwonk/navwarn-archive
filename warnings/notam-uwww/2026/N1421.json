@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T16:00:00Z",
+ "extra": {
+  "fir": "UWWW",
+  "kind": "restricted",
+  "location": "UWWW",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.5667,
+   "lon": 49.8167,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UWWW",
+  "schedule": "DAILY 0700-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T07:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-uwww/2026/N1421",
+ "issued_at": "2026-12-01T06:34:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "N1421",
+ "positions": [
+  [
+   55.46667,
+   49.81667
+  ],
+  [
+   55.48333,
+   49.9
+  ],
+  [
+   55.56667,
+   49.86667
+  ],
+  [
+   55.65,
+   49.8
+  ],
+  [
+   55.63333,
+   49.75
+  ],
+  [
+   55.6,
+   49.75
+  ],
+  [
+   55.56667,
+   49.76667
+  ],
+  [
+   55.46667,
+   49.81667
+  ]
+ ],
+ "series": "notam-uwww",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "N1421/26 NOTAMN\nQ)UWWW/QRTCA/IV/BO/W/000/040/5534N04949E006\nA)UWWW B)2612030700 C)2612051600\nD)DAILY 0700-1600\nE)AIRSPACE CLSD WI AREA:\n552800N0494900E-552900N0495400E-553400N0495200E-553900N0494800E-\n553800N0494500E-553600N0494500E-553400N0494600E-552800N0494900E.\nF)GND  G)1000M AMSL",
+ "year": 2026
+}

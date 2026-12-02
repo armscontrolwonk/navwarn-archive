@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T13:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.325,
+    "lon": 102.26667,
+    "radius_nm": 2.7
+   }
+  ],
+  "fir": "UNKL",
+  "kind": "restricted",
+  "location": "UNKL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.3167,
+   "lon": 102.2667,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNKL",
+  "schedule": "02-04 07-08 0200-1300",
+  "starts_at": "2026-12-02T02:00:00Z",
+  "upper": "2000M AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-unkl/2026/L6042",
+ "issued_at": "2026-12-01T08:26:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "L6042",
+ "positions": [
+  [
+   60.325,
+   102.26667
+  ]
+ ],
+ "series": "notam-unkl",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 5KM CENTRE 601930N1021600E.",
+ "text": "L6042/26 NOTAMN\nQ)UNKL/QRTCA/IV/BO/W/000/070/6019N10216E003\nA)UNKL B)2612020200 C)2612081300\nD)02-04 07-08 0200-1300\nE)AIRSPACE CLSD WI CIRCLE RADIUS 5KM CENTRE 601930N1021600E.\nF)GND  G)2000M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-02T12:50:00Z",
+ "extra": {
+  "fir": "UATT",
+  "kind": "restricted",
+  "location": "UATT",
+  "lower": "3500FT AMSL",
+  "lower_fl": 35,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 47.3667,
+   "lon": 50.3667,
+   "radius_nm": 122
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UATT",
+  "shape": "polygon",
+  "starts_at": "2026-12-02T08:30:00Z",
+  "upper": "FL290",
+  "upper_fl": 290
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-uatt/2026/C8241",
+ "issued_at": "2026-12-01T16:01:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "C8241",
+ "positions": [
+  [
+   48.74694,
+   49.29278
+  ],
+  [
+   49.07556,
+   48.85333
+  ],
+  [
+   49.05361,
+   49.79528
+  ],
+  [
+   47.18111,
+   52.14861
+  ],
+  [
+   45.63833,
+   51.79528
+  ],
+  [
+   45.71972,
+   51.16361
+  ],
+  [
+   47.05083,
+   51.45194
+  ],
+  [
+   48.74806,
+   49.29472
+  ],
+  [
+   48.74694,
+   49.29278
+  ]
+ ],
+ "series": "notam-uatt",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "C8241/26 NOTAMN\nQ) UATT/QRMCA/IV/BO /W /035/290/4722N05022E122\nA) UATT B) 2612020830 C) 2612021250\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n484449N 0491734E - 490432N 0485112E - 490313N 0494743E - \n471052N 0520855E - 453818N 0514743E - 454311N 0510949E - \n470303N 0512707E - 484453N 0491741E - 484449N 0491734E.\nF) 3500FT AMSL G) FL290",
+ "year": 2026
+}

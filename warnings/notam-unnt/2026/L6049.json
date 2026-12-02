@@ -1,0 +1,80 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-03T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.56667,
+    "lon": 84.61667,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.7167,
+   "lon": 84.5333,
+   "radius_nm": 14
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "starts_at": "2026-12-03T03:00:00Z",
+  "upper": "800M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-unnt/2026/L6049",
+ "issued_at": "2026-12-01T09:50:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "L6049",
+ "positions": [
+  [
+   56.56694,
+   84.61694
+  ],
+  [
+   56.58056,
+   84.2125
+  ],
+  [
+   56.86556,
+   84.44556
+  ],
+  [
+   56.77222,
+   84.62889
+  ],
+  [
+   56.70889,
+   84.68639
+  ],
+  [
+   56.60806,
+   84.51972
+  ],
+  [
+   56.56667,
+   84.61694
+  ],
+  [
+   56.56667,
+   84.61667
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "L6049/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/030/5643N08432E014\nA)UNNT B)2612030300 C)2612030900\nE)AIRSPACE CLSD AS FLW:\n1. WI 2KM EITHER SIDE OF LINE JOINING POINTS:\n   563401N0843701E-563450N0841245E-565156N0842644E-564620N0843744E-\n   564232N0844111E-563629N0843111E-563400N0843701E.\n   600M AMSL-800M AMSL.\n2. WI CIRCLE RADIUS 2KM CENTRE 563400N0843700E\n   GND-600M AMSL.\nF)GND  G)800M AMSL",
+ "year": 2026
+}

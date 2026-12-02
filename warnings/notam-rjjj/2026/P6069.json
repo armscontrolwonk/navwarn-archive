@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.8833,
+   "lon": 141.4667,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "10 2300/0300 11-12 0400/0800 2300/0300 13 0400/0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T23:00:00Z",
+  "upper": "4000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-02T02:53:37Z",
+ "id": "notam-rjjj/2026/P6069",
+ "issued_at": "2026-12-02T00:32:00Z",
+ "last_seen": "2026-12-02T02:53:37Z",
+ "number": "P6069",
+ "positions": [
+  [
+   42.89917,
+   141.47417
+  ],
+  [
+   42.895,
+   141.48167
+  ],
+  [
+   42.89083,
+   141.48722
+  ],
+  [
+   42.87417,
+   141.48611
+  ],
+  [
+   42.87,
+   141.47
+  ],
+  [
+   42.87528,
+   141.44972
+  ],
+  [
+   42.88083,
+   141.45111
+  ],
+  [
+   42.89667,
+   141.45639
+  ],
+  [
+   42.89722,
+   141.46722
+  ],
+  [
+   42.89917,
+   141.47417
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-02T02:58:16Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER:",
+ "text": "P6069/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/040/4253N14128E002\nA)RJJJ B)2612102300 C)2612130800\nD)10 2300/0300 11-12 0400/0800 2300/0300 13\n0400/0800\nE)FRNG EXER:\nWEAPON: 81MORTAR,120MORTAR\nAREA: BOUNDED BY FLW POINTS\n425357N1412827E - 425342N1412854E -\n425327N1412914E - 425227N1412910E -\n425212N1412812E - 425231N1412659E -\n425251N1412704E - 425348N1412723E -\n425350N1412802E - 425357N1412827E\n(HOKKAIDODAI MANEUVERING AREA SHIMAMATSU)\n(ENIWA-SHI,KITAHIROSHIMA-SHI IN HOKKAIDO)\nRMK: SOURCE/JSDF-G(RJCO)\nF)SFC G)4000FT AMSL",
+ "year": 2026
+}
