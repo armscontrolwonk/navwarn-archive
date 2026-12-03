@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-14T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.2833,
+   "lon": 140.4833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2027-01-13T00:00:00Z",
+  "upper": "667FT AMSL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rjjj/2026/U4617",
+ "issued_at": "2026-12-02T03:49:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U4617",
+ "positions": [
+  [
+   36.27,
+   140.48389
+  ],
+  [
+   36.26861,
+   140.47222
+  ],
+  [
+   36.26917,
+   140.46694
+  ],
+  [
+   36.275,
+   140.46639
+  ],
+  [
+   36.27889,
+   140.47222
+  ],
+  [
+   36.27722,
+   140.47944
+  ],
+  [
+   36.28028,
+   140.48167
+  ],
+  [
+   36.28278,
+   140.49639
+  ],
+  [
+   36.27,
+   140.4975
+  ],
+  [
+   36.27,
+   140.48389
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4617/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/007/3617N14029E002\nA)RJJJ B)2701130000 C)2701140700\nD)0000/0700\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n361612N1402902E - 361607N1402820E - 361609N1402801E - 361630N1402759E\n- 361644N1402820E - 361638N1402846E - 361649N1402854E -\n361658N1402947E - 361612N1402951E - 361612N1402902E \n(HIGASHIIBARAKI-GUN,HOKOTA-SHI IN IBARAKI)\nWT: 41KG\nF)SFC G)667FT AMSL",
+ "year": 2026
+}

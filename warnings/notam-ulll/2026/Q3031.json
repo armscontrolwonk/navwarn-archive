@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T16:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 59.45,
+    "lon": 32.0,
+    "radius_nm": 21.6
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.45,
+   "lon": 32.0,
+   "radius_nm": 22
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "05-10 0701-1659",
+  "starts_at": "2026-12-05T07:01:00Z",
+  "upper": "3050M AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-ulll/2026/Q3031",
+ "issued_at": "2026-12-03T06:00:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "Q3031",
+ "positions": [
+  [
+   59.45,
+   32.0
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 40KM CENTRE 592700N0320000E.",
+ "text": "Q3031/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/100/5927N03200E022\nA)ULLL B)2612050701 C)2612101659\nD)05-10 0701-1659\nE)AIRSPACE CLSD WI CIRCLE RADIUS 40KM CENTRE 592700N0320000E.\nFLW FLT NOT AFFECTED:\n1. SKED INTL AND SKED DOM FLT VIA ATS RTE.\n2. VIP SPECIAL FLT AND ACFT FOR THEIR SUPPORT.\n3. ACFT ARR TO/DEP FROM PULKOVO AD.\nF)GND  G)3050M AMSL",
+ "year": 2026
+}

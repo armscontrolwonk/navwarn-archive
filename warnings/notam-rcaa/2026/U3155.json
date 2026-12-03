@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.0,
+   "lon": 121.3167,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T16:00:00Z",
+  "upper": "2900FT AMSL",
+  "upper_fl": 29
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rcaa/2026/U3155",
+ "issued_at": "2026-12-03T01:49:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U3155",
+ "positions": [
+  [
+   25.02778,
+   121.28528
+  ],
+  [
+   25.03667,
+   121.32861
+  ],
+  [
+   24.97639,
+   121.33861
+  ],
+  [
+   24.96833,
+   121.29444
+  ],
+  [
+   25.02778,
+   121.28528
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3155/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/029/2500N12119E003\nA) RCAA\nB) 2612081600 C) 2612141600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB260819001202\n2.LCA:TAOYUAN DISTRICT, TAOYUAN CITY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C1 AND\n  PART OF VFR HEL RTE H2, ACFT ARE CTN ADZ.\n4.COOR TEL:0988-239275, 0965-157897, 0912-218136\n5.AREA AS FLW:\n250140N 1211707E\n250212N 1211943E\n245835N 1212019E\n245806N 1211740E\n250140N 1211707E\nF) SFC G) 2900FT AMSL",
+ "year": 2026
+}

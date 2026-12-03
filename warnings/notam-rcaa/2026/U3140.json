@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T12:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.8333,
+   "lon": 120.95,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "2200-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T22:00:00Z",
+  "upper": "1600FT AMSL",
+  "upper_fl": 16
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rcaa/2026/U3140",
+ "issued_at": "2026-12-02T04:07:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U3140",
+ "positions": [
+  [
+   24.83583,
+   120.93833
+  ],
+  [
+   24.85028,
+   120.93556
+  ],
+  [
+   24.85111,
+   120.94389
+  ],
+  [
+   24.83278,
+   120.95167
+  ],
+  [
+   24.83278,
+   120.94556
+  ],
+  [
+   24.83583,
+   120.93833
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3140/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/016/2450N12057E002\nA) RCAA\nB) 2612072200 C) 2612201200\nD) 2200-1200\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB260930001801\n2.LCA:NORTH DISTRICT, HSINCHU CITY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C11, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0901-335732, 0917-337567\n5.AREA AS FLW:\n245009N 1205618E\n245101N 1205608E\n245104N 1205638E\n244958N 1205706E\n244958N 1205644E\n245009N 1205618E\nF) SFC G) 1600FT AMSL",
+ "year": 2026
+}

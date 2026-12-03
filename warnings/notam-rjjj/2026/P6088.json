@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T11:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.8833,
+   "lon": 141.4833,
+   "radius_nm": 3
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "16 2200/0300 17 0400/1100 2200/0300 18 0400/1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T22:00:00Z",
+  "upper": "2637FT AMSL",
+  "upper_fl": 27
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rjjj/2026/P6088",
+ "issued_at": "2026-12-03T05:01:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "P6088",
+ "positions": [
+  [
+   42.89611,
+   141.52444
+  ],
+  [
+   42.87972,
+   141.53944
+  ],
+  [
+   42.84944,
+   141.45778
+  ],
+  [
+   42.88361,
+   141.42861
+  ],
+  [
+   42.90861,
+   141.52111
+  ],
+  [
+   42.89611,
+   141.52444
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER:",
+ "text": "P6088/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/027/4253N14129E003\nA)RJJJ B)2612162200 C)2612181100\nD)16 2200/0300 17 0400/1100 2200/0300 18 0400/1100\nE)FRNG EXER:\nWEAPON: MULTI PURPOSE MISSILE SYSTEM\nAREA: BOUNDED BY FLW POINTS\n425346N1413128E - 425247N1413222E - 425058N1412728E -\n425301N1412543E - 425431N1413116E - 425346N1413128E\n(HOKKAIDODAI MANEUVERING AREA SHIMAMATSU)\n(ENIWA-SHI IN HOKKAIDO)\nRMK: SOURCE/JSDF-G(RJCO)\nF)SFC G)2637FT AMSL",
+ "year": 2026
+}

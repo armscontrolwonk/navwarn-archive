@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-23T09:09:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.8333,
+   "lon": 139.0,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2208/0909",
+  "shape": "polygon",
+  "starts_at": "2026-12-04T22:08:00Z",
+  "upper": "985FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rjjj/2026/U4616",
+ "issued_at": "2026-12-02T03:19:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U4616",
+ "positions": [
+  [
+   37.83583,
+   139.00667
+  ],
+  [
+   37.83528,
+   139.01056
+  ],
+  [
+   37.82694,
+   139.00278
+  ],
+  [
+   37.82861,
+   139.00028
+  ],
+  [
+   37.83583,
+   139.00667
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4616/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/010/3750N13900E002\nA)RJJJ B)2612042208 C)2702230909\nD)2208/0909\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n375009N1390024E - 375007N1390038E - 374937N1390010E - 374943N1390001E\n- 375009N1390024E \n(NIIGATA-SHI)\nWT: 1.1KG\nFLT TIME: HJ\nF)SFC G)985FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T08:09:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 39.9667,
+   "lon": 140.8167,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2207/0809",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T22:07:00Z",
+  "upper": "4850FT AMSL",
+  "upper_fl": 49
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rjjj/2026/U4615",
+ "issued_at": "2026-12-02T03:18:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U4615",
+ "positions": [
+  [
+   39.97667,
+   140.79917
+  ],
+  [
+   39.97361,
+   140.81472
+  ],
+  [
+   39.97778,
+   140.81917
+  ],
+  [
+   39.985,
+   140.81611
+  ],
+  [
+   39.98361,
+   140.8275
+  ],
+  [
+   39.96722,
+   140.82278
+  ],
+  [
+   39.965,
+   140.79167
+  ],
+  [
+   39.97667,
+   140.79917
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4615/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/049/3958N14049E002\nA)RJJJ B)2612032207 C)2612050809\nD)2207/0809\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n395836N1404757E - 395825N1404853E - 395840N1404909E - 395906N1404858E\n- 395901N1404939E - 395802N1404922E - 395754N1404730E -\n395836N1404757E \n(KAZUNO-SHI,SENBOKU-SHI IN AKITA)\nWT: 0.9KG\nFLT TIME: HJ\nF)SFC G)4850FT AMSL",
+ "year": 2026
+}

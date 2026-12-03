@@ -1,0 +1,93 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-04T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.14861,
+    "lon": 92.95444,
+    "radius_nm": 0.27
+   },
+   {
+    "lat": 56.08139,
+    "lon": 92.86722,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "UNKL",
+  "kind": "restricted",
+  "location": "UNKL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.1333,
+   "lon": 92.8833,
+   "radius_nm": 5
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNKL",
+  "starts_at": "2026-12-04T03:00:00Z",
+  "upper": "600M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-unkl/2026/L6217",
+ "issued_at": "2026-12-03T06:10:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "L6217",
+ "positions": [
+  [
+   56.20028,
+   92.96417
+  ],
+  [
+   56.15694,
+   93.02556
+  ],
+  [
+   56.10778,
+   93.01333
+  ],
+  [
+   56.07611,
+   92.96556
+  ],
+  [
+   56.05889,
+   92.86833
+  ],
+  [
+   56.07028,
+   92.80806
+  ],
+  [
+   56.17167,
+   92.85028
+  ],
+  [
+   56.20028,
+   92.96417
+  ],
+  [
+   56.14861,
+   92.95444
+  ],
+  [
+   56.08139,
+   92.86722
+  ]
+ ],
+ "series": "notam-unkl",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "L6217/26 NOTAMN\nQ)UNKL/QRTCA/IV/BO/W/000/020/5608N09253E005\nA)UNKL B)2612040300 C)2612041100\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 561201N0925751E-560925N0930132E-560628N0930048E-\n         560434N0925756E-560332N0925206E-560413N0924829E-\n         561018N0925101E-561201N0925751E,\n   450M AMSL-600M AMSL.\n2. WI CIRCLE RADIUS 0.5KM CENTRE 560855N0925716E,\n   GND-600M AMSL.\n3. WI CIRCLE RADIUS 0.5KM CENTRE 560453N0925202E,\n   GND-600M AMSL.\nF)GND  G)600M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T05:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "exercise",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 17.4833,
+   "lon": 78.35,
+   "radius_nm": 5
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VOMF",
+  "schedule": "07-11 0345-0530 0830-0930 12 0345-0530",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T03:45:00Z",
+  "upper": "FL140",
+  "upper_fl": 140
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-vomf/2026/A3745",
+ "issued_at": "2026-12-02T13:05:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "A3745",
+ "positions": [
+  [
+   17.49972,
+   78.45028
+  ],
+  [
+   17.46694,
+   78.44556
+  ],
+  [
+   17.48056,
+   78.27917
+  ],
+  [
+   17.53333,
+   78.28917
+  ],
+  [
+   17.50028,
+   78.39556
+  ],
+  [
+   17.49972,
+   78.45028
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD FOR COMBINED GRADUATION",
+ "text": "A3745/26 NOTAMN\nQ) VOMF/QWELW/IV/BO/W/000/140/1729N07821E005\nA) VOMF B) 2612070345 C) 2612120530\nD) 07-11 0345-0530 0830-0930\n12 0345-0530\nE) AIRSPACE CLSD FOR COMBINED GRADUATION\nPARADE FLYPAST WI AREA BOUNDED BY COORD\n172959N0782701E-\n172801N0782644E-\n172850N0781645E-\n173200N0781721E-\n173001N0782344E-\n172959N0782701E\nF) SFC G) FL140",
+ "year": 2026
+}

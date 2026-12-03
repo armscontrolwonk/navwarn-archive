@@ -1,0 +1,52 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-03T10:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 51.16139,
+    "lon": 71.52417,
+    "radius_nm": 0.45
+   }
+  ],
+  "fir": "UACN",
+  "kind": "drone",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.1667,
+   "lon": 71.5167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "UACN",
+  "starts_at": "2026-12-03T07:00:00Z",
+  "upper": "1500FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-uacn/2026/K4296",
+ "issued_at": "2026-12-02T13:08:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "K4296",
+ "positions": [
+  [
+   51.16139,
+   71.52417
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE AREA RADIUS 0.45 NM ",
+ "text": "K4296/26 NOTAMN\nQ) UACN/QWULW/IV/BO /W /000/015/5110N07131E001\nA) UACN B) 2612030700 C) 2612031000\nE) UNMANNED ACFT WILL TAKE PLACE AREA RADIUS 0.45 NM \nCENTER 510941N 0713127E.\nF) GND G) 1500FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T08:00:00Z",
+ "extra": {
+  "fir": "LGGG",
+  "kind": "firing",
+  "location": "LGGG",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.1833,
+   "lon": 23.45,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LGGG",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T07:00:00Z",
+  "upper": "7300FT AMSL",
+  "upper_fl": 73
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-lggg/2026/B1832",
+ "issued_at": "2026-12-02T07:20:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "B1832",
+ "positions": [
+  [
+   41.16667,
+   23.44444
+  ],
+  [
+   41.2,
+   23.44444
+  ],
+  [
+   41.2,
+   23.45
+  ],
+  [
+   41.16667,
+   23.45
+  ],
+  [
+   41.16667,
+   23.44444
+  ]
+ ],
+ "series": "notam-lggg",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FIRING ACTIVITIES WILL TAKE PLACE WI MELENIKITSI SERRES",
+ "text": "B1832/26 NOTAMN\nQ) LGGG/QWMLW/IV/BO /W /000/073/4111N02327E002\nA) LGGG B) 2612100700 C) 2612100800\nE) FIRING ACTIVITIES WILL TAKE PLACE WI MELENIKITSI SERRES\nAREA AS FLW:\n411000N 0232640E - 411200N 0232640E - 411200N 0232700E\n411000N 0232700E - 411000N 0232640E.\nF) SFC G) 7300FT AMSL",
+ "year": 2026
+}

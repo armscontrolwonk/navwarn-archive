@@ -1,0 +1,102 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-03T22:00:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "exercise",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 45.95,
+   "lon": 22.7167,
+   "radius_nm": 64
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-03T06:00:00Z",
+  "upper": "FL105",
+  "upper_fl": 105
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-lrbb/2026/M7745",
+ "issued_at": "2026-12-02T11:50:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "M7745",
+ "positions": [
+  [
+   46.50417,
+   23.88889
+  ],
+  [
+   46.23861,
+   23.87111
+  ],
+  [
+   46.06667,
+   23.56667
+  ],
+  [
+   45.78333,
+   24.08333
+  ],
+  [
+   45.88333,
+   22.9
+  ],
+  [
+   45.84722,
+   22.15694
+  ],
+  [
+   45.72056,
+   21.59806
+  ],
+  [
+   45.81806,
+   21.30528
+  ],
+  [
+   45.72056,
+   21.59806
+  ],
+  [
+   45.84722,
+   22.15694
+  ],
+  [
+   45.88333,
+   22.9
+  ],
+  [
+   45.78333,
+   24.08333
+  ],
+  [
+   46.06667,
+   23.56667
+  ],
+  [
+   46.23861,
+   23.87111
+  ],
+  [
+   46.50417,
+   23.88889
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.   ",
+ "text": "M7745/26 NOTAMN\nQ) LRBB/QWELW/IV/BO /W /000/105/4557N02243E064\nA) LRBB B) 2612030600 C) 2612032200\nE) NAVIGATION WARNING.   \n   MIL FLT WILL TAKE PLACE INTO AN AREA BOUNDED BY 5NM EITHER SIDE\n   OF A STRAIGHT LINE CONNECTING THE FLW POINTS OF COORD:\n   463015N0235320E-461419N0235216E-460400N0233400E-454700N0240500E\n   455300N0225400E-455050N0220925E-454314N0213553E-454905N0211819E\n   454314N0213553E-455050N0220925E-455300N0225400E-454700N0240500E\n   460400N0233400E-461419N0235216E-463015N0235320E\n   FLT WILL BE COOR BTN CIV AND MIL ATC\nF) GND G) FL105",
+ "year": 2026
+}

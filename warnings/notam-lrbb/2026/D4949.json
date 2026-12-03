@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T13:30:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "firing",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.0333,
+   "lon": 24.2333,
+   "radius_nm": 2
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T06:30:00Z",
+  "upper": "21300FT AMSL",
+  "upper_fl": 213
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-lrbb/2026/D4949",
+ "issued_at": "2026-12-02T15:25:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "D4949",
+ "positions": [
+  [
+   44.05833,
+   24.25556
+  ],
+  [
+   44.01944,
+   24.24167
+  ],
+  [
+   44.02222,
+   24.21667
+  ],
+  [
+   44.06111,
+   24.22222
+  ],
+  [
+   44.05833,
+   24.25556
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DANGER AREA ACTIVATED.",
+ "text": "D4949/26 NOTAMN\nQ) LRBB/QRDCA/IV/BO /W /000/213/4402N02414E002\nA) LRBB B) 2612090630 C) 2612091330\nE) DANGER AREA ACTIVATED.\n   FRNG AND DEMOLITION OF EXPLOSIVES WILL TAKE PLACE\n   INTO THE FLW AREA:\n   440330N0241520E-440110N0241430E-440120N0241300E-440340N0241320E\n   440330N0241520E\n   EXPECT RADAR VECTORING\nF) GND G) 21300FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T16:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 59.675,
+    "lon": 30.07222,
+    "radius_nm": 3.24
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.6667,
+   "lon": 30.0667,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "05-10 0701-1659",
+  "starts_at": "2026-12-05T07:01:00Z",
+  "upper": "3050M AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-ulll/2026/Q3034",
+ "issued_at": "2026-12-03T06:10:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "Q3034",
+ "positions": [
+  [
+   59.675,
+   30.07222
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 6KM CENTRE 594030N0300420E.",
+ "text": "Q3034/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/100/5940N03004E004\nA)ULLL B)2612050701 C)2612101659\nD)05-10 0701-1659\nE)AIRSPACE CLSD WI CIRCLE RADIUS 6KM CENTRE 594030N0300420E.\nCLOSURE NOT AFFECT:\n- SKED INTL AND DOM FLTS VIA ATS RTE.\n- VIP FLTS AND SUPPORTING ACFT.\n- ACFT ARR TO/DEP FROM SANKT-PETERBURG/PULKOVO AD (NOT INCLUDING\n  VFR OPS BELOW LOWER SAFETY FL (HGT)).\nF)GND  G)3050M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T13:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.9667,
+   "lon": 121.4833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "2300-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T23:00:00Z",
+  "upper": "2800FT AMSL",
+  "upper_fl": 28
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-rcaa/2026/U3134",
+ "issued_at": "2026-12-02T03:54:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "U3134",
+ "positions": [
+  [
+   24.95194,
+   121.455
+  ],
+  [
+   24.97639,
+   121.5025
+  ],
+  [
+   24.975,
+   121.51722
+  ],
+  [
+   24.96222,
+   121.51306
+  ],
+  [
+   24.95444,
+   121.49139
+  ],
+  [
+   24.94194,
+   121.46611
+  ],
+  [
+   24.95194,
+   121.455
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3134/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/028/2458N12129E002\nA) RCAA\nB) 2612072300 C) 2701201300\nD) 2300-1300\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261119001401\n2.LCA:XINDIAN DISTRICT, NEW TAIPEI CITY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C10,\n  ACFT ARE CTN ADZ.\n4.COOR TEL:0939-600675, 0912-218136\n5.AREA AS FLW:\n245707N 1212718E\n245835N 1213009E\n245830N 1213102E\n245744N 1213047E\n245716N 1212929E\n245631N 1212758E\n245707N 1212718E\nF) SFC G) 2800FT AMSL",
+ "year": 2026
+}

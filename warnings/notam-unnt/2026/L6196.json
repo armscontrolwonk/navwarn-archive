@@ -1,0 +1,81 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 55.5,
+    "lon": 82.76667,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.6833,
+   "lon": 82.9833,
+   "radius_nm": 18
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "schedule": "DAILY 0400-0900",
+  "starts_at": "2026-12-10T04:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-03T07:41:29Z",
+ "id": "notam-unnt/2026/L6196",
+ "issued_at": "2026-12-03T03:26:00Z",
+ "last_seen": "2026-12-03T07:41:29Z",
+ "number": "L6196",
+ "positions": [
+  [
+   55.47389,
+   82.75389
+  ],
+  [
+   55.50028,
+   82.66722
+  ],
+  [
+   55.92028,
+   82.66139
+  ],
+  [
+   55.85944,
+   83.29667
+  ],
+  [
+   55.49583,
+   83.00194
+  ],
+  [
+   55.46917,
+   82.82694
+  ],
+  [
+   55.47389,
+   82.75389
+  ],
+  [
+   55.5,
+   82.76667
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-03T07:46:01Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "L6196/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/040/5541N08259E018\nA)UNNT B)2612100400 C)2612110900\nD)DAILY 0400-0900\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 552826N0824514E-553001N0824002E-555513N0823941E-\n         555134N0831748E-552945N0830007E-552809N0824937E-\n         552826N0824514E\n   300M AMSL-1000M AMSL.\n2. WI CIRCLE RADIUS 3KM CENTRE 553000N0824600E\n   GND-300M AMSL.\nF)GND  G)1000M AMSL",
+ "year": 2026
+}
