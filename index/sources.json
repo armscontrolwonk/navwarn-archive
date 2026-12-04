@@ -1,28 +1,28 @@
 {
  "counts": {
-  "active": 5412,
+  "active": 5358,
   "cancelled": 0,
   "expired": 4,
   "stale_source": 43,
-  "withdrawn": 27551
+  "withdrawn": 28000
  },
- "indexed": "2026-12-04T08:03:56Z",
+ "indexed": "2026-12-04T21:01:26Z",
  "sources": {
   "amsa": {
    "cadence_days": 8,
-   "count": 17,
+   "count": 16,
    "last_error": null,
-   "last_new": 1,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_new": 0,
+   "last_ok": "2026-12-04T20:57:07Z",
    "last_updated": 0,
-   "last_withdrawn": 0,
+   "last_withdrawn": 1,
    "newest_issued_at": "2026-12-03T12:55:00Z",
    "stale": false
   },
   "ccg": {
    "cadence_days": 3,
    "count": 1544,
-   "last_error": null,
+   "last_error": "2026-12-04T20:57:07Z RuntimeError: fetch failed https://nis.ccg-gcc.gc.ca/public/rest/messages/en/search?status=published&maxHits=50&page=1: <urlopen error timed out>",
    "last_new": 6,
    "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 9,
@@ -32,36 +32,36 @@
   },
   "daip": {
    "cadence_days": 2,
-   "count": 3828,
+   "count": 3778,
    "last_error": null,
-   "last_new": 730,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_new": 391,
+   "last_ok": "2026-12-04T20:57:07Z",
    "last_updated": 0,
-   "last_withdrawn": 664,
-   "newest_issued_at": "2026-12-04T08:01:00Z",
+   "last_withdrawn": 441,
+   "newest_issued_at": "2026-12-04T20:00:00Z",
    "stale": false
   },
   "faa_notam": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_ok": "2026-12-04T20:57:07Z",
    "stale": false
   },
   "kystverket": {
    "cadence_days": 8,
    "count": 3,
    "last_error": null,
-   "last_new": 0,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_new": 1,
+   "last_ok": "2026-12-04T20:57:07Z",
    "last_updated": 0,
-   "last_withdrawn": 0,
-   "newest_issued_at": "2026-12-02T18:30:00Z",
+   "last_withdrawn": 1,
+   "newest_issued_at": "2026-12-04T18:30:00Z",
    "stale": false
   },
   "nga_daily": {
    "cadence_days": 8,
    "count": 43,
-   "last_error": null,
+   "last_error": "2026-12-04T20:57:07Z RuntimeError: fetch failed https://msi.nga.mil/apology_objects/DailyMemIV.txt: <urlopen error [Errno -3] Temporary failure in name resolution>",
    "last_new": 0,
    "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
@@ -72,20 +72,20 @@
   "prip": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_ok": "2026-12-04T20:57:07Z",
    "stale": false
   },
   "ukho": {
    "cadence_days": 8,
-   "count": 24,
+   "count": 21,
    "last_error": null,
-   "last_new": 4,
-   "last_ok": "2026-12-04T08:00:05Z",
+   "last_new": 3,
+   "last_ok": "2026-12-04T20:57:07Z",
    "last_updated": 0,
-   "last_withdrawn": 0,
-   "newest_issued_at": "2026-12-03T23:16:00Z",
+   "last_withdrawn": 6,
+   "newest_issued_at": "2026-12-04T16:07:00Z",
    "stale": false
   }
  },
- "updated": "2026-12-04T08:00:05Z"
+ "updated": "2026-12-04T20:57:07Z"
 }

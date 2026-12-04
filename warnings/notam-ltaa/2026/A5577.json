@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T13:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "1000FT AMSL",
+  "lower_fl": 10,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.35,
+   "lon": 34.9667,
+   "radius_nm": 47
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0700-0900 1100-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T07:00:00Z",
+  "upper": "5000FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-ltaa/2026/A5577",
+ "issued_at": "2026-12-04T12:36:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "A5577",
+ "positions": [
+  [
+   35.93778,
+   34.18194
+  ],
+  [
+   35.93056,
+   34.61667
+  ],
+  [
+   36.75417,
+   35.76806
+  ],
+  [
+   36.93861,
+   35.55889
+  ],
+  [
+   35.93778,
+   34.18194
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FLT WILL TAKE PLACE WI ADANA MIL TMA:",
+ "text": "A5577/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /010/050/3621N03458E047\nA) LTAA B) 2612100700 C) 2612101300\nD) 0700-0900 1100-1300\nE) TEST FLT WILL TAKE PLACE WI ADANA MIL TMA:\n355616N0341055E 355550N0343700E 364515N0354605E \n365619N0353332E 355616N0341055E\nF) 1000FT AMSL G) 5000FT AMSL",
+ "year": 2026
+}

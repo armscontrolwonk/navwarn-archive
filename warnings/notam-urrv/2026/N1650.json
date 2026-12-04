@@ -1,0 +1,52 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T21:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 44.3,
+    "lon": 38.68333,
+    "radius_nm": 105.29
+   }
+  ],
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.3,
+   "lon": 38.6833,
+   "radius_nm": 106
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "starts_at": "2026-12-05T21:00:00Z",
+  "upper": "FL270",
+  "upper_fl": 270
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-urrv/2026/N1650",
+ "issued_at": "2026-12-04T18:14:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "N1650",
+ "positions": [
+  [
+   44.3,
+   38.68333
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 195KM CENTRE 441800N0384100E.",
+ "text": "N1650/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/270/4418N03841E106\nA)URRV B)2612052100 C)2612312100\nE)AIRSPACE CLSD WI CIRCLE RADIUS 195KM CENTRE 441800N0384100E.\nCLOSURE NOT AFFECT:\n- VIP FLTS AND SUPPORTING ACFT.\n- SKED INTL AND DOM FLTS VIA ATS RTE.\n- SKED ARR TO/DEP FROM CIVIL AERODROMES.\n- NON-SKED FLTS ON COOR.\nF)GND  G)FL270",
+ "year": 2026
+}

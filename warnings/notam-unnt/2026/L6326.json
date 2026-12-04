@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T09:30:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 55.16694,
+    "lon": 83.13333,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.1667,
+   "lon": 83.1333,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "schedule": "DAILY 0630-0730 0830-0930",
+  "starts_at": "2026-12-08T06:30:00Z",
+  "upper": "1850M AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-unnt/2026/L6326",
+ "issued_at": "2026-12-04T08:52:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "L6326",
+ "positions": [
+  [
+   55.16694,
+   83.13333
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 551001N0830800E.",
+ "text": "L6326/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/060/5510N08308E002\nA)UNNT B)2612080630 C)2612090930\nD)DAILY 0630-0730 0830-0930\nE)AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 551001N0830800E.\nF)GND  G)1850M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T14:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "exercise",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.5,
+   "lon": 28.3333,
+   "radius_nm": 16
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTBB",
+  "schedule": "0600-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T06:00:00Z",
+  "upper": "7000FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-ltbb/2026/A5574",
+ "issued_at": "2026-12-04T11:33:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "A5574",
+ "positions": [
+  [
+   40.53222,
+   28.01611
+  ],
+  [
+   40.43222,
+   28.26611
+  ],
+  [
+   40.41556,
+   28.64944
+  ],
+  [
+   40.47389,
+   28.66611
+  ],
+  [
+   40.49056,
+   28.51611
+  ],
+  [
+   40.63222,
+   28.11611
+  ],
+  [
+   40.53222,
+   28.01611
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FLIGHT WILL TAKE PLACE WI BANDIRMA MIL TMA:",
+ "text": "A5574/26 NOTAMN\nQ) LTBB/QWELW/IV/BO /W /000/070/4030N02820E016\nA) LTBB B) 2612090600 C) 2612121400\nD) 0600-1400\nE) TEST FLIGHT WILL TAKE PLACE WI BANDIRMA MIL TMA:\n403156N0280058E 402556N0281558E 402456N0283858E \n402826N0283958E 402926N0283058E 403756N0280658E 403156N0280058E\nF) SFC G) 7000FT AMSL",
+ "year": 2026
+}

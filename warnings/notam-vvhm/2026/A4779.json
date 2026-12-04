@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T14:20:00Z",
+ "extra": {
+  "fir": "VVHM",
+  "kind": "firing",
+  "location": "VVHM",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 11.95,
+   "lon": 109.3333,
+   "radius_nm": 6
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "VVHM",
+  "schedule": "DAILY 0000-0130 0210-0930 1240-1420",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T00:00:00Z",
+  "upper": "22500FT AMSL",
+  "upper_fl": 225
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-vvhm/2026/A4779",
+ "issued_at": "2026-12-04T11:37:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "A4779",
+ "positions": [
+  [
+   11.98333,
+   109.26667
+  ],
+  [
+   12.025,
+   109.4
+  ],
+  [
+   11.86667,
+   109.4
+  ],
+  [
+   11.93333,
+   109.26667
+  ],
+  [
+   11.98333,
+   109.26667
+  ]
+ ],
+ "series": "notam-vvhm",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG WILL TAKE PLACE WI: ",
+ "text": "A4779/26 NOTAMN \nQ) VVHM/QWMLW/IV/BO/W/000/225/1157N10920E006\nA) VVHM B) 2612150000 C) 2612161420 \nD) DAILY 0000-0130 0210-0930 1240-1420\nE) FRNG WILL TAKE PLACE WI: \n115900N1091600E - 120130N1092400E - 115200N1092400E - \n115600N1091600E - 115900N1091600E \nBRG: E NE (60 DEG - 85 DEG) \n- ALL FLIGHTS ARE PROHIBITED WITHIN THIS AREA.\nF) GND G) 22500FT AMSL",
+ "year": 2026
+}

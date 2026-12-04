@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-04T12:30:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "drone",
+  "location": "VABF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 19.0167,
+   "lon": 72.9,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VABF",
+  "schedule": "MON THU 0300-0800 1100-1230 TUE WED FRI SAT SUN 0300-1230",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T03:00:00Z",
+  "upper": "260FT AGL",
+  "upper_fl": 4
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-vabf/2026/A1989",
+ "issued_at": "2026-12-04T09:34:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "A1989",
+ "positions": [
+  [
+   19.02778,
+   72.89722
+  ],
+  [
+   19.005,
+   72.89806
+  ],
+  [
+   19.00472,
+   72.89278
+  ],
+  [
+   19.00972,
+   72.8925
+  ],
+  [
+   19.01,
+   72.89139
+  ],
+  [
+   19.01306,
+   72.89139
+  ],
+  [
+   19.01389,
+   72.89028
+  ],
+  [
+   19.0275,
+   72.88972
+  ],
+  [
+   19.02778,
+   72.89722
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DRONE OPS AT BPCL MUMBAI REFINERY WI THE AREA BOUNDED ",
+ "text": "A1989/26 NOTAMN\nQ) VABF/QWULW/IV/BO/W/000/004/1901N07254E001\nA) VABF B) 2612070300 C) 2703041230\nD) MON THU 0300-0800 1100-1230\n   TUE WED FRI SAT SUN 0300-1230\nE) DRONE OPS AT BPCL MUMBAI REFINERY WI THE AREA BOUNDED \n   BY COORD:\n   190140N0725350E (POINT 1)- 190018N0725353E (POINT 2)-\n   190017N0725334E (POINT 3)- 190035N0725333E (PONIT 4)-\n   190036N0725329E (POINT 5)- 190047N0725329E (POINT 6)-\n   190050N0725325E (POINT 7)- 190139N0725323E (POINT 8)-\n   190140N0725350E (POINT 1)\nF) SFC G) 260FT AGL",
+ "year": 2026
+}

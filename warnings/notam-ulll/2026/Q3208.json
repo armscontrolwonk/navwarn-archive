@@ -1,0 +1,105 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T16:55:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.45861,
+    "lon": 28.74667,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.35,
+   "lon": 28.7,
+   "radius_nm": 9
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "08-13 0701-1655",
+  "starts_at": "2026-12-08T07:01:00Z",
+  "upper": "1200M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-ulll/2026/Q3208",
+ "issued_at": "2026-12-04T17:01:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "Q3208",
+ "positions": [
+  [
+   60.31778,
+   28.95806
+  ],
+  [
+   60.23028,
+   28.84167
+  ],
+  [
+   60.22778,
+   28.60889
+  ],
+  [
+   60.32028,
+   28.48722
+  ],
+  [
+   60.40111,
+   28.53694
+  ],
+  [
+   60.43583,
+   28.625
+  ],
+  [
+   60.44861,
+   28.71194
+  ],
+  [
+   60.4725,
+   28.71417
+  ],
+  [
+   60.47167,
+   28.77667
+  ],
+  [
+   60.44694,
+   28.77972
+  ],
+  [
+   60.42417,
+   28.865
+  ],
+  [
+   60.40056,
+   28.92194
+  ],
+  [
+   60.31778,
+   28.95806
+  ],
+  [
+   60.45861,
+   28.74667
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Q3208/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/040/6021N02842E009\nA)ULLL B)2612080701 C)2612131655\nD)08-13 0701-1655\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 601904N0285729E-601349N0285030E-601340N0283632E-\n         601913N0282914E-602404N0283213E-602609N0283730E-\n         602655N0284243E-602821N0284251E-602818N0284636E-\n         602649N0284647E-602527N0285154E-602402N0285519E-\n         601904N0285729E.\n2. WI CIRCLE RADIUS 0.5KM CENTRE 602731N0284448E.\nF)GND  G)1200M AMSL",
+ "year": 2026
+}

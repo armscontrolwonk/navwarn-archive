@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T12:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "other",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 13.9167,
+   "lon": 75.4667,
+   "radius_nm": 71
+  },
+  "qcode": "QWYLW",
+  "queried_fir": "VOMF",
+  "schedule": "0130-1230",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T01:30:00Z",
+  "upper": "7000FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-04T20:57:07Z",
+ "id": "notam-vomf/2026/A3760",
+ "issued_at": "2026-12-04T09:50:00Z",
+ "last_seen": "2026-12-04T20:57:07Z",
+ "number": "A3760",
+ "positions": [
+  [
+   15.00194,
+   75.54639
+  ],
+  [
+   15.00194,
+   75.99833
+  ],
+  [
+   13.11833,
+   75.99861
+  ],
+  [
+   13.10972,
+   74.74389
+  ],
+  [
+   14.02361,
+   74.89333
+  ],
+  [
+   15.00194,
+   75.54639
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-04T21:01:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRBORNE GEOPHYSICAL SURVEY ACT WI AREA BOUNDED BY COORD:",
+ "text": "A3760/26 NOTAMN\nQ) VOMF/QWYLW/IV/BO/W/000/070/1355N07528E071\nA) VOMF B) 2612070130 C) 2701201230\nD) 0130-1230\nE) AIRBORNE GEOPHYSICAL SURVEY ACT WI AREA BOUNDED BY COORD:\n150007N0753247E-150007N0755954E-130706N0755955E-130635N0744438E-\n140125N0745336E-150007N0753247E\nF) SFC G) 7000FT AMSL",
+ "year": 2026
+}
