@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T12:00:00Z",
+ "extra": {
+  "fir": "RPHI",
+  "kind": "restricted",
+  "location": "RPHI",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 6.3167,
+   "lon": 126.15,
+   "radius_nm": 9
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RPHI",
+  "schedule": "0000-0300 0500-0800 1000-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T00:00:00Z",
+  "upper": "11000FT AMSL",
+  "upper_fl": 110
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-rphi/2026/B6389",
+ "issued_at": "2026-12-03T10:21:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "B6389",
+ "positions": [
+  [
+   6.44114,
+   126.07747
+  ],
+  [
+   6.43324,
+   126.23541
+  ],
+  [
+   6.20692,
+   126.22344
+  ],
+  [
+   6.21493,
+   126.07412
+  ],
+  [
+   6.44114,
+   126.07747
+  ]
+ ],
+ "series": "notam-rphi",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT WI:",
+ "text": "B6389/26 NOTAMN\nQ) RPHI/QRTCA/IV/BO /W /000/110/0619N12609E009\nA) RPHI B) 2612090000 C) 2612091200\nD) 0000-0300 0500-0800 1000-1200\nE) TEMPO RESTRICTED AREA ACT WI:\n062628.12N 1260438.91E - \n062559.65N 1261407.48E - \n061224.91N 1261324.40E - \n061253.76N 1260426.82E - \n062628.12N 1260438.91E\n(GOVERNOR GENEROSO, DAVAO ORIENTAL).\n\nRMK: LIVE FIRE EXER. ALL FLT NOT ALLOWED.\nF) SFC G) 11000FT AMSL",
+ "year": 2026
+}

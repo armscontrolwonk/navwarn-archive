@@ -1,0 +1,101 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.85556,
+    "lon": 34.01806,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.75,
+   "lon": 34.0,
+   "radius_nm": 9
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "DAILY 0701-2359",
+  "starts_at": "2026-12-05T07:01:00Z",
+  "upper": "7600M AMSL",
+  "upper_fl": 250
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-ulll/2026/Q3097",
+ "issued_at": "2026-12-03T13:19:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "Q3097",
+ "positions": [
+  [
+   60.69667,
+   33.81306
+  ],
+  [
+   60.70167,
+   34.10417
+  ],
+  [
+   60.64611,
+   33.80944
+  ],
+  [
+   60.69667,
+   33.81306
+  ],
+  [
+   60.86333,
+   33.81
+  ],
+  [
+   60.86472,
+   34.15194
+  ],
+  [
+   60.86083,
+   34.15722
+  ],
+  [
+   60.86028,
+   34.20056
+  ],
+  [
+   60.70194,
+   34.10306
+  ],
+  [
+   60.64611,
+   33.80944
+  ],
+  [
+   60.775,
+   33.81861
+  ],
+  [
+   60.86333,
+   33.81
+  ],
+  [
+   60.85556,
+   34.01806
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Q3097/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/250/6045N03400E009\nA)ULLL B)2612050701 C)2612102359\nD)DAILY 0701-2359\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 604148N0334847E-604206N0340615E-603846N0334834E-\n         604148N0334847E\n   7400M AMSL-7600M AMSL.\n2. AREA: 605148N0334836E-605153N0340907E-605139N0340926E-\n         605137N0341202E-604207N0340611E-603846N0334834E-\n         604630N0334907E-605148N0334836E\n   6110M AMSL-7400M AMSL.\n3. WI CIRCLE RADIUS 1KM CENTRE 605120N0340105E\n   SFC-7400M AMSL.\nF)SFC  G)7600M AMSL",
+ "year": 2026
+}

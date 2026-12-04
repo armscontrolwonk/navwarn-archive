@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T15:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "exercise",
+  "location": "LTBB",
+  "lower": "9000FT AMSL",
+  "lower_fl": 90,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.7833,
+   "lon": 28.1,
+   "radius_nm": 38
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-05T05:00:00Z",
+  "upper": "22500FT AMSL",
+  "upper_fl": 225
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-ltbb/2026/A5539",
+ "issued_at": "2026-12-03T12:23:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "A5539",
+ "positions": [
+  [
+   38.72278,
+   27.32444
+  ],
+  [
+   39.06167,
+   27.41111
+  ],
+  [
+   39.06833,
+   28.47639
+  ],
+  [
+   39.04167,
+   28.79417
+  ],
+  [
+   38.80139,
+   28.87917
+  ],
+  [
+   38.66361,
+   28.20306
+  ],
+  [
+   38.55611,
+   27.43056
+  ],
+  [
+   38.64611,
+   27.39417
+  ],
+  [
+   38.72278,
+   27.32444
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TRAINING FLIGHT WILL TAKE PLACE WI IZMIR TMA: 384322N0271928E ",
+ "text": "A5539/26 NOTAMN\nQ) LTBB/QWELW/IV/BO /W /090/225/3847N02806E038\nA) LTBB B) 2612050500 C) 2612051500\nE) TRAINING FLIGHT WILL TAKE PLACE WI IZMIR TMA: 384322N0271928E \n390342N0272440E 390406N0282835E 390230N0284739E 384805N0285245E \n383949N0281211E 383322N0272550E 383846N0272339E 384322N0271928E\nF) 9000FT AMSL G) 22500FT AMSL",
+ "year": 2026
+}

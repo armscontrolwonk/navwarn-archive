@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T11:00:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "drone",
+  "location": "RKRR",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.2833,
+   "lon": 126.5333,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RKRR",
+  "schedule": "15 2300-2359, 16 0000-1100 2300-2359, 17 0000-1100, 22 2300-2359, 23 0000-1100 2300-2359, 24 0000-1100, 29 2300-2359, 30 0000-1100 2300-2359, 31 0000-1100",
+  "starts_at": "2027-01-15T23:00:00Z",
+  "upper": "500FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-rkrr/2026/E5639",
+ "issued_at": "2026-12-04T04:46:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "E5639",
+ "positions": [
+  [
+   36.28806,
+   126.5375
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT AS FLW",
+ "text": "E5639/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/000/005/3617N12632E003\nA)RKRR B)2701152300 C)2701311100\nD)15 2300-2359, 16 0000-1100 2300-2359, 17 0000-1100, 22 2300-2359, \n23 0000-1100 2300-2359, 24 0000-1100, 29 2300-2359, 30 0000-1100 \n2300-2359, 31 0000-1100\nE)TEMPO RESTRICTED AREA ACT AS FLW\nA CIRCLE RADIUS 2NM CENTERED ON 361717N1263215E\nRMK:THIS AREA IS ESTABLISHED FOR DRONE FLIGHT\nF)SFC G)500FT AGL",
+ "year": 2026
+}

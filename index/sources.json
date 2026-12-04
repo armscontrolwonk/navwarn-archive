@@ -1,69 +1,69 @@
 {
  "counts": {
-  "active": 5353,
+  "active": 5412,
   "cancelled": 0,
   "expired": 4,
   "stale_source": 43,
-  "withdrawn": 26869
+  "withdrawn": 27551
  },
- "indexed": "2026-12-03T07:46:07Z",
+ "indexed": "2026-12-04T08:03:56Z",
  "sources": {
   "amsa": {
    "cadence_days": 8,
-   "count": 16,
+   "count": 17,
    "last_error": null,
-   "last_new": 2,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_new": 1,
+   "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
-   "last_withdrawn": 4,
-   "newest_issued_at": "2026-12-03T00:00:00Z",
+   "last_withdrawn": 0,
+   "newest_issued_at": "2026-12-03T12:55:00Z",
    "stale": false
   },
   "ccg": {
    "cadence_days": 3,
-   "count": 1556,
+   "count": 1544,
    "last_error": null,
-   "last_new": 5,
-   "last_ok": "2026-12-03T07:41:29Z",
-   "last_updated": 8,
-   "last_withdrawn": 16,
-   "newest_issued_at": "2026-12-03T00:41:00Z",
+   "last_new": 6,
+   "last_ok": "2026-12-04T08:00:05Z",
+   "last_updated": 9,
+   "last_withdrawn": 18,
+   "newest_issued_at": "2026-12-04T01:04:00Z",
    "stale": false
   },
   "daip": {
    "cadence_days": 2,
-   "count": 3762,
+   "count": 3828,
    "last_error": null,
-   "last_new": 732,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_new": 730,
+   "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
-   "last_withdrawn": 724,
-   "newest_issued_at": "2026-12-03T07:42:00Z",
+   "last_withdrawn": 664,
+   "newest_issued_at": "2026-12-04T08:01:00Z",
    "stale": false
   },
   "faa_notam": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_ok": "2026-12-04T08:00:05Z",
    "stale": false
   },
   "kystverket": {
    "cadence_days": 8,
    "count": 3,
    "last_error": null,
-   "last_new": 1,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_new": 0,
+   "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
-   "last_withdrawn": 2,
+   "last_withdrawn": 0,
    "newest_issued_at": "2026-12-02T18:30:00Z",
    "stale": false
   },
   "nga_daily": {
    "cadence_days": 8,
    "count": 43,
-   "last_error": "2026-12-03T07:41:29Z RuntimeError: fetch failed https://msi.nga.mil/apology_objects/DailyMemIV.txt: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "last_error": null,
    "last_new": 0,
-   "last_ok": "2026-12-01T02:27:03Z",
+   "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
    "last_withdrawn": 0,
    "newest_issued_at": "2026-03-10T21:15:00Z",
@@ -72,20 +72,20 @@
   "prip": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_ok": "2026-12-04T08:00:05Z",
    "stale": false
   },
   "ukho": {
    "cadence_days": 8,
-   "count": 20,
+   "count": 24,
    "last_error": null,
-   "last_new": 0,
-   "last_ok": "2026-12-03T07:41:29Z",
+   "last_new": 4,
+   "last_ok": "2026-12-04T08:00:05Z",
    "last_updated": 0,
    "last_withdrawn": 0,
-   "newest_issued_at": "2026-12-01T23:03:00Z",
+   "newest_issued_at": "2026-12-03T23:16:00Z",
    "stale": false
   }
  },
- "updated": "2026-12-03T07:41:29Z"
+ "updated": "2026-12-04T08:00:05Z"
 }

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-11T15:00:00Z",
+ "extra": {
+  "fir": "LGGG",
+  "kind": "drone",
+  "location": "LGGG",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.8,
+   "lon": 23.9333,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "LGGG",
+  "schedule": "DAILY 0600-1500",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T06:00:00Z",
+  "upper": "300FT AGL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-lggg/2026/A4478",
+ "issued_at": "2026-12-03T12:55:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "A4478",
+ "positions": [
+  [
+   37.86472,
+   23.82333
+  ],
+  [
+   37.86111,
+   23.95556
+  ],
+  [
+   37.81278,
+   24.00889
+  ],
+  [
+   37.76306,
+   23.97611
+  ],
+  [
+   37.7575,
+   23.90194
+  ],
+  [
+   37.81556,
+   23.81694
+  ],
+  [
+   37.86472,
+   23.82333
+  ]
+ ],
+ "series": "notam-lggg",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "A TEMPO RESTRICTED AREA IS ESTABLISHED WI ATHINAI FIR AS FLW: ",
+ "text": "A4478/26 NOTAMN\nQ) LGGG/QRTCA/IV/BO /W /000/030/3748N02356E006\nA) LGGG B) 2612100600 C) 2701111500\nD) DAILY 0600-1500\nE) A TEMPO RESTRICTED AREA IS ESTABLISHED WI ATHINAI FIR AS FLW: \nAREA: 375153N 0234924E - 375140N 0235720E - 374846N 0240032E - \n374547N 0235834E - 374527N 0235407E - 374856N 0234901E - 375153N \n0234924E (KERATEA-LAGONISI)\nATHINAI VENIZELOS CTR/ATZ AFFECTED \n2. TYPE OF RESTRICTION: UAV ELECTRIC NETWORK INSPECTION\n3. REMARKS: \n3.1 OTHER UAV FLT ARE SUSPENDED.\n3.2 OTHER FLT IN CONTACT WITH ATHINAI APP- VENIZELOS TWR, ARE NOT \nAFFECTED\n3.3 OPERATOR SHALL CALL ATHINAI APP / VENIZELOS TWR PRIOR, AFTER \nACTIVITY AND KEEP IN CONTACT DURING OPS\n3.4 ACTIVITY SHALL BE ENDED IF REQUIRED BY APPROPRIATE ATC UNIT.\nF) GND G) 300FT AGL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-28T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "rocket",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.4167,
+   "lon": 142.5667,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "2300/0800",
+  "shape": "polygon",
+  "starts_at": "2027-01-26T23:00:00Z",
+  "upper": "2915FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-rjjj/2026/P6116",
+ "issued_at": "2026-12-04T05:45:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "P6116",
+ "positions": [
+  [
+   43.43472,
+   142.55528
+  ],
+  [
+   43.42361,
+   142.59056
+  ],
+  [
+   43.42194,
+   142.58972
+  ],
+  [
+   43.43333,
+   142.55444
+  ],
+  [
+   43.43472,
+   142.55528
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER",
+ "text": "P6116/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/030/4325N14234E002\nA)RJJJ B)2701262300 C)2701280800\nD)2300/0800\nE)FRNG EXER\n1.WEAPON: MINE BREACHING ROCKET SYSTEM\n2.AREA  : BOUNDED BY FLW POINTS\n          432605N1423319E - 432525N1423526E -\n          432519N1423523E - 432600N1423316E -\n          432605N1423319E\n          (SORACHI-GUN IN HOKKAIDO)\n          (KAMIFURANO MANEUVERING AREA)\n3.RMK   : SOURCE/JSDF-G(RJCA)\nF)SFC G)2915FT AMSL",
+ "year": 2026
+}

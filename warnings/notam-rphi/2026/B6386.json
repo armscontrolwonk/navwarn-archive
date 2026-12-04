@@ -1,0 +1,87 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-15T13:00:00Z",
+ "extra": {
+  "fir": "RPHI",
+  "kind": "drone",
+  "location": "RPHI",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 14.95,
+   "lon": 119.7667,
+   "radius_nm": 31
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RPHI",
+  "schedule": "0000-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-06T00:00:00Z",
+  "upper": "20000FT AMSL",
+  "upper_fl": 200
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-rphi/2026/B6386",
+ "issued_at": "2026-12-03T09:35:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "B6386",
+ "positions": [
+  [
+   15.20676,
+   120.16983
+  ],
+  [
+   15.21502,
+   120.20156
+  ],
+  [
+   14.9455,
+   120.17399
+  ],
+  [
+   14.88194,
+   120.13472
+  ],
+  [
+   14.78194,
+   120.13472
+  ],
+  [
+   14.78194,
+   120.02306
+  ],
+  [
+   14.61861,
+   119.73456
+  ],
+  [
+   14.68194,
+   119.33472
+  ],
+  [
+   14.95648,
+   120.00855
+  ],
+  [
+   15.09014,
+   120.0731
+  ],
+  [
+   15.20676,
+   120.16983
+  ]
+ ],
+ "series": "notam-rphi",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UAS FLT OPS WILL TAKE PLACE WI:",
+ "text": "B6386/26 NOTAMN\nQ) RPHI/QWULW/IV/BO /W /000/200/1457N11946E031\nA) RPHI B) 2612060000 C) 2612151300\nD) 0000-1300\nE) UAS FLT OPS WILL TAKE PLACE WI:\n151224.35N 1201011.39E - \n151254.07N 1201205.63E - \n145643.80N 1201026.36E - \n145255.00N 1200805.00E - \n144655.00N 1200805.00E - \n144655.00N 1200123.00E -\n143707.00N 1194404.40E - \n144055.00N 1192005.00E - \n145723.32N 1200030.77E - \n150524.50N 1200423.16E - \n151224.35N 1201011.39E\n(IMTA 1E).\nF) SFC G) 20000FT AMSL",
+ "year": 2026
+}

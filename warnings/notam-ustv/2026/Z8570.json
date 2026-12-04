@@ -1,0 +1,69 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T13:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 61.09972,
+    "lon": 70.19917,
+    "radius_nm": 2.7
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.0833,
+   "lon": 70.1,
+   "radius_nm": 8
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0400-1300",
+  "starts_at": "2026-12-08T04:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-ustv/2026/Z8570",
+ "issued_at": "2026-12-03T08:57:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "Z8570",
+ "positions": [
+  [
+   61.09972,
+   70.19917
+  ],
+  [
+   61.18806,
+   70.00278
+  ],
+  [
+   61.09972,
+   70.19917
+  ],
+  [
+   60.96583,
+   70.18194
+  ],
+  [
+   61.09972,
+   70.19917
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8570/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/040/6105N07006E008\nA)USTV B)2612080400 C)2612131300\nD)DAILY 0400-1300\nE)AIRSPACE CLSD AS FLW:\n1. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n   610559N0701157E-611117N0700010E.\n   500M AMSL-1000M AMSL.\n2. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n   610559N0701157E-605757N0701055E.\n   500M AMSL-1000M AMSL.\n3. WI CIRCLE RADIUS 5KM CENTRE 610559N0701157E\n   SFC-500M AMSL.\nF)SFC  G)1000M AMSL",
+ "year": 2026
+}

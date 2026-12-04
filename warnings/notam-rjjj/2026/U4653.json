@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T08:33:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.8,
+   "lon": 137.8333,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2155/0833",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T21:55:00Z",
+  "upper": "1411FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-rjjj/2026/U4653",
+ "issued_at": "2026-12-04T06:30:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "U4653",
+ "positions": [
+  [
+   34.80667,
+   137.82889
+  ],
+  [
+   34.79389,
+   137.82889
+  ],
+  [
+   34.79389,
+   137.82139
+  ],
+  [
+   34.80667,
+   137.82139
+  ],
+  [
+   34.80667,
+   137.82889
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4653/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/015/3448N13750E002\nA)RJJJ B)2612312155 C)2702170833\nD)2155/0833\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n344824N1374944E - 344738N1374944E - 344738N1374917E - 344824N1374917E\n- 344824N1374944E \n(IWATA-SHI ,HAMAMATSU-SHI IN SHIZUOKA)\nWT: 15KG\nFLT TIME:  HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)1411FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-05T15:00:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 58.45,
+   "lon": 32.9,
+   "radius_nm": 14
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "04 05 0700-1500",
+  "shape": "polygon",
+  "starts_at": "2026-12-04T07:00:00Z",
+  "upper": "300M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-04T08:00:05Z",
+ "id": "notam-ulll/2026/Q3062",
+ "issued_at": "2026-12-03T08:16:00Z",
+ "last_seen": "2026-12-04T08:00:05Z",
+ "number": "Q3062",
+ "positions": [
+  [
+   58.53806,
+   32.50139
+  ],
+  [
+   58.535,
+   32.66306
+  ],
+  [
+   58.535,
+   32.66306
+  ],
+  [
+   58.52833,
+   32.75056
+  ],
+  [
+   58.48444,
+   33.01639
+  ],
+  [
+   58.42917,
+   33.16056
+  ],
+  [
+   58.41528,
+   33.19806
+  ],
+  [
+   58.39028,
+   33.23833
+  ],
+  [
+   58.35611,
+   33.29333
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-04T08:03:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Q3062/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/010/5827N03254E014\nA)ULLL B)2612040700 C)2612051500\nD)04 05 0700-1500\nE)AIRSPACE CLSD AS FLW:\n1. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n   583217N0323005E-583206N0323947E.\n   SFC-240M AMSL.\n2. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n   583206N0323947E-583142N0324502E-582904N0330059E-582545N0330938E-\n   582455N0331153E-582325N0331418E-582122N0331736E.\n   SFC-300M AMSL.\nF)SFC  G)300M AMSL",
+ "year": 2026
+}
