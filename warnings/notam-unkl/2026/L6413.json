@@ -1,0 +1,98 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-07T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.32444,
+    "lon": 92.67556,
+    "radius_nm": 0.27
+   },
+   {
+    "lat": 56.23806,
+    "lon": 92.66472,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "UNKL",
+  "kind": "restricted",
+  "location": "UNKL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.3167,
+   "lon": 92.6333,
+   "radius_nm": 7
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNKL",
+  "schedule": "06 07 0300-1100",
+  "starts_at": "2026-12-06T03:00:00Z",
+  "upper": "750M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-05T07:58:00Z",
+ "id": "notam-unkl/2026/L6413",
+ "issued_at": "2026-12-05T07:33:00Z",
+ "last_seen": "2026-12-05T07:58:00Z",
+ "number": "L6413",
+ "positions": [
+  [
+   56.37639,
+   92.74861
+  ],
+  [
+   56.30472,
+   92.8225
+  ],
+  [
+   56.21806,
+   92.69611
+  ],
+  [
+   56.22889,
+   92.60722
+  ],
+  [
+   56.255,
+   92.55667
+  ],
+  [
+   56.28917,
+   92.56778
+  ],
+  [
+   56.33278,
+   92.45444
+  ],
+  [
+   56.35639,
+   92.51222
+  ],
+  [
+   56.37639,
+   92.74861
+  ],
+  [
+   56.32444,
+   92.67556
+  ],
+  [
+   56.23806,
+   92.66472
+  ]
+ ],
+ "series": "notam-unkl",
+ "source": {
+  "fetched_at": "2026-12-05T08:02:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "L6413/26 NOTAMN\nQ)UNKL/QRTCA/IV/BO/W/000/030/5619N09238E007\nA)UNKL B)2612060300 C)2612071100\nD)06 07 0300-1100\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 562235N0924455E-561817N0924921E-561305N0924146E-\n         561344N0923626E-561518N0923324E-561721N0923404E-\n         561958N0922716E-562123N0923044E-562235N0924455E\n   450M AMSL-750M AMSL.\n2. WI CIRCLE RADIUS 0.5KM CENTRE 561928N0924032E\n   GND-750M AMSL.\n3. WI CIRCLE RADIUS 0.5KM CENTRE 561417N0923953E\n   GND-750M AMSL.\nF)GND  G)750M AMSL",
+ "year": 2026
+}

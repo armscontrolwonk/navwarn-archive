@@ -1,0 +1,130 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 43.86611,
+    "lon": 132.07694,
+    "radius_nm": 0.54
+   },
+   {
+    "lat": 43.76611,
+    "lon": 132.11333,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.8667,
+   "lon": 132.3667,
+   "radius_nm": 14
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "DAILY 2300-0900",
+  "starts_at": "2026-12-07T23:00:00Z",
+  "upper": "1200M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-05T07:58:00Z",
+ "id": "notam-uhhh/2026/Y0903",
+ "issued_at": "2026-12-05T04:38:00Z",
+ "last_seen": "2026-12-05T07:58:00Z",
+ "number": "Y0903",
+ "positions": [
+  [
+   44.02222,
+   132.55222
+  ],
+  [
+   43.97083,
+   132.47028
+  ],
+  [
+   43.90361,
+   132.27694
+  ],
+  [
+   43.83528,
+   132.17056
+  ],
+  [
+   43.71972,
+   132.26528
+  ],
+  [
+   43.69222,
+   132.26361
+  ],
+  [
+   43.67556,
+   132.22361
+  ],
+  [
+   43.76861,
+   132.08306
+  ],
+  [
+   43.85333,
+   132.08194
+  ],
+  [
+   43.86167,
+   132.06167
+  ],
+  [
+   43.8775,
+   132.06861
+  ],
+  [
+   43.87194,
+   132.09472
+  ],
+  [
+   43.89389,
+   132.10583
+  ],
+  [
+   43.95,
+   132.20778
+  ],
+  [
+   43.99,
+   132.37028
+  ],
+  [
+   44.05944,
+   132.51611
+  ],
+  [
+   44.02222,
+   132.55222
+  ],
+  [
+   43.86611,
+   132.07694
+  ],
+  [
+   43.76611,
+   132.11333
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-05T08:02:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y0903/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/040/4352N13222E014\nA)UHHH B)2612072300 C)2612120900\nD)DAILY 2300-0900\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 440120N1323308E-435815N1322813E-435413N1321637E-\n         435007N1321014E-434311N1321555E-434132N1321549E-\n         434032N1321325E-434607N1320459E-435112N1320455E-\n         435142N1320342E-435239N1320407E-435219N1320541E-\n         435338N1320621E-435700N1321228E-435924N1322213E-\n         440334N1323058E-440120N1323308E\n   500M AMSL-1200M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 435158N1320437E\n   SFC-1200M AMSL.\n3. WI CIRCLE RADIUS 1KM CENTRE 434558N1320648E\n   SFC-1200M AMSL.\nF)SFC  G)1200M AMSL",
+ "year": 2026
+}

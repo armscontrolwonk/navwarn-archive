@@ -1,0 +1,85 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.01944,
+    "lon": 51.18194,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.75,
+   "lon": 50.95,
+   "radius_nm": 18
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0800-1200",
+  "starts_at": "2026-12-08T08:00:00Z",
+  "upper": "750M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-05T07:58:00Z",
+ "id": "notam-ussv/2026/Z8713",
+ "issued_at": "2026-12-05T04:17:00Z",
+ "last_seen": "2026-12-05T07:58:00Z",
+ "number": "Z8713",
+ "positions": [
+  [
+   56.495,
+   50.70861
+  ],
+  [
+   56.52333,
+   50.7525
+  ],
+  [
+   56.58472,
+   50.83861
+  ],
+  [
+   56.6125,
+   50.91
+  ],
+  [
+   56.72472,
+   51.11667
+  ],
+  [
+   56.84333,
+   51.25944
+  ],
+  [
+   56.92972,
+   51.30556
+  ],
+  [
+   57.01944,
+   51.18194
+  ],
+  [
+   57.01944,
+   51.18194
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-05T08:02:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8713/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/030/5645N05057E018\nA)USSV B)2612080800 C)2612091200\nD)DAILY 0800-1200\nE)AIRSPACE CLSD AS FLW:\n1. WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:\n   562942N0504231E-563124N0504509E-563505N0505019E-563645N0505436E-\n   564329N0510700E-565036N0511534E-565547N0511820E-570110N0511055E.\n   500M AMSL-750M AMSL.\n2. WI CIRCLE RADIUS 0.1KM CENTRE 570110N0511055E\n   GND-750M AMSL.\nF)GND  G)750M AMSL",
+ "year": 2026
+}

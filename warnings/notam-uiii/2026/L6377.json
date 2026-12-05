@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T12:00:00Z",
+ "extra": {
+  "fir": "UIII",
+  "kind": "restricted",
+  "location": "UIII",
+  "lower": "500M AMSL",
+  "lower_fl": 10,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.45,
+   "lon": 103.5,
+   "radius_nm": 14
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UIII",
+  "schedule": "06 0400-1200, 07-11 0200-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-06T04:00:00Z",
+  "upper": "820M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-05T07:58:00Z",
+ "id": "notam-uiii/2026/L6377",
+ "issued_at": "2026-12-05T04:02:00Z",
+ "last_seen": "2026-12-05T07:58:00Z",
+ "number": "L6377",
+ "positions": [
+  [
+   56.3975,
+   103.10639
+  ],
+  [
+   56.42722,
+   103.1625
+  ],
+  [
+   56.46861,
+   103.45667
+  ],
+  [
+   56.46333,
+   103.70583
+  ],
+  [
+   56.50889,
+   103.90111
+  ]
+ ],
+ "series": "notam-uiii",
+ "source": {
+  "fetched_at": "2026-12-05T08:02:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 1.5KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "L6377/26 NOTAMN\nQ)UIII/QRTCA/IV/BO/W/010/030/5627N10330E014\nA)UIII B)2612060400 C)2612111200\nD)06 0400-1200, 07-11 0200-1200\nE)AIRSPACE CLSD WI 1.5KM EITHER SIDE OF LINE JOINING POINTS:\n562351N1030623E-562538N1030945E-562807N1032724E-\n562748N1034221E-563032N1035404E.\nF)500M AMSL  G)820M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,86 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-07T15:00:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 45.2,
+   "lon": 41.9,
+   "radius_nm": 5
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "shape": "polygon",
+  "starts_at": "2026-12-07T09:00:00Z",
+  "upper": "50M AGL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-05T07:58:00Z",
+ "id": "notam-urrv/2026/N1689",
+ "issued_at": "2026-12-05T06:45:00Z",
+ "last_seen": "2026-12-05T07:58:00Z",
+ "number": "N1689",
+ "positions": [
+  [
+   45.14639,
+   41.97167
+  ],
+  [
+   45.17833,
+   41.94583
+  ],
+  [
+   45.20028,
+   41.89833
+  ],
+  [
+   45.22667,
+   41.85
+  ],
+  [
+   45.25944,
+   41.85
+  ],
+  [
+   45.25944,
+   41.84306
+  ],
+  [
+   45.22111,
+   41.84278
+  ],
+  [
+   45.19528,
+   41.89083
+  ],
+  [
+   45.17389,
+   41.93917
+  ],
+  [
+   45.14333,
+   41.96361
+  ],
+  [
+   45.14639,
+   41.97167
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-05T08:02:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "N1689/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/999/4512N04154E005\nA)URRV B)2612070900 C)2612071500\nE)AIRSPACE CLSD WI AREA:\n450847N0415818E-451042N0415645E-451201N0415354E-451336N0415100E-\n451534N0415100E-451534N0415035E-451316N0415034E-451143N0415327E-\n451026N0415621E-450836N0415749E-450847N0415818E.\nF)GND  G)50M AGL",
+ "year": 2026
+}
