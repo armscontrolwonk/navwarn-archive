@@ -1,0 +1,73 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T16:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.26694,
+    "lon": 46.51194,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.2833,
+   "lon": 46.55,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "schedule": "DAILY 0600-1600",
+  "starts_at": "2026-12-08T06:00:00Z",
+  "upper": "700M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-06T20:40:04Z",
+ "id": "notam-uuwv/2026/H5468",
+ "issued_at": "2026-12-06T13:09:00Z",
+ "last_seen": "2026-12-06T20:40:04Z",
+ "number": "H5468",
+ "positions": [
+  [
+   56.3125,
+   46.51194
+  ],
+  [
+   56.32667,
+   46.53306
+  ],
+  [
+   56.30167,
+   46.56333
+  ],
+  [
+   56.23028,
+   46.55028
+  ],
+  [
+   56.3125,
+   46.51194
+  ],
+  [
+   56.26694,
+   46.51194
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-06T20:42:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "H5468/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/030/5617N04633E003\nA)UUWV B)2612080600 C)2612131600\nD)DAILY 0600-1600\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 561845N0463043E-561936N0463159E-561806N0463348E-\n         561349N0463301E-561845N0463043E\n   300M AMSL-700M AMSL.\n2. WI CIRCLE RADIUS 2KM CENTRE 561601N0463043E\n   GND-700M AMSL.\nF)GND  G)700M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,105 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.11667,
+    "lon": 65.45,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.1333,
+   "lon": 65.4833,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "07-10 1500-2359",
+  "starts_at": "2026-12-07T15:00:00Z",
+  "upper": "250M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-06T20:40:04Z",
+ "id": "notam-ustv/2026/Z8858",
+ "issued_at": "2026-12-06T17:56:00Z",
+ "last_seen": "2026-12-06T20:40:04Z",
+ "number": "Z8858",
+ "positions": [
+  [
+   57.19167,
+   65.45833
+  ],
+  [
+   57.19,
+   65.46333
+  ],
+  [
+   57.18722,
+   65.46083
+  ],
+  [
+   57.18722,
+   65.45778
+  ],
+  [
+   57.18556,
+   65.45778
+  ],
+  [
+   57.18583,
+   65.46111
+  ],
+  [
+   57.18722,
+   65.46139
+  ],
+  [
+   57.18972,
+   65.46389
+  ],
+  [
+   57.16194,
+   65.54139
+  ],
+  [
+   57.07139,
+   65.52389
+  ],
+  [
+   57.09583,
+   65.44222
+  ],
+  [
+   57.15333,
+   65.38528
+  ],
+  [
+   57.19167,
+   65.45833
+  ],
+  [
+   57.11667,
+   65.45
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-06T20:42:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8858/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/5708N06529E004\nA)USTV B)2612071500 C)2612102359\nD)07-10 1500-2359\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571130N0652730E-571124N0652748E-571114N0652739E-\n         571114N0652728E-571108N0652728E-571109N0652740E-\n         571114N0652741E-571123N0652750E-570943N0653229E-\n         570417N0653126E-570545N0652632E-570912N0652307E-\n         571130N0652730E\n   110M AMSL-250M AMSL.\n2. WI CIRCLE RADIUS 0.2KM CENTRE 570700N0652700E\n   GND-250M AMSL.\nF)GND  G)250M AMSL",
+ "year": 2026
+}

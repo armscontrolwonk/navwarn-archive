@@ -1,0 +1,118 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T18:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 61.14472,
+    "lon": 62.59333,
+    "radius_nm": 0.11
+   },
+   {
+    "lat": 61.16778,
+    "lon": 62.69167,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.15,
+   "lon": 62.4833,
+   "radius_nm": 18
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0100-1800",
+  "starts_at": "2026-12-08T01:00:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-06T20:40:04Z",
+ "id": "notam-ussv/2026/Z8834",
+ "issued_at": "2026-12-06T12:27:00Z",
+ "last_seen": "2026-12-06T20:40:04Z",
+ "number": "Z8834",
+ "positions": [
+  [
+   61.27556,
+   62.48361
+  ],
+  [
+   61.30389,
+   62.57306
+  ],
+  [
+   61.26222,
+   62.76444
+  ],
+  [
+   61.25111,
+   62.78833
+  ],
+  [
+   61.23639,
+   62.80333
+  ],
+  [
+   61.21972,
+   62.83861
+  ],
+  [
+   61.20889,
+   62.87222
+  ],
+  [
+   61.19306,
+   62.9
+  ],
+  [
+   60.94083,
+   62.89306
+  ],
+  [
+   61.02,
+   62.41333
+  ],
+  [
+   61.19889,
+   62.00722
+  ],
+  [
+   61.36056,
+   62.075
+  ],
+  [
+   61.31639,
+   62.39528
+  ],
+  [
+   61.27556,
+   62.48361
+  ],
+  [
+   61.14472,
+   62.59333
+  ],
+  [
+   61.16778,
+   62.69167
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-06T20:42:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8834/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/010/6109N06229E018\nA)USSV B)2612080100 C)2612131800\nD)DAILY 0100-1800\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 611632N0622901E-611814N0623423E-611544N0624552E-\n         611504N0624718E-611411N0624812E-611311N0625019E-\n         611232N0625220E-611135N0625400E-605627N0625335E-\n         610112N0622448E-611156N0620026E-612138N0620430E-\n         611859N0622343E-611632N0622901E\n   100M AMSL-200M AMSL.\n2. WI CIRCLE RADIUS 0.2KM CENTRE 610841N0623536E\n   GND-200M AMSL.\n3. WI CIRCLE RADIUS 0.2KM CENTRE 611004N0624130E\n   GND-200M AMSL.\nF)GND  G)200M AMSL",
+ "year": 2026
+}
