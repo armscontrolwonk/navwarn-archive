@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T12:00:00Z",
+ "extra": {
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.9333,
+   "lon": 56.5,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T10:00:00Z",
+  "upper": "340M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-06T07:44:29Z",
+ "id": "notam-ussv/2026/Z8811",
+ "issued_at": "2026-12-06T05:33:00Z",
+ "last_seen": "2026-12-06T07:44:29Z",
+ "number": "Z8811",
+ "positions": [
+  [
+   57.92722,
+   56.50944
+  ],
+  [
+   57.93111,
+   56.4875
+  ],
+  [
+   57.93333,
+   56.48944
+  ],
+  [
+   57.93,
+   56.51139
+  ],
+  [
+   57.92694,
+   56.50972
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-06T07:47:24Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "Z8811/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5756N05630E001\nA)USSV B)2612081000 C)2612081200\nE)AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:\n575538N0563034E-575552N0562915E-575600N0562922E-\n575548N0563041E-575537N0563035E\nF)GND  G)340M AMSL",
+ "year": 2026
+}

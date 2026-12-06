@@ -1,0 +1,40 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "fir": "UHMM",
+  "kind": "route",
+  "location": "UHMM",
+  "lower": "FL085",
+  "lower_fl": 85,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 58.1333,
+   "lon": 160.9333,
+   "radius_nm": 206
+  },
+  "qcode": "QARLC",
+  "queried_fir": "UHMM",
+  "starts_at": "2026-12-08T00:00:00Z",
+  "upper": "FL540",
+  "upper_fl": 540
+ },
+ "first_seen": "2026-12-06T07:44:29Z",
+ "id": "notam-uhmm/2026/Y0952",
+ "issued_at": "2026-12-06T05:32:00Z",
+ "last_seen": "2026-12-06T07:44:29Z",
+ "number": "Y0952",
+ "positions": [],
+ "series": "notam-uhmm",
+ "source": {
+  "fetched_at": "2026-12-06T07:47:24Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "Y0952/26 NOTAMN\nQ)UHMM/QARLC/IV/NBO/E/085/540/5808N16056E206\nA)UHMM B)2612080000 C)2612102359\nE)ATS RTE SEGMENTS CLSD:\n  G101 ORTIR-OSBAT FL085-FL265,\n  G115 BAGMO-TIGBI FL095-FL265,\n  T657 TILICHIKI NDB(TK)-OKLED FL265-FL540.\nF)FL085  G)FL540",
+ "year": 2026
+}

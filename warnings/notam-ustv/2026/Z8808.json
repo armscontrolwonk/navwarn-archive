@@ -1,0 +1,40 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "route",
+  "location": "USTV",
+  "lower": "FL055",
+  "lower_fl": 55,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.5167,
+   "lon": 76.2,
+   "radius_nm": 27
+  },
+  "qcode": "QARLC",
+  "queried_fir": "USTV",
+  "starts_at": "2026-12-08T00:00:00Z",
+  "upper": "FL540",
+  "upper_fl": 540
+ },
+ "first_seen": "2026-12-06T07:44:29Z",
+ "id": "notam-ustv/2026/Z8808",
+ "issued_at": "2026-12-06T05:33:00Z",
+ "last_seen": "2026-12-06T07:44:29Z",
+ "number": "Z8808",
+ "positions": [],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-06T07:47:24Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "Z8808/26 NOTAMN\nQ)USTV/QARLC/IV/NBO/E/055/540/6031N07612E027\nA)USTV B)2612080000 C)2612102359\nE)ATS RTE SEGMENTS CLSD:\n  G715 BAGIK-BENIG FL055-FL265,\n  R362 LOREK-NIZHNEVARTOVSK DVOR/DME(NWK) FL055-FL540,\n  T660 BAGIK-BENIG FL265-FL540.\nF)FL055  G)FL540",
+ "year": 2026
+}
