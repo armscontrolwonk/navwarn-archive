@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-26T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.9333,
+   "lon": 140.9167,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2026-12-19T00:00:00Z",
+  "upper": "1641FT AMSL",
+  "upper_fl": 17
+ },
+ "first_seen": "2026-12-07T08:27:50Z",
+ "id": "notam-rjjj/2026/U4670",
+ "issued_at": "2026-12-07T05:02:00Z",
+ "last_seen": "2026-12-07T08:27:50Z",
+ "number": "U4670",
+ "positions": [
+  [
+   36.94528,
+   140.90806
+  ],
+  [
+   36.94222,
+   140.91444
+  ],
+  [
+   36.93917,
+   140.91056
+  ],
+  [
+   36.93167,
+   140.92167
+  ],
+  [
+   36.92806,
+   140.90278
+  ],
+  [
+   36.94528,
+   140.90806
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-07T08:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4670/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/017/3656N14055E002\nA)RJJJ B)2612190000 C)2612260700\nD)0000/0700\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n365643N1405429E - 365632N1405452E - 365621N1405438E - 365554N1405518E\n- 365541N1405410E - 365643N1405429E \n(IWAKI-SHI IN FUKUSHIMA)\nWT: 1.1KG\nF)SFC G)1641FT AMSL",
+ "year": 2026
+}

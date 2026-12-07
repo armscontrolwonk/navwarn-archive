@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T14:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.4,
+   "lon": 140.0667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0600/1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-12T06:00:00Z",
+  "upper": "1500FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-07T08:27:50Z",
+ "id": "notam-rjjj/2026/U4662",
+ "issued_at": "2026-12-07T01:07:00Z",
+ "last_seen": "2026-12-07T08:27:50Z",
+ "number": "U4662",
+ "positions": [
+  [
+   35.41194,
+   140.06028
+  ],
+  [
+   35.41194,
+   140.07167
+  ],
+  [
+   35.39833,
+   140.07167
+  ],
+  [
+   35.39833,
+   140.06028
+  ],
+  [
+   35.41194,
+   140.06028
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-07T08:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4662/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/015/3524N14004E002\nA)RJJJ B)2612120600 C)2612131400\nD)0600/1400\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n352443N1400337E - 352443N1400418E - 352354N1400418E - 352354N1400337E\n- 352443N1400337E \n(SODEGAURA-SHI IN CHIBA)\nWT: 4.3KG\nNUMBER: 2\nF)SFC G)1500FT AMSL",
+ "year": 2026
+}

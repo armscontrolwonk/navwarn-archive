@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T14:30:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.95,
+   "lon": 101.55,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "18-19 1500-1900 20 1100-1430",
+  "shape": "polygon",
+  "starts_at": "2026-12-18T15:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-07T08:27:50Z",
+ "id": "notam-wmfc/2026/A5021",
+ "issued_at": "2026-12-07T04:06:00Z",
+ "last_seen": "2026-12-07T08:27:50Z",
+ "number": "A5021",
+ "positions": [
+  [
+   2.95778,
+   101.55222
+  ],
+  [
+   2.95528,
+   101.55333
+  ],
+  [
+   2.95389,
+   101.55083
+  ],
+  [
+   2.95667,
+   101.54972
+  ],
+  [
+   2.95778,
+   101.55222
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-07T08:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:",
+ "text": "A5021/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/005/0257N10133E001\nA) WMFC B) 2612181500 C) 2612201430 \nD) 18-19 1500-1900\n 20    1100-1430\nE) UA ACT WILL TAKE PLACE WI THE FLW COORD:\n \n025728.00N 1013308.00E - 025719.00N 1013312.00E -\n025714.00N 1013303.00E - 025724.00N 1013259.00E -\n025728.00N 1013308.00E\n\n(QUAYSIDE MALL, KUALA LANGAT, SELANGOR)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

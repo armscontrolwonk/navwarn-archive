@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-15T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.4,
+   "lon": 102.5333,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T01:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 6
+ },
+ "first_seen": "2026-12-07T08:27:50Z",
+ "id": "notam-wmfc/2026/A5027",
+ "issued_at": "2026-12-07T06:17:00Z",
+ "last_seen": "2026-12-07T08:27:50Z",
+ "number": "A5027",
+ "positions": [
+  [
+   2.43694,
+   102.5025
+  ],
+  [
+   2.45111,
+   102.56361
+  ],
+  [
+   2.44694,
+   102.58944
+  ],
+  [
+   2.40722,
+   102.58667
+  ],
+  [
+   2.38278,
+   102.54139
+  ],
+  [
+   2.38083,
+   102.50306
+  ],
+  [
+   2.43694,
+   102.5025
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-07T08:31:02Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:",
+ "text": "A5027/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/006/0224N10232E003\nA) WMFC B) 2612150100 C) 2612150900 \nE)UA ACT WILL TAKE PLACE WI THE FLW COORD:\n\n022613.00N 1023009.00E - 022704.00N 1023349.00E -\n022649.00N 1023522.00E - 022426.00N 1023512.00E -\n022258.00N 1023229.00E - 022251.00N 1023011.00E -\n022613.00N 1023009.00E\n\n(BUKIT ASAHAN MELAKA)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}
