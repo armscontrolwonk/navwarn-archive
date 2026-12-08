@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T08:37:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.8667,
+   "lon": 142.7,
+   "radius_nm": 17
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2205/0837",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T22:05:00Z",
+  "upper": "7875FT AMSL",
+  "upper_fl": 79
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-rjjj/2026/U4686",
+ "issued_at": "2026-12-08T04:48:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "U4686",
+ "positions": [
+  [
+   43.10361,
+   142.53278
+  ],
+  [
+   43.105,
+   142.74056
+  ],
+  [
+   42.85917,
+   142.91333
+  ],
+  [
+   42.65361,
+   142.9125
+  ],
+  [
+   42.61083,
+   142.62444
+  ],
+  [
+   43.10361,
+   142.53278
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4686/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/079/4252N14242E017\nA)RJJJ B)2612082205 C)2702170837\nD)2205/0837\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n430613N1423158E - 430618N1424426E - 425133N1425448E - 423913N1425445E\n- 423639N1423728E - 430613N1423158E \n(OBIHIRO-SHI,HIDAKA-GUN,KASAI-GUN,NIIKAPPU-GUN,SARU-GUN,KAMIKAWA-GUN,\nYUFUTSU-GUN,SORACHI-GUN IN HOKKAIDO )\nWT: 0.3KG\nFLT TIME: HJ\nRMK: THIS AREA IS INCLUDED IN HK2-4,HK2-7\nTHIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)7875FT AMSL",
+ "year": 2026
+}

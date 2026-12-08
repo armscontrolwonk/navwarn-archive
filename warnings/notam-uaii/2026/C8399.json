@@ -1,0 +1,45 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T08:00:00Z",
+ "extra": {
+  "fir": "UAII",
+  "kind": "restricted",
+  "location": "UAII",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.7167,
+   "lon": 69.6333,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UAII",
+  "starts_at": "2026-12-09T04:00:00Z",
+  "upper": "11000FT AMSL",
+  "upper_fl": 110
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-uaii/2026/C8399",
+ "issued_at": "2026-12-08T10:36:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "C8399",
+ "positions": [
+  [
+   41.71417,
+   69.63167
+  ]
+ ],
+ "series": "notam-uaii",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "C8399/26 NOTAMN\nQ) UAII/QRTCA/IV/BO /W /000/110/4143N06938E004\nA) UAII B) 2612090400 C) 2612090800\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nWI 3NM RADIUS CENTRED ON 414251N 0693754E.\nF) GND G) 11000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T13:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 55.98472,
+    "lon": 92.92639,
+    "radius_nm": 0.81
+   }
+  ],
+  "fir": "UNKL",
+  "kind": "restricted",
+  "location": "UNKL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.9833,
+   "lon": 92.9167,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNKL",
+  "schedule": "DAILY 0400-1300",
+  "starts_at": "2026-12-10T04:00:00Z",
+  "upper": "560M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-unkl/2026/L6696",
+ "issued_at": "2026-12-08T08:48:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "L6696",
+ "positions": [
+  [
+   55.98472,
+   92.92639
+  ]
+ ],
+ "series": "notam-unkl",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 1.5KM CENTRE 555905N0925535E.",
+ "text": "L6696/26 NOTAMN\nQ)UNKL/QRTCA/IV/BO/W/000/020/5559N09255E001\nA)UNKL B)2612100400 C)2612131300\nD)DAILY 0400-1300\nE)AIRSPACE CLSD WI CIRCLE RADIUS 1.5KM CENTRE 555905N0925535E.\nF)GND  G)560M AMSL",
+ "year": 2026
+}

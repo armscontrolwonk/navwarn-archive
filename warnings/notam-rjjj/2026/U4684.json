@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T09:03:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.55,
+   "lon": 138.1667,
+   "radius_nm": 17
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2216/0903",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T22:16:00Z",
+  "upper": "11156FT AMSL",
+  "upper_fl": 112
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-rjjj/2026/U4684",
+ "issued_at": "2026-12-08T02:15:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "U4684",
+ "positions": [
+  [
+   35.79889,
+   138.15028
+  ],
+  [
+   35.315,
+   138.02
+  ],
+  [
+   35.31806,
+   138.23611
+  ],
+  [
+   35.79889,
+   138.30194
+  ],
+  [
+   35.79889,
+   138.15028
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4684/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/112/3533N13810E017\nA)RJJJ B)2612152216 C)2702170903\nD)2216/0903\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n354756N1380901E - 351854N1380112E - 351905N1381410E - 354756N1381807E\n- 354756N1380901E \n(HOKUTO-SHI,MINAMI-ALPS-SHI,MINAMIKOMA-GUN IN YAMANASHI,\nINA-SHI,IIDA-SHI,SUWA-GUN,SHIMOINA-GUN IN\nNAGANO,SHIZUOKA-SHI,HAIBARA-GUN IN SHIZUOKA)\nWT: 0.3KG\nFLT TIME:HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)11156FT AMSL",
+ "year": 2026
+}

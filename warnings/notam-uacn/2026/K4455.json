@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T11:00:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "restricted",
+  "location": "UACN",
+  "lower": "FL240",
+  "lower_fl": 240,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 47.9667,
+   "lon": 69.1167,
+   "radius_nm": 77
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UACN",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T06:00:00Z",
+  "upper": "FL300",
+  "upper_fl": 300
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-uacn/2026/K4455",
+ "issued_at": "2026-12-08T13:55:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "K4455",
+ "positions": [
+  [
+   48.88139,
+   70.17861
+  ],
+  [
+   48.57361,
+   70.77944
+  ],
+  [
+   47.33889,
+   67.49278
+  ],
+  [
+   47.82194,
+   67.34389
+  ],
+  [
+   48.06361,
+   68.00806
+  ],
+  [
+   48.88139,
+   70.17861
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "K4455/26 NOTAMN\nQ) UACN/QRMCA/IV/BO /W /240/300/4758N06907E077\nA) UACN B) 2612090600 C) 2612091100\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n485253N 0701043E - 483425N 0704646E - 472020N 0672934E - \n474919N 0672038E - 480349N 0680029E - 485253N 0701043E.\nF) FL240 G) FL300",
+ "year": 2026
+}

@@ -1,0 +1,111 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T13:00:00Z",
+ "extra": {
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.5333,
+   "lon": 56.4333,
+   "radius_nm": 32
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0600-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T06:00:00Z",
+  "upper": "550M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ussv/2026/Z8987",
+ "issued_at": "2026-12-08T05:06:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Z8987",
+ "positions": [
+  [
+   56.54722,
+   57.37111
+  ],
+  [
+   56.48778,
+   57.35083
+  ],
+  [
+   56.48778,
+   57.14889
+  ],
+  [
+   56.53306,
+   57.05611
+  ],
+  [
+   56.44361,
+   56.59917
+  ],
+  [
+   56.405,
+   56.39583
+  ],
+  [
+   56.42556,
+   56.27583
+  ],
+  [
+   56.50028,
+   56.08528
+  ],
+  [
+   56.50333,
+   55.6925
+  ],
+  [
+   56.50444,
+   55.48194
+  ],
+  [
+   56.60694,
+   55.48361
+  ],
+  [
+   56.60722,
+   56.11083
+  ],
+  [
+   56.49833,
+   56.25972
+  ],
+  [
+   56.48889,
+   56.28917
+  ],
+  [
+   56.46444,
+   56.35833
+  ],
+  [
+   56.58722,
+   57.17889
+  ],
+  [
+   56.54722,
+   57.37111
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Z8987/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5632N05626E032\nA)USSV B)2612140600 C)2612191300\nD)DAILY 0600-1300\nE)AIRSPACE CLSD WI AREA:\n563250N0572216E-562916N0572103E-562916N0570856E-563159N0570322E-\n562637N0563557E-562418N0562345E-562532N0561633E-563001N0560507E-\n563012N0554133E-563016N0552855E-563625N0552901E-563626N0560639E-\n562954N0561535E-562920N0561721E-562752N0562130E-563514N0571044E-\n563250N0572216E\nF)GND  G)550M AMSL",
+ "year": 2026
+}

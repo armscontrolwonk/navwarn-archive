@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T12:30:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.4833,
+   "lon": 35.1,
+   "radius_nm": 20
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "0700-1230",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T07:00:00Z",
+  "upper": "18000FT AMSL",
+  "upper_fl": 180
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ltaa/2026/A5607",
+ "issued_at": "2026-12-08T07:58:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "A5607",
+ "positions": [
+  [
+   36.43333,
+   35.48333
+  ],
+  [
+   36.28333,
+   35.4
+  ],
+  [
+   36.53333,
+   34.7
+  ],
+  [
+   36.66667,
+   34.86667
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING TRAINING WILL TAKE PLACE WI ADANA MILITARY TMA:  ",
+ "text": "A5607/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/180/3629N03506E020\nA) LTAA B) 2612150700 C) 2612161230\nD) 0700-1230\nE) GUN FIRING TRAINING WILL TAKE PLACE WI ADANA MILITARY TMA:  \n362600N0352900E 361700N0352400E 363200N0344200E 364000N0345200E\n362600N352900E\nF) SFC G) 18000FT AMSL",
+ "year": 2026
+}

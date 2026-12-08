@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T15:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 54.7025,
+    "lon": 20.53583,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "UMKK",
+  "kind": "restricted",
+  "location": "UMKK",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 54.7,
+   "lon": 20.5333,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UMKK",
+  "schedule": "09 10 0800-1500",
+  "starts_at": "2026-12-09T08:00:00Z",
+  "upper": "140M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-umkk/2026/Q3497",
+ "issued_at": "2026-12-08T07:52:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Q3497",
+ "positions": [
+  [
+   54.7025,
+   20.53583
+  ]
+ ],
+ "series": "notam-umkk",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 544209N0203209E.",
+ "text": "Q3497/26 NOTAMN\nQ)UMKK/QRTCA/IV/BO/W/000/010/5442N02032E001\nA)UMKK B)2612090800 C)2612101500\nD)09 10 0800-1500\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 544209N0203209E.\nF)GND  G)140M AMSL",
+ "year": 2026
+}

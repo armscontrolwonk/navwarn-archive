@@ -1,0 +1,82 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T11:00:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "restricted",
+  "location": "UACN",
+  "lower": "FL210",
+  "lower_fl": 210,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 49.1,
+   "lon": 71.5667,
+   "radius_nm": 58
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UACN",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T06:00:00Z",
+  "upper": "FL300",
+  "upper_fl": 300
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-uacn/2026/K4459",
+ "issued_at": "2026-12-08T17:00:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "K4459",
+ "positions": [
+  [
+   48.57361,
+   70.77944
+  ],
+  [
+   48.88139,
+   70.17861
+  ],
+  [
+   49.70278,
+   72.64722
+  ],
+  [
+   49.65833,
+   72.6425
+  ],
+  [
+   49.57222,
+   72.66028
+  ],
+  [
+   49.48861,
+   72.70333
+  ],
+  [
+   49.41222,
+   72.77083
+  ],
+  [
+   49.34556,
+   72.85944
+  ],
+  [
+   49.29917,
+   72.95083
+  ],
+  [
+   48.57361,
+   70.77944
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "K4459/26 NOTAMN\nQ) UACN/QRMCA/IV/BO /W /210/300/4906N07134E058\nA) UACN B) 2612090600 C) 2612091100\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n483425N 0704646E - 485253N 0701043E - 494210N 0723850E - 493930N \n0723833E - 493420N 0723937E - 492919N 0724212E - 492444N 0724615E - \n492044N 0725134E - 491757N 0725703E - 483425N 0704646E\nF) FL210 G) FL300",
+ "year": 2026
+}

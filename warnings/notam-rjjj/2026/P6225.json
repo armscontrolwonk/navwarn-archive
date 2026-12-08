@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T06:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.2333,
+   "lon": 143.0667,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "0100/0600",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T01:00:00Z",
+  "upper": "6562FT AMSL",
+  "upper_fl": 66
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-rjjj/2026/P6225",
+ "issued_at": "2026-12-08T07:51:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "P6225",
+ "positions": [
+  [
+   43.23278,
+   143.0475
+  ],
+  [
+   43.23333,
+   143.085
+  ],
+  [
+   43.22667,
+   143.08583
+  ],
+  [
+   43.21944,
+   143.08417
+  ],
+  [
+   43.22222,
+   143.04639
+  ],
+  [
+   43.23278,
+   143.0475
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GND/GND FRNG",
+ "text": "P6225/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/066/4314N14304E002\nA)RJJJ B)2612100100 C)2612110600\nD)0100/0600\nE)GND/GND FRNG\nWEAPON: 81MORTAR\nAREA: BOUNDED BY FLW POINTS,\n431358N1430251E - 431400N1430506E - 431336N1430509E - 431310N1430503E\n- 431320N1430247E - 431358N1430251E\n(SHIKARIBETSU MANEUVERING AREA)\n(KATO-GUN IN HOKKAIDO)\nRMK: (1)THIS AREA IS INCLUDED IN HK2-1\n(2)SOURCE/JSDF-G(RJCT)\nF)SFC G)6562FT AMSL",
+ "year": 2026
+}

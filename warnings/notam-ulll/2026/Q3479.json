@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T15:00:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 69.7833,
+   "lon": 34.1667,
+   "radius_nm": 17
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "10-12 0600-1500",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T06:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ulll/2026/Q3479",
+ "issued_at": "2026-12-08T06:01:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Q3479",
+ "positions": [
+  [
+   69.8,
+   33.66667
+  ],
+  [
+   69.98333,
+   33.66667
+  ],
+  [
+   69.98333,
+   34.65
+  ],
+  [
+   69.56667,
+   34.65
+  ],
+  [
+   69.56667,
+   34.38333
+  ],
+  [
+   69.8,
+   33.66667
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO DANGER AREA ACT:",
+ "text": "Q3479/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/999/6947N03410E017\nA)ULLL B)2612100600 C)2612121500\nD)10-12 0600-1500\nE)TEMPO DANGER AREA ACT:\n694800N0334000E-695900N0334000E-695900N0343900E-\n693400N0343900E-693400N0342300E-694800N0334000E.\nF)GND  G)UNL",
+ "year": 2026
+}

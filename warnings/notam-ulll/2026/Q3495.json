@@ -1,0 +1,41 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T16:50:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "route",
+  "location": "ULLL",
+  "lower": "FL055",
+  "lower_fl": 55,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.3833,
+   "lon": 33.2167,
+   "radius_nm": 76
+  },
+  "qcode": "QARLC",
+  "queried_fir": "ULLL",
+  "schedule": "DAILY 0730-1650",
+  "starts_at": "2026-12-09T07:30:00Z",
+  "upper": "FL180",
+  "upper_fl": 180
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ulll/2026/Q3495",
+ "issued_at": "2026-12-08T07:49:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Q3495",
+ "positions": [],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "Q3495/26 NOTAMN\nQ)ULLL/QARLC/IV/NBO/E/055/180/6023N03313E076\nA)ULLL B)2612090730 C)2612121650\nD)DAILY 0730-1650\nE)ATS RTE SEGMENTS CLSD:\n  L255 KERIS-LEDBA FL055-FL180,\n  L256 OBIBA-LEDBA FL055-FL180,\n  P989 KERIS-OBIBA FL055-FL180,\n  P989 ORSUR-KERIS FL055-FL085,\n  P989 OBIBA-ASNAS FL115-FL180,\n  P997 OBIBA-AKUGI FL055-FL180,\n  T635 RIPUT-AKUGI FL055-FL180,\n  T792 EGVOH-OKDON FL115-FL180.\nF)FL055  G)FL180",
+ "year": 2026
+}

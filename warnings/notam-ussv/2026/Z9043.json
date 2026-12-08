@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-15T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.49056,
+    "lon": 61.2525,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.4833,
+   "lon": 61.25,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0500-1200",
+  "starts_at": "2026-12-10T05:00:00Z",
+  "upper": "350M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ussv/2026/Z9043",
+ "issued_at": "2026-12-08T12:42:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Z9043",
+ "positions": [
+  [
+   56.49056,
+   61.2525
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 562926N0611509E.",
+ "text": "Z9043/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5629N06115E002\nA)USSV B)2612100500 C)2612151200\nD)DAILY 0500-1200\nE)AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 562926N0611509E.\nF)GND  G)350M AMSL",
+ "year": 2026
+}

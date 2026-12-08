@@ -1,0 +1,109 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.20028,
+    "lon": 65.41694,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.1667,
+   "lon": 65.4,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 1500-2359",
+  "starts_at": "2026-12-09T15:00:00Z",
+  "upper": "150M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ustv/2026/Z9049",
+ "issued_at": "2026-12-08T13:14:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "Z9049",
+ "positions": [
+  [
+   57.20611,
+   65.42028
+  ],
+  [
+   57.19167,
+   65.45611
+  ],
+  [
+   57.15389,
+   65.38444
+  ],
+  [
+   57.14833,
+   65.38222
+  ],
+  [
+   57.14306,
+   65.37028
+  ],
+  [
+   57.15111,
+   65.34028
+  ],
+  [
+   57.1625,
+   65.355
+  ],
+  [
+   57.16611,
+   65.38722
+  ],
+  [
+   57.185,
+   65.34222
+  ],
+  [
+   57.19194,
+   65.35556
+  ],
+  [
+   57.18167,
+   65.40917
+  ],
+  [
+   57.18556,
+   65.42083
+  ],
+  [
+   57.19944,
+   65.41111
+  ],
+  [
+   57.20611,
+   65.42028
+  ],
+  [
+   57.20028,
+   65.41694
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9049/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/5710N06524E003\nA)USTV B)2612091500 C)2612102359\nD)DAILY 1500-2359\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571222N0652513E-571130N0652722E-570914N0652304E-\n         570854N0652256E-570835N0652213E-570904N0652025E-\n         570945N0652118E-570958N0652314E-571106N0652032E-\n         571131N0652120E-571054N0652433E-571108N0652515E-\n         571158N0652440E-571222N0652513E\n   110M AMSL-150M AMSL.\n2. WI CIRCLE RADIUS 0.2KM CENTRE 571201N0652501E\n   GND-150M AMSL.\nF)GND  G)150M AMSL",
+ "year": 2026
+}

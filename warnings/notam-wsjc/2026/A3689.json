@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 7.37917,
+    "lon": 113.84972,
+    "radius_nm": 10.0
+   }
+  ],
+  "fir": "WSJC",
+  "kind": "exercise",
+  "location": "WSJC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 7.3833,
+   "lon": 113.85,
+   "radius_nm": 10
+  },
+  "qcode": "QWELW",
+  "queried_fir": "WSJC",
+  "schedule": "DEC 21 22 0000-0900",
+  "starts_at": "2026-12-21T00:00:00Z",
+  "upper": "10000FT AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-wsjc/2026/A3689",
+ "issued_at": "2026-12-08T06:35:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "A3689",
+ "positions": [
+  [
+   7.37917,
+   113.84972
+  ]
+ ],
+ "series": "notam-wsjc",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL ACT WILL TAKE PLACE RADIUS 10NM CENTRE 072245N1135059E.",
+ "text": "A3689/26 NOTAMN\nQ)WSJC/QWELW/IV/NBO/W/000/100/0723N11351E010\nA)WSJC B)2612210000 C)2612220900\nD)DEC 21 22 0000-0900\nE)MIL ACT WILL TAKE PLACE RADIUS 10NM CENTRE 072245N1135059E.\nF)SFC G)10000FT AMSL",
+ "year": 2026
+}

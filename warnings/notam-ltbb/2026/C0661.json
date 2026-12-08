@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T14:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "drone",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.2167,
+   "lon": 28.3667,
+   "radius_nm": 7
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTBB",
+  "schedule": "0500-1400 EXC SAT SUN",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T05:00:00Z",
+  "upper": "856FT AGL",
+  "upper_fl": 94
+ },
+ "first_seen": "2026-12-08T18:41:42Z",
+ "id": "notam-ltbb/2026/C0661",
+ "issued_at": "2026-12-08T07:24:00Z",
+ "last_seen": "2026-12-08T18:41:42Z",
+ "number": "C0661",
+ "positions": [
+  [
+   40.17444,
+   28.35028
+  ],
+  [
+   40.13028,
+   28.34972
+  ],
+  [
+   40.13111,
+   28.27694
+  ],
+  [
+   40.1775,
+   28.27917
+  ],
+  [
+   40.24917,
+   28.30806
+  ],
+  [
+   40.28222,
+   28.34583
+  ],
+  [
+   40.31194,
+   28.38111
+  ],
+  [
+   40.31111,
+   28.44444
+  ],
+  [
+   40.17389,
+   28.44944
+  ],
+  [
+   40.17444,
+   28.35028
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-08T18:45:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE",
+ "text": "C0661/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /000/094/4013N02822E007\nA) LTBB B) 2701010500 C) 2701081400\nD) 0500-1400 EXC SAT SUN\nE) UNMANNED ACFT WILL TAKE PLACE\nAREA:\n401028N0282101E 400749N0282059E 400752N0281637E 401039N0281645E \n401457N0281829E 401656N0282045E 401843N0282252E 401840N0282640E \n401026N0282658E 401028N0282101E\nF) SFC G) 856FT AGL",
+ "year": 2026
+}
