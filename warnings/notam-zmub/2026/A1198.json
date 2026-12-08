@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T13:00:00Z",
+ "extra": {
+  "fir": "ZMUB",
+  "kind": "drone",
+  "location": "ZMUB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 47.85,
+   "lon": 106.7667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "ZMUB",
+  "schedule": "08 0230-1300 09 0100-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T02:30:00Z",
+  "upper": "200M AGL",
+  "upper_fl": 51
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-zmub/2026/A1198",
+ "issued_at": "2026-12-08T01:35:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "A1198",
+ "positions": [
+  [
+   47.85806,
+   106.75639
+  ],
+  [
+   47.83278,
+   106.785
+  ],
+  [
+   47.82889,
+   106.77722
+  ],
+  [
+   47.85583,
+   106.74472
+  ],
+  [
+   47.85806,
+   106.75639
+  ]
+ ],
+ "series": "notam-zmub",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA (DRONE) WILL TAKE PLACE WI AREA:",
+ "text": "A1198/26 NOTAMN\nQ) ZMUB/QWULW/IV/BO /W /000/051/4751N10646E001\nA) ZMUB B) 2612080230 C) 2612091300\nD) 08 0230-1300 09 0100-1300\nE) UA (DRONE) WILL TAKE PLACE WI AREA:\n475129N1064523E-474958N1064706E-474944N1064638E-475121N1064441E-47513\n2N1064459E-475129N1064523E\nRMK/UAS OPS WILL TAKE PLACE ONLY WHEN NO OTHER FLT OPS\nARE INPR AT ZMUB.\nF) GND G) 200M AGL",
+ "year": 2026
+}

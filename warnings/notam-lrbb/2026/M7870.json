@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T14:45:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "exercise",
+  "location": "LRBB",
+  "lower": "300FT AGL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.4333,
+   "lon": 23.6833,
+   "radius_nm": 26
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T07:00:00Z",
+  "upper": "FL105",
+  "upper_fl": 105
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-lrbb/2026/M7870",
+ "issued_at": "2026-12-07T14:54:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "M7870",
+ "positions": [
+  [
+   44.31806,
+   23.87306
+  ],
+  [
+   44.51667,
+   23.9
+  ],
+  [
+   44.67833,
+   23.3725
+  ],
+  [
+   44.36556,
+   23.42222
+  ],
+  [
+   44.09444,
+   23.73333
+  ],
+  [
+   44.1875,
+   24.00556
+  ],
+  [
+   44.34417,
+   24.07167
+  ],
+  [
+   44.31806,
+   23.87306
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.   ",
+ "text": "M7870/26 NOTAMN\nQ) LRBB/QWELW/IV/BO /W /000/105/4426N02341E026\nA) LRBB B) 2612080700 C) 2612081445\nE) NAVIGATION WARNING.   \n   MIL FLT WILL TAKE PLACE INTO THE FLW AREA:\n   441905N0235223E-443100N0235400E-444042N0232221E-442156N0232520E\n   440540N0234400E-441115N0240020E-442039N0240418E-441905N0235223E\n   FLT WILL BE COOR BTN CIV AND MIL ATC\nF) 300FT AGL G) FL105",
+ "year": 2026
+}

@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-09T13:00:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.55,
+   "lon": 30.6,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T08:00:00Z",
+  "upper": "190M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-ulll/2026/Q3418",
+ "issued_at": "2026-12-07T13:58:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "Q3418",
+ "positions": [
+  [
+   59.54222,
+   30.55472
+  ],
+  [
+   59.54306,
+   30.5625
+  ],
+  [
+   59.54528,
+   30.58222
+  ],
+  [
+   59.54694,
+   30.59694
+  ],
+  [
+   59.54861,
+   30.60667
+  ],
+  [
+   59.55472,
+   30.62778
+  ],
+  [
+   59.56139,
+   30.65083
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "Q3418/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/010/5933N03036E002\nA)ULLL B)2612090800 C)2612091300\nE)AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:\n593232N0303317E-593235N0303345E-593243N0303456E-593249N0303549E-\n593255N0303624E-593317N0303740E-593341N0303903E\nF)GND  G)190M AMSL",
+ "year": 2026
+}

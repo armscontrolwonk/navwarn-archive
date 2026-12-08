@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T14:00:00Z",
+ "extra": {
+  "fir": "LGGG",
+  "kind": "drone",
+  "location": "LGGG",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.9,
+   "lon": 23.9167,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCS",
+  "queried_fir": "LGGG",
+  "schedule": "14-18 0600-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T06:00:00Z",
+  "upper": "130FT AGL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-lggg/2026/A4521",
+ "issued_at": "2026-12-07T10:15:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "A4521",
+ "positions": [
+  [
+   37.90972,
+   23.9
+  ],
+  [
+   37.91389,
+   23.91222
+  ],
+  [
+   37.90333,
+   23.94361
+  ],
+  [
+   37.89194,
+   23.94306
+  ],
+  [
+   37.90972,
+   23.9
+  ]
+ ],
+ "series": "notam-lggg",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA IS ESTABLISHED WI ATHINAI FIR AS FLW:",
+ "text": "A4521/26 NOTAMN\nQ) LGGG/QRTCS/IV/BO /W /000/010/3754N02355E002\nA) LGGG B) 2612140600 C) 2612181400\nD) 14-18 0600-1400\nE) TEMPO RESTRICTED AREA IS ESTABLISHED WI ATHINAI FIR AS FLW:\n1. AREA: 375435N 0235400E - 375450N 0235444E - 375412N 0235637E - \n375331N 0235635E - 375435N 0235400E\nATHINAI VENIZELOS CTR/ATZ AFFECTED\n2. TYPE OF RESTRICTION: UAV ELECTRIC NETWORK INSPECTION\n3. REMARKS:\n3.1 OTHER UAV FLT ARE SUSPENDED.\n3.2 OTHER FLT IN CONTACT WITH VENIZELOS TWR, ARE NOT AFFECTED \n  3.3 OPERATOR SHALL CALL VENIZELOS TWR PRIOR, AFTER ACTIVITY AND \nKEEP IN CONTACT DURING OPS.\n3.4 ACTIVITY SHALL BE ENDED IF REQUIRED BY VENIZELOS TWR.\nF) GND G) 130FT AGL",
+ "year": 2026
+}

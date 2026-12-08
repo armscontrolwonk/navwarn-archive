@@ -1,0 +1,45 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T23:59:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "drone",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 46.8667,
+   "lon": 23.2833,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LRBB",
+  "starts_at": "2026-12-08T08:00:00Z",
+  "upper": "3500FT AMSL",
+  "upper_fl": 35
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-lrbb/2026/D5621",
+ "issued_at": "2026-12-07T19:55:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "D5621",
+ "positions": [
+  [
+   46.86556,
+   23.28528
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.",
+ "text": "D5621/26 NOTAMN\nQ) LRBB/QWULW/IV/BO /W /000/035/4652N02317E003\nA) LRBB B) 2612080800 C) 2612082359\nE) NAVIGATION WARNING.\n   UNMANNED ACFT FLT WILL TAKE PLACE INTO A CIRCLE CENTERED ON\n   POINT OF COORD 465156N0231707E WITH 3NM RADIUS\nF) GND G) 3500FT AMSL",
+ "year": 2026
+}

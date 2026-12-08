@@ -1,0 +1,77 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.23333,
+    "lon": 65.46667,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.2167,
+   "lon": 65.45,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 1500-2359",
+  "starts_at": "2026-12-08T15:00:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-ustv/2026/Z8941",
+ "issued_at": "2026-12-07T14:12:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "Z8941",
+ "positions": [
+  [
+   57.25056,
+   65.45667
+  ],
+  [
+   57.22194,
+   65.51194
+  ],
+  [
+   57.1925,
+   65.45833
+  ],
+  [
+   57.2125,
+   65.41
+  ],
+  [
+   57.24472,
+   65.43139
+  ],
+  [
+   57.25056,
+   65.45667
+  ],
+  [
+   57.23333,
+   65.46667
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z8941/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/5713N06527E002\nA)USTV B)2612081500 C)2612102359\nD)DAILY 1500-2359\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571502N0652724E-571319N0653043E-571133N0652730E-\n         571245N0652436E-571441N0652553E-571502N0652724E\n   110M AMSL-200M AMSL.\n2. WI CIRCLE RADIUS 0.2KM CENTRE 571400N0652800E\n   GND-200M AMSL.\nF)GND  G)200M AMSL",
+ "year": 2026
+}

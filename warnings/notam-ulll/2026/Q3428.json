@@ -1,0 +1,72 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 64.62583,
+    "lon": 39.32861,
+    "radius_nm": 0.22
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 64.6833,
+   "lon": 39.4833,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "starts_at": "2026-12-08T06:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-ulll/2026/Q3428",
+ "issued_at": "2026-12-07T16:06:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "Q3428",
+ "positions": [
+  [
+   64.77806,
+   39.50333
+  ],
+  [
+   64.75028,
+   39.66306
+  ],
+  [
+   64.59389,
+   39.41806
+  ],
+  [
+   64.625,
+   39.31444
+  ],
+  [
+   64.77806,
+   39.50333
+  ],
+  [
+   64.62583,
+   39.32861
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Q3428/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/040/6441N03929E006\nA)ULLL B)2612080600 C)2612080900\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 644641N0393012E-644501N0393947E-643538N0392505E-\n         643730N0391852E-644641N0393012E\n   SFC-1000M AMSL.\n2. WI CIRCLE RADIUS 0.4KM CENTRE 643733N0391943E\n   SFC-200M AMSL.\nF)SFC  G)1000M AMSL",
+ "year": 2026
+}

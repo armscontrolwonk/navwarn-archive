@@ -1,0 +1,82 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-13T13:00:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "drone",
+  "location": "RKRR",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.5667,
+   "lon": 128.55,
+   "radius_nm": 3
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "RKRR",
+  "shape": "polygon",
+  "starts_at": "2026-12-13T01:00:00Z",
+  "upper": "990FT AGL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-rkrr/2026/D3792",
+ "issued_at": "2026-12-08T01:30:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "D3792",
+ "positions": [
+  [
+   36.58222,
+   128.55778
+  ],
+  [
+   36.58028,
+   128.57111
+  ],
+  [
+   36.57639,
+   128.57389
+  ],
+  [
+   36.56806,
+   128.57389
+  ],
+  [
+   36.56361,
+   128.55361
+  ],
+  [
+   36.55556,
+   128.54639
+  ],
+  [
+   36.55722,
+   128.52444
+  ],
+  [
+   36.56944,
+   128.52472
+  ],
+  [
+   36.57889,
+   128.54889
+  ],
+  [
+   36.58222,
+   128.55778
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO DANGER AREA ACT AS FLW",
+ "text": "D3792/26 NOTAMN  \nQ)RKRR/QRDCA/IV/BO/W/000/010/3634N12833E003\nA)RKRR B)2612130100 C)2612131300\nE)TEMPO DANGER AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n363456N1283328E-363449N1283416E-363435N1283426E-363405N1283426E-36335\n0N1283415E-363349N1283313E-363320N1283247E-363326N1283128E-363354N128\n3124E-363410N1283129E-363444N1283256E-363456N1283328E\nRMK:THIS AREA IS ESTABLISHED FOR DRONE FLIGHT\nF)SFC G)990FT AGL",
+ "year": 2026
+}

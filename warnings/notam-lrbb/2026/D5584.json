@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-08T15:30:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "drone",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 46.4667,
+   "lon": 23.6833,
+   "radius_nm": 6
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-08T05:00:00Z",
+  "upper": "2500FT AMSL",
+  "upper_fl": 25
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-lrbb/2026/D5584",
+ "issued_at": "2026-12-07T15:44:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "D5584",
+ "positions": [
+  [
+   46.535,
+   23.77944
+  ],
+  [
+   46.52472,
+   23.63667
+  ],
+  [
+   46.40889,
+   23.60389
+  ],
+  [
+   46.40667,
+   23.68056
+  ],
+  [
+   46.47,
+   23.81167
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.",
+ "text": "D5584/26 NOTAMN\nQ) LRBB/QWULW/IV/BO /W /000/025/4628N02341E006\nA) LRBB B) 2612080500 C) 2612081530\nE) NAVIGATION WARNING.\n   UNMANNED ACFT FLT WILL TAKE PLACE INTO THE FLW AREA:\n   463206N0234646E-463129N0233812E-462432N0233614E-462424N0234050E\n   462812N0234842E\nF) GND G) 2500FT AMSL",
+ "year": 2026
+}

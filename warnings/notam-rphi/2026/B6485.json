@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T08:00:00Z",
+ "extra": {
+  "fir": "RPHI",
+  "kind": "exercise",
+  "location": "RPHI",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 12.9,
+   "lon": 119.8833,
+   "radius_nm": 40
+  },
+  "qcode": "QWELW",
+  "queried_fir": "RPHI",
+  "schedule": "2300-0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T23:00:00Z",
+  "upper": "FL260",
+  "upper_fl": 260
+ },
+ "first_seen": "2026-12-08T02:14:02Z",
+ "id": "notam-rphi/2026/B6485",
+ "issued_at": "2026-12-07T12:09:00Z",
+ "last_seen": "2026-12-08T02:14:02Z",
+ "number": "B6485",
+ "positions": [
+  [
+   13.5361,
+   120.04755
+  ],
+  [
+   13.2503,
+   120.22878
+  ],
+  [
+   12.27985,
+   119.70827
+  ],
+  [
+   12.95993,
+   119.2577
+  ],
+  [
+   13.5361,
+   120.04755
+  ]
+ ],
+ "series": "notam-rphi",
+ "source": {
+  "fetched_at": "2026-12-08T02:17:52Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL EXER WILL TAKE PLACE WI:",
+ "text": "B6485/26 NOTAMN\nQ) RPHI/QWELW/IV/BO /W /000/260/1254N11953E040\nA) RPHI B) 2612102300 C) 2612120800\nD) 2300-0800\nE) MIL EXER WILL TAKE PLACE WI:\n133209.96N 1200251.18E - \n131501.08N 1201343.62E - \n121647.46N 1194229.76E -\n125735.76N 1191527.72E -\n133209.96N 1200251.18E\n(17NM WEST OF PALUAN, OCCIDENTAL MINDORO).\nF) SFC G) FL260",
+ "year": 2026
+}
