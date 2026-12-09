@@ -1,0 +1,57 @@
+{
+ "cancels": [
+  "notam-ltbb/2026/A5618"
+ ],
+ "expires_at": "2027-02-01T15:23:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "other",
+  "location": "LTBB",
+  "lower": "750FT AMSL",
+  "lower_fl": 7,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 41.2833,
+   "lon": 28.2,
+   "radius_nm": 2
+  },
+  "qcode": "QWYLW",
+  "queried_fir": "LTBB",
+  "schedule": "SR-SS",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T11:24:00Z",
+  "upper": "900FT AMSL",
+  "upper_fl": 9
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-ltbb/2026/A5650",
+ "issued_at": "2026-12-09T11:25:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A5650",
+ "positions": [
+  [
+   41.28472,
+   28.16806
+  ],
+  [
+   41.27639,
+   28.18306
+  ],
+  [
+   41.28,
+   28.22111
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AERIAL SURVEY WILL TAKE PLACE.",
+ "text": "A5650/26 NOTAMR A5618/26\nQ) LTBB/QWYLW/IV/M  /W /007/009/4117N02812E002\nA) LTBB B) 2612091124 C) 2702011523\nD) SR-SS\nE) AERIAL SURVEY WILL TAKE PLACE.\nROUTE: 411705N0281005E 411635N0281059E 411648N0281316E 0.5NM EITHER \nSIDE OF A LINE\nF) 750FT AMSL G) 900FT AMSL",
+ "year": 2026
+}

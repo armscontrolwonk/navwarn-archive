@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T14:00:00Z",
+ "extra": {
+  "fir": "UMKK",
+  "kind": "restricted",
+  "location": "UMKK",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 54.7333,
+   "lon": 20.5167,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UMKK",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T08:00:00Z",
+  "upper": "30M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-umkk/2026/Q3549",
+ "issued_at": "2026-12-08T21:26:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "Q3549",
+ "positions": [
+  [
+   54.72722,
+   20.55444
+  ],
+  [
+   54.72556,
+   20.55639
+  ],
+  [
+   54.72611,
+   20.47472
+  ],
+  [
+   54.72806,
+   20.47306
+  ],
+  [
+   54.72722,
+   20.55444
+  ]
+ ],
+ "series": "notam-umkk",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Q3549/26 NOTAMN\nQ)UMKK/QRTCA/IV/BO/W/000/010/5444N02031E002\nA)UMKK B)2612100800 C)2612101400\nE)AIRSPACE CLSD WI AREA:\n544338N0203316E-544332N0203323E-544334N0202829E-\n544341N0202823E-544338N0203316E\nF)SFC  G)30M AMSL",
+ "year": 2026
+}

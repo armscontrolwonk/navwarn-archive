@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T15:00:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.9333,
+   "lon": 47.8167,
+   "radius_nm": 7
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "11 12 1200-1500",
+  "shape": "polygon",
+  "starts_at": "2026-12-11T12:00:00Z",
+  "upper": "1000M AGL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-urrv/2026/N1908",
+ "issued_at": "2026-12-09T11:14:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "N1908",
+ "positions": [
+  [
+   42.95,
+   47.66833
+  ],
+  [
+   43.04222,
+   47.79444
+  ],
+  [
+   42.91806,
+   47.96389
+  ],
+  [
+   42.86139,
+   47.70972
+  ],
+  [
+   42.87167,
+   47.68806
+  ],
+  [
+   42.95,
+   47.66833
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N1908/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/999/4256N04749E007\nA)URRV B)2612111200 C)2612121500\nD)11 12 1200-1500\nE)AIRSPACE CLSD AS FLW:\n425700N0474006E-430232N0474740E-425505N0475750E-\n425141N0474235E-425218N0474117E-425700N0474006E.\nF)GND  G)1000M AGL",
+ "year": 2026
+}

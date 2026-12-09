@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T11:30:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.2333,
+   "lon": 42.3167,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "09 10 0730-1130",
+  "starts_at": "2026-12-09T07:30:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-urrv/2026/N1872",
+ "issued_at": "2026-12-08T23:33:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "N1872",
+ "positions": [
+  [
+   44.2375,
+   42.3275
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N1872/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/010/4414N04219E001\nA)URRV B)2612090730 C)2612101130\nD)09 10 0730-1130\nE)AIRSPACE CLSD AS FLW:\nWI ELLIPSE CENTRE 441415N0421939E WITH AXES DIMENSIONS 1X0.5KM\nAZM OF MAJOR AXIS 090 DEG.\nF)GND  G)200M AMSL",
+ "year": 2026
+}

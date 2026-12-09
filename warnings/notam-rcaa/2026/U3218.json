@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-09T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.9,
+   "lon": 121.25,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T16:00:00Z",
+  "upper": "2900FT AMSL",
+  "upper_fl": 29
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-rcaa/2026/U3218",
+ "issued_at": "2026-12-09T03:10:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "U3218",
+ "positions": [
+  [
+   24.90389,
+   121.23028
+  ],
+  [
+   24.90389,
+   121.25694
+  ],
+  [
+   24.88361,
+   121.25722
+  ],
+  [
+   24.88361,
+   121.23056
+  ],
+  [
+   24.90389,
+   121.23028
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3218/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/029/2454N12115E002\nA) RCAA\nB) 2612141600 C) 2702091600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261108000103\n2.LCA:LONGTAN DISTRICT, TAOYUAN CITY\n3.THE AREA OVERLAPS PART OF LONGTAN MIL TRAINING AREA \n  AND PART OF VFR CORRIDOR C33, ACFT ARE CTN ADZ.\n4.COOR TEL:0988-239275, 0965-157897, 0912-218136\n5.AREA AS FLW:\n245414N 1211349E\n245414N 1211525E\n245301N 1211526E\n245301N 1211350E\n245414N 1211349E\nF) SFC G) 2900FT AMSL",
+ "year": 2026
+}

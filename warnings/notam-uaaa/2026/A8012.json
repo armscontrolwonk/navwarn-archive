@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T12:50:00Z",
+ "extra": {
+  "fir": "UAAA",
+  "kind": "restricted",
+  "location": "UAAA",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 49.2,
+   "lon": 81.2833,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UAAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T04:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-uaaa/2026/A8012",
+ "issued_at": "2026-12-09T07:02:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A8012",
+ "positions": [
+  [
+   49.20528,
+   81.28556
+  ],
+  [
+   49.20139,
+   81.28861
+  ],
+  [
+   49.19889,
+   81.28139
+  ],
+  [
+   49.20306,
+   81.27833
+  ],
+  [
+   49.20528,
+   81.28556
+  ]
+ ],
+ "series": "notam-uaaa",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "A8012/26 NOTAMN\nQ) UAAA/QRTCA/IV/BO /W /000/080/4912N08117E001\nA) UAAA B) 2612100400 C) 2612101250\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nAREA BOUNDED BY:\n491219N 0811708E - 491205N 0811719E - 491156N 0811653E - \n491211N 0811642E - 491219N 0811708E.\nF) GND G) 8000FT AMSL",
+ "year": 2026
+}

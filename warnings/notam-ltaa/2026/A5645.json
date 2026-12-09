@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T15:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.1333,
+   "lon": 36.1167,
+   "radius_nm": 43
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-18T10:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-ltaa/2026/A5645",
+ "issued_at": "2026-12-09T11:09:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A5645",
+ "positions": [
+  [
+   42.04167,
+   35.18
+  ],
+  [
+   42.18778,
+   35.185
+  ],
+  [
+   42.24556,
+   36.05917
+  ],
+  [
+   42.2175,
+   37.05389
+  ],
+  [
+   41.94917,
+   36.92778
+  ],
+  [
+   41.72528,
+   35.97194
+  ],
+  [
+   41.94722,
+   35.24139
+  ],
+  [
+   42.01778,
+   35.19472
+  ],
+  [
+   42.04167,
+   35.18
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FIRING WILL TAKE PLACE WI SINOP TMA.",
+ "text": "A5645/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/999/4208N03607E043\nA) LTAA B) 2612181000 C) 2612181500\nE) TEST FIRING WILL TAKE PLACE WI SINOP TMA.\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA(LTTSA-29R): 420230N0351048E 421116N0351106E 421444N0360333E \n421303N0370314E 415657N0365540E 414331N0355819E 415650N0351429E \n420104N0351141E 420230N0351048E\n\nVERTICAL LIMITS: SFC-105000FT AMS\nF) SFC G) UNL",
+ "year": 2026
+}

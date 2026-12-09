@@ -1,0 +1,122 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T17:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 43.74139,
+    "lon": 43.49278,
+    "radius_nm": 1.08
+   },
+   {
+    "lat": 43.7375,
+    "lon": 43.21722,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.6667,
+   "lon": 43.35,
+   "radius_nm": 15
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "10-12 0600-1700",
+  "starts_at": "2026-12-10T06:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-urrv/2026/N1876",
+ "issued_at": "2026-12-09T04:22:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "N1876",
+ "positions": [
+  [
+   43.57361,
+   43.26833
+  ],
+  [
+   43.63694,
+   43.48556
+  ],
+  [
+   43.55306,
+   43.57222
+  ],
+  [
+   43.53389,
+   43.62472
+  ],
+  [
+   43.57194,
+   43.65528
+  ],
+  [
+   43.81833,
+   43.50917
+  ],
+  [
+   43.77444,
+   43.32972
+  ],
+  [
+   43.79972,
+   43.29917
+  ],
+  [
+   43.76111,
+   43.03417
+  ],
+  [
+   43.72361,
+   43.0425
+  ],
+  [
+   43.7175,
+   43.21861
+  ],
+  [
+   43.7825,
+   43.43639
+  ],
+  [
+   43.66472,
+   43.44167
+  ],
+  [
+   43.6075,
+   43.23972
+  ],
+  [
+   43.57361,
+   43.26833
+  ],
+  [
+   43.74139,
+   43.49278
+  ],
+  [
+   43.7375,
+   43.21722
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N1876/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/040/4340N04321E015\nA)URRV B)2612100600 C)2612121700\nD)10-12 0600-1700\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 433425N0431606E-433813N0432908E-433311N0433420E-\n         433202N0433729E-433419N0433919E-434906N0433033E-\n         434628N0431947E-434759N0431757E-434540N0430203E-\n         434325N0430233E-434303N0431307E-434657N0432611E-\n         433953N0432630E-433627N0431423E-433425N0431606E\n   650M AMSL-1000M AMSL.\n2. WI CIRCLE RADIUS 2KM CENTRE 434429N0432934E\n   GND-1000M AMSL.\n3. WI CIRCLE RADIUS 2KM CENTRE 434415N0431302E\n   GND-1000M AMSL.\nF)GND  G)1000M AMSL",
+ "year": 2026
+}

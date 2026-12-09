@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.0,
+   "lon": 122.0,
+   "radius_nm": 10
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "FL200",
+  "upper_fl": 200
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-rcaa/2026/U3225",
+ "issued_at": "2026-12-09T03:17:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "U3225",
+ "positions": [
+  [
+   24.01306,
+   121.82167
+  ],
+  [
+   24.01306,
+   122.175
+  ],
+  [
+   23.99806,
+   122.175
+  ],
+  [
+   23.99806,
+   121.82167
+  ],
+  [
+   24.01306,
+   121.82167
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3225/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/200/2400N12200E010\nA) RCAA\nB) 2612311600 C) 2703311600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261204000302\n2.LCA:HUALIEN CITY, HUALIEN COUNTY\n3.THE AREA OVERLAPS PART OF CK MIL TRAINING AREA, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:03-8221143, 0921-198668, 0980-130601\n5.AREA AS FLW:\n240047N 1214918E\n240047N 1221030E\n235953N 1221030E\n235953N 1214918E\n240047N 1214918E\nF) SFC G) FL200",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-27T16:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.1333,
+   "lon": 101.7,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 2200-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T22:00:00Z",
+  "upper": "2400FT AGL",
+  "upper_fl": 26
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-wmfc/2026/A5066",
+ "issued_at": "2026-12-09T02:15:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A5066",
+ "positions": [
+  [
+   3.1425,
+   101.7
+  ],
+  [
+   3.14222,
+   101.70139
+  ],
+  [
+   3.14083,
+   101.70056
+  ],
+  [
+   3.14139,
+   101.69917
+  ],
+  [
+   3.1425,
+   101.7
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:",
+ "text": "A5066/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/026/0308N10142E001\nA) WMFC B) 2612162200 C) 2612271600 \nD)DLY 2200-1600\nE)UA ACT WILL TAKE PLACE WI THE FLW COORD:\n\n030833.00N 1014200.00E - 030832.00N 1014205.00E -\n030827.00N 1014202.00E - 030829.00N 1014157.00E -\n030833.00N 1014200.00E\n\n(MERDEKA PNB 118,KUALA LUMPUR)\nF) SFC                             G) 2400FT AGL",
+ "year": 2026
+}

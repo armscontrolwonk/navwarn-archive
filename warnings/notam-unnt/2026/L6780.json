@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 51.80889,
+    "lon": 85.80111,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.8,
+   "lon": 85.8,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "schedule": "10 11 0500-0900",
+  "starts_at": "2026-12-10T05:00:00Z",
+  "upper": "800M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-unnt/2026/L6780",
+ "issued_at": "2026-12-09T07:18:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "L6780",
+ "positions": [
+  [
+   51.80889,
+   85.80111
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 514832N0854804E.",
+ "text": "L6780/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/030/5148N08548E001\nA)UNNT B)2612100500 C)2612110900\nD)10 11 0500-0900\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 514832N0854804E.\nF)GND  G)800M AMSL",
+ "year": 2026
+}

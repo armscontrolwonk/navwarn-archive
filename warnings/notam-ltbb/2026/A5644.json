@@ -1,0 +1,73 @@
+{
+ "cancels": [
+  "notam-ltbb/2026/A5636"
+ ],
+ "expires_at": "2027-02-01T15:23:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "other",
+  "location": "LTBB",
+  "lower": "1600FT AMSL",
+  "lower_fl": 16,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 39.9167,
+   "lon": 29.1,
+   "radius_nm": 6
+  },
+  "qcode": "QWYLW",
+  "queried_fir": "LTBB",
+  "schedule": "SR-SS",
+  "shape": "polygon",
+  "starts_at": "2026-12-09T09:38:00Z",
+  "upper": "3700FT AMSL",
+  "upper_fl": 37
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-ltbb/2026/A5644",
+ "issued_at": "2026-12-09T09:55:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A5644",
+ "positions": [
+  [
+   39.93194,
+   28.99917
+  ],
+  [
+   39.90528,
+   29.0475
+  ],
+  [
+   39.90306,
+   29.08472
+  ],
+  [
+   39.91278,
+   29.12889
+  ],
+  [
+   39.93,
+   29.17361
+  ],
+  [
+   39.92694,
+   29.19861
+  ],
+  [
+   39.9025,
+   29.21278
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AERIAL SURVEY WILL TAKE PLACE.",
+ "text": "A5644/26 NOTAMR A5636/26\nQ) LTBB/QWYLW/IV/M  /W /016/037/3955N02906E006\nA) LTBB B) 2612090938 C) 2702011523\nD) SR-SS\nE) AERIAL SURVEY WILL TAKE PLACE.\nROUTE: 395555N0285957E 395419N0290251E 395411N0290505E \n395446N0290744E 395548N0291025E 395537N0291155E 395409N0291246E \n0.5 NM EITHER SIDE OF A LINE\nF) 1600FT AMSL G) 3700FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T08:00:00Z",
+ "extra": {
+  "fir": "WSJC",
+  "kind": "drone",
+  "location": "WSJC",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 1.3333,
+   "lon": 103.9667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WSJC",
+  "schedule": "DEC 15 16 0130-0330 0600-0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T01:30:00Z",
+  "upper": "131FT AMSL",
+  "upper_fl": 2
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-wsjc/2026/A3710",
+ "issued_at": "2026-12-09T02:55:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A3710",
+ "positions": [
+  [
+   1.3325,
+   103.96556
+  ],
+  [
+   1.33194,
+   103.96806
+  ],
+  [
+   1.32889,
+   103.96667
+  ],
+  [
+   1.32972,
+   103.96417
+  ],
+  [
+   1.3325,
+   103.96556
+  ]
+ ],
+ "series": "notam-wsjc",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TETHERED UA OPS WILL TAKE PLACE WI",
+ "text": "A3710/26 NOTAMN\nQ)WSJC/QWULW/IV/BO/W/000/002/0120N10358E001\nA)WSJC B)2612150130 C)2612160800\nD)DEC 15 16 0130-0330 0600-0800\nE)TETHERED UA OPS WILL TAKE PLACE WI\n011957N1035756E-011955N1035805E-011944N1035800E-011947N1035751E-\n011957N1035756E (WI WSSS CTR).\nF)GND G)131FT AMSL",
+ "year": 2026
+}

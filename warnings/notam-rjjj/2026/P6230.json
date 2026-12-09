@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T03:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.3833,
+   "lon": 135.9833,
+   "radius_nm": 3
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "16-17 2300/0900 18 2300/0300",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T23:00:00Z",
+  "upper": "6902FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-rjjj/2026/P6230",
+ "issued_at": "2026-12-09T05:04:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "P6230",
+ "positions": [
+  [
+   35.39611,
+   135.99306
+  ],
+  [
+   35.38194,
+   135.96417
+  ],
+  [
+   35.38528,
+   135.9625
+  ],
+  [
+   35.38806,
+   135.95917
+  ],
+  [
+   35.39611,
+   135.99306
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER WILL BE CONDUCTED WITHIN R-101 AEBANO",
+ "text": "P6230/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/070/3523N13559E003\nA)RJJJ B)2612162300 C)2612190300\nD)16-17 2300/0900 18 2300/0300\nE)FRNG EXER WILL BE CONDUCTED WITHIN R-101 AEBANO\nWEAPON: 81MORTAR\nAREA: BOUNDED BY FLW POINTS\n352346N1355935E - 352255N1355751E - 352307N1355745E - 352317N1355733E\n- 352346N1355935E\n(TAKASHIMA-SHI IN SHIGA)\nRMK: (1)REF AIP PAGE ENR5.1-4\n(2)SOURCE/JSDF-G(RJOY)\nF)SFC G)6902FT AMSL",
+ "year": 2026
+}

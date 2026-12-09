@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T12:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.1833,
+   "lon": 30.3833,
+   "radius_nm": 7
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "0600-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T06:00:00Z",
+  "upper": "4000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-09T11:36:59Z",
+ "id": "notam-ltaa/2026/A5641",
+ "issued_at": "2026-12-09T07:00:00Z",
+ "last_seen": "2026-12-09T11:36:59Z",
+ "number": "A5641",
+ "positions": [
+  [
+   36.28167,
+   30.35
+  ],
+  [
+   36.12944,
+   30.26667
+  ],
+  [
+   36.125,
+   30.5
+  ],
+  [
+   36.21167,
+   30.5
+  ],
+  [
+   36.21167,
+   30.40167
+  ],
+  [
+   36.28167,
+   30.35
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-09T11:40:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI ANTALYA TMA:",
+ "text": "A5641/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/040/3611N03023E007\nA) LTAA B) 2612290600 C) 2612301200\nD) 0600-1200\nE) GUN FIRING WILL TAKE PLACE WI ANTALYA TMA:\n361654N0302100E 360746N0301600E 360730N0303000E \n361242N0303000E 361242N0302406E 361654N0302100E\nF) SFC G) 4000FT AMSL",
+ "year": 2026
+}
