@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-02T16:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.9,
+   "lon": 101.6667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "1130-1230 1330-1430 1500-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T11:30:00Z",
+  "upper": "500FT AMSL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-wmfc/2026/A5100",
+ "issued_at": "2026-12-10T05:34:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "A5100",
+ "positions": [
+  [
+   2.9057,
+   101.66801
+  ],
+  [
+   2.90417,
+   101.66891
+  ],
+  [
+   2.90217,
+   101.66561
+  ],
+  [
+   2.90369,
+   101.66454
+  ],
+  [
+   2.9057,
+   101.66801
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI FLW COORDS:",
+ "text": "A5100/26 NOTAMN\nQ) WMFC/QWULW/IV/M  /W /000/005/0254N10140E001\nA) WMFC B) 2612291130 C) 2701021600 \nD)1130-1230 \n1330-1430 \n1500-1600\nE)UA ACT WILL TAKE PLACE WI FLW COORDS:\n  025420.52N 1014004.82E - 025415.01N 1014008.08E -\n  025407.83N 1013956.21E - 025413.28N 1013952.36E -\n  025420.52N 1014004.82E\n(KOMPLEKS SUKAN AIR PRESINT 6, PUTRAJAYA)\nF) SFC                             G) 500FT AMSL",
+ "year": 2026
+}

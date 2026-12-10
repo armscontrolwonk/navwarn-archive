@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T12:30:00Z",
+ "extra": {
+  "fir": "VAXX",
+  "kind": "exercise",
+  "location": "VABF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 15.55,
+   "lon": 71.3,
+   "radius_nm": 175
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VOMF",
+  "schedule": "0230-0630 1000-1230",
+  "shape": "polygon",
+  "starts_at": "2026-12-17T02:30:00Z",
+  "upper": "90000FT AMSL",
+  "upper_fl": 900
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-vabf/2026/A2008",
+ "issued_at": "2026-12-10T12:54:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "A2008",
+ "positions": [
+  [
+   16.25667,
+   68.61944
+  ],
+  [
+   17.38917,
+   70.58333
+  ],
+  [
+   16.86139,
+   71.55556
+  ],
+  [
+   15.80861,
+   72.81722
+  ],
+  [
+   14.935,
+   73.11917
+  ],
+  [
+   14.82361,
+   73.3375
+  ],
+  [
+   13.91528,
+   73.75972
+  ],
+  [
+   13.73167,
+   73.30333
+  ],
+  [
+   14.00333,
+   72.42194
+  ],
+  [
+   16.25667,
+   68.61944
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVAL EXER WI THE AREA BOUNDED BY COORD:",
+ "text": "A2008/26 NOTAMN\nQ) VAXX/QWELW/IV/BO/W/000/900/1533N07118E175\nA) VABF VOMF B) 2612170230 C) 2612201230\nD) 0230-0630 1000-1230\nE) NAVAL EXER WI THE AREA BOUNDED BY COORD:\n   161524N 0683710E- 172321N 0703500E- 165141N 0713320E-\n   154831N 0724902E- 145606N 0730709E- 144925N 0732015E-\n   135455N 0734535E- 134354N 0731812E- 140012N 0722519E-\n   161524N 0683710E\n\nDRG ABV ACT, FLW ATS RTE NOT AVBL :\n\n1. ATS RTE A474 NOT AVBL BTN ERVIS AND OSIRI\n   ALTN RTE ERVIS P574 DARMI G450 MESAN DCT OTABI A474\n   BI-DIRECTIONAL\n2. ATS RTE B459 NOT AVBL BTN GUNDI AND NITIX\n   ALTN RTE GUNDI P574 DARMI G450 MESAN DCT NIVUD B459\n   BI-DIRECTIONAL\n3. ATS RTE N563 NOT AVBL BTN MEPAT AND KAKIB\n   NO ALTN RTE\n4. ATS RTE T5 NOT AVBL BTN OPIRA AND DOGBU\n   NO ALTN RTE\nF) SFC G) 90000FT AMSL",
+ "year": 2026
+}

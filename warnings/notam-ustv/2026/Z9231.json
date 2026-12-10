@@ -1,0 +1,110 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T06:50:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 61.3225,
+    "lon": 73.80056,
+    "radius_nm": 0.54
+   },
+   {
+    "lat": 61.34667,
+    "lon": 73.77222,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.3333,
+   "lon": 73.8667,
+   "radius_nm": 12
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "12-17 0510-0650",
+  "starts_at": "2026-12-12T05:10:00Z",
+  "upper": "350M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-ustv/2026/Z9231",
+ "issued_at": "2026-12-10T06:29:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Z9231",
+ "positions": [
+  [
+   61.22639,
+   73.61056
+  ],
+  [
+   61.20528,
+   73.69417
+  ],
+  [
+   61.28722,
+   73.91667
+  ],
+  [
+   61.37944,
+   73.76833
+  ],
+  [
+   61.35083,
+   74.15111
+  ],
+  [
+   61.425,
+   74.13222
+  ],
+  [
+   61.43389,
+   73.79861
+  ],
+  [
+   61.48278,
+   73.73583
+  ],
+  [
+   61.46944,
+   73.61889
+  ],
+  [
+   61.32556,
+   73.65139
+  ],
+  [
+   61.32333,
+   73.67611
+  ],
+  [
+   61.22639,
+   73.61056
+  ],
+  [
+   61.3225,
+   73.80056
+  ],
+  [
+   61.34667,
+   73.77222
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9231/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/020/6120N07352E012\nA)USTV B)2612120510 C)2612170650\nD)12-17 0510-0650\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 611335N0733638E-611219N0734139E-611714N0735500E-\n         612246N0734606E-612103N0740904E-612530N0740756E-\n         612602N0734755E-612858N0734409E-612810N0733708E-\n         611932N0733905E-611924N0734034E-611335N0733638E\n   310M AMSL-350M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 611921N0734802E\n   GND-350M AMSL.\n3. WI CIRCLE RADIUS 1KM CENTRE 612048N0734620E\n   GND-350M AMSL.\nF)GND  G)350M AMSL",
+ "year": 2026
+}

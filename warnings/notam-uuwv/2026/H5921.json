@@ -1,0 +1,86 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T18:00:00Z",
+ "extra": {
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.25,
+   "lon": 37.0333,
+   "radius_nm": 17
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "shape": "polygon",
+  "starts_at": "2026-12-11T09:00:00Z",
+  "upper": "950M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-uuwv/2026/H5921",
+ "issued_at": "2026-12-10T14:41:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "H5921",
+ "positions": [
+  [
+   57.31056,
+   36.84333
+  ],
+  [
+   57.14917,
+   37.50306
+  ],
+  [
+   57.13306,
+   37.44611
+  ],
+  [
+   57.21722,
+   37.10944
+  ],
+  [
+   57.28972,
+   36.82056
+  ],
+  [
+   57.31056,
+   36.84333
+  ],
+  [
+   57.37083,
+   36.57028
+  ],
+  [
+   57.30361,
+   36.86528
+  ],
+  [
+   57.28639,
+   36.84556
+  ],
+  [
+   57.3525,
+   36.54694
+  ],
+  [
+   57.37083,
+   36.57028
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "H5921/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/040/5715N03702E017\nA)UUWV B)2612110900 C)2612111800\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571838N0365036E-570857N0373011E-570759N0372646E-\n         571302N0370634E-571723N0364914E-571838N0365036E\n   400M AMSL-950M AMSL.\n2. AREA: 572215N0363413E-571813N0365155E-571711N0365044E-\n         572109N0363249E-572215N0363413E\n   SFC-650M AMSL.\nF)SFC  G)950M AMSL",
+ "year": 2026
+}

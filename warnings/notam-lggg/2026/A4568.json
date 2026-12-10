@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T17:00:00Z",
+ "extra": {
+  "fir": "LGGG",
+  "kind": "firing",
+  "location": "LGGG",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.9,
+   "lon": 25.8,
+   "radius_nm": 3
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LGGG",
+  "schedule": "14-17 0600-1700",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T06:00:00Z",
+  "upper": "10000FT AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-lggg/2026/A4568",
+ "issued_at": "2026-12-10T08:42:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "A4568",
+ "positions": [
+  [
+   40.86667,
+   25.76667
+  ],
+  [
+   40.9,
+   25.76667
+  ],
+  [
+   40.93333,
+   25.78333
+  ],
+  [
+   40.91667,
+   25.83333
+  ],
+  [
+   40.86667,
+   25.81667
+  ],
+  [
+   40.86667,
+   25.76667
+  ]
+ ],
+ "series": "notam-lggg",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FIRING ACTIVITIES WILL TAKE PLACE AT AETOS ALEXANDROUPOLIS AREA",
+ "text": "A4568/26 NOTAMN\nQ) LGGG/QWMLW/IV/BO /W /000/100/4054N02548E003\nA) LGGG B) 2612140600 C) 2612171700\nD) 14-17 0600-1700\nE) FIRING ACTIVITIES WILL TAKE PLACE AT AETOS ALEXANDROUPOLIS AREA\nAS FLW: \n405200N 0254600E - 405400N 0254600E - 405600N 0254700E - \n405500N 0255000E - 405200N 0254900E - 405200N 0254600E.\n-AWYS G12 AND M603 (ALX-IDILO), G33 (ALX-DIGTI), \nALEXANDROUPOLIS/DIMOKRITOS TMA/CTR AFFECTED.\nF) SFC G) 10000FT AMSL",
+ "year": 2026
+}

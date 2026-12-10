@@ -1,0 +1,81 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T18:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 59.555,
+    "lon": 67.28444,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.5167,
+   "lon": 67.6167,
+   "radius_nm": 18
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0100-1800",
+  "starts_at": "2026-12-12T01:00:00Z",
+  "upper": "190M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-ustv/2026/Z9272",
+ "issued_at": "2026-12-10T12:10:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Z9272",
+ "positions": [
+  [
+   59.57722,
+   68.07861
+  ],
+  [
+   59.53306,
+   68.17694
+  ],
+  [
+   59.48028,
+   68.18417
+  ],
+  [
+   59.37833,
+   67.10528
+  ],
+  [
+   59.55833,
+   67.03889
+  ],
+  [
+   59.61806,
+   67.44806
+  ],
+  [
+   59.57722,
+   68.07861
+  ],
+  [
+   59.555,
+   67.28444
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9272/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/5931N06737E018\nA)USTV B)2612120100 C)2612141800\nD)DAILY 0100-1800\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 593438N0680443E-593159N0681037E-592849N0681103E-\n         592242N0670619E-593330N0670220E-593705N0672653E-\n         593438N0680443E\n   100M AMSL-190M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 593318N0671704E\n   SFC-190M AMSL.\nF)SFC  G)190M AMSL",
+ "year": 2026
+}

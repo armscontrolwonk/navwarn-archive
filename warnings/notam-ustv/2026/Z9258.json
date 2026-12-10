@@ -1,0 +1,64 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T11:30:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.97139,
+    "lon": 65.66694,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.0833,
+   "lon": 65.8333,
+   "radius_nm": 9
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "starts_at": "2026-12-11T08:00:00Z",
+  "upper": "650M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-ustv/2026/Z9258",
+ "issued_at": "2026-12-10T11:17:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Z9258",
+ "positions": [
+  [
+   56.97139,
+   65.66694
+  ],
+  [
+   56.97139,
+   65.66611
+  ],
+  [
+   57.10083,
+   65.76111
+  ],
+  [
+   57.18639,
+   65.99444
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9258/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/030/5705N06550E009\nA)USTV B)2612110800 C)2612111130\nE)AIRSPACE CLSD AS FLW:\n1. WI CIRCLE RADIUS 0.5KM CENTRE 565817N0654001E\n   GND-650M AMSL.\n2. WI 0.2KM EITHER SIDE OF LINE JOINING POINTS:\n   565817N0653958E-570603N0654540E-571111N0655940E.\n   400M AMSL-650M AMSL.\nF)GND  G)650M AMSL",
+ "year": 2026
+}

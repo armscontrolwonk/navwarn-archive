@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-11T10:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "9000FT AMSL",
+  "lower_fl": 90,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.4167,
+   "lon": 31.4833,
+   "radius_nm": 12
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0600-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-11T06:00:00Z",
+  "upper": "25000FT AMSL",
+  "upper_fl": 250
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-ltaa/2026/A5677",
+ "issued_at": "2026-12-10T09:05:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "A5677",
+ "positions": [
+  [
+   36.50417,
+   31.69333
+  ],
+  [
+   36.33528,
+   31.69139
+  ],
+  [
+   36.32889,
+   31.28667
+  ],
+  [
+   36.49583,
+   31.28222
+  ],
+  [
+   36.50417,
+   31.69333
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "EXERCISE WILL TAKE PLACE WI ANTALYA TMA: 363015N0314136E ",
+ "text": "A5677/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /090/250/3625N03129E012\nA) LTAA B) 2612110600 C) 2612111000\nD) 0600-1000\nE) EXERCISE WILL TAKE PLACE WI ANTALYA TMA: 363015N0314136E \n362007N0314129E 361944N0311712E 362945N0311656E 363015N0314136E\nF) 9000FT AMSL G) 25000FT AMSL",
+ "year": 2026
+}

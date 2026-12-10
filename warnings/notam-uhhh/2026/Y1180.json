@@ -1,0 +1,93 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T06:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 47.00306,
+    "lon": 142.71639,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 47.0,
+   "lon": 142.7167,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "12-14 0000-0600",
+  "starts_at": "2026-12-12T00:00:00Z",
+  "upper": "150M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-uhhh/2026/Y1180",
+ "issued_at": "2026-12-10T11:53:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Y1180",
+ "positions": [
+  [
+   47.00611,
+   142.70889
+  ],
+  [
+   47.00722,
+   142.71028
+  ],
+  [
+   47.00889,
+   142.71778
+  ],
+  [
+   47.00611,
+   142.72278
+  ],
+  [
+   46.99028,
+   142.72306
+  ],
+  [
+   46.98556,
+   142.71972
+  ],
+  [
+   46.98556,
+   142.7175
+  ],
+  [
+   46.99111,
+   142.71139
+  ],
+  [
+   47.00583,
+   142.70833
+  ],
+  [
+   47.00611,
+   142.70889
+  ],
+  [
+   47.00306,
+   142.71639
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1180/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/010/4700N14243E001\nA)UHHH B)2612120000 C)2612140600\nD)12-14 0000-0600\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 470022N1424232E-470026N1424237E-470032N1424304E-\n         470022N1424322E-465925N1424323E-465908N1424311E-\n         465908N1424303E-465928N1424241E-470021N1424230E-\n         470022N1424232E\n   100M AMSL-150M AMSL.\n2. WI CIRCLE RADIUS 0.1KM CENTRE 470011N1424259E\n   GND-150M AMSL.\nF)GND  G)150M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,97 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T16:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 61.24528,
+    "lon": 63.40361,
+    "radius_nm": 0.22
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.2333,
+   "lon": 63.4,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0300-1600",
+  "starts_at": "2026-12-11T03:00:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-ussv/2026/Z9207",
+ "issued_at": "2026-12-10T05:38:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Z9207",
+ "positions": [
+  [
+   61.24583,
+   63.32417
+  ],
+  [
+   61.27806,
+   63.32861
+  ],
+  [
+   61.26778,
+   63.36167
+  ],
+  [
+   61.26556,
+   63.43611
+  ],
+  [
+   61.24389,
+   63.45639
+  ],
+  [
+   61.23278,
+   63.47556
+  ],
+  [
+   61.21056,
+   63.4775
+  ],
+  [
+   61.20389,
+   63.475
+  ],
+  [
+   61.20028,
+   63.39083
+  ],
+  [
+   61.22,
+   63.36528
+  ],
+  [
+   61.24583,
+   63.32417
+  ],
+  [
+   61.24528,
+   63.40361
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9207/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/010/6114N06324E004\nA)USSV B)2612110300 C)2612161600\nD)DAILY 0300-1600\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 611445N0631927E-611641N0631943E-611604N0632142E-\n         611556N0632610E-611438N0632723E-611358N0632832E-\n         611238N0632839E-611214N0632830E-611201N0632327E-\n         611312N0632155E-611445N0631927E\n   100M AMSL-200M AMSL.\n2. WI CIRCLE RADIUS 0.4KM CENTRE 611443N0632413E\n   GND-200M AMSL.\nF)GND  G)200M AMSL",
+ "year": 2026
+}

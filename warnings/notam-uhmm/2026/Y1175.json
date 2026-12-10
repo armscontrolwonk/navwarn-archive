@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T09:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 62.81611,
+    "lon": 149.83389,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "UHMM",
+  "kind": "restricted",
+  "location": "UHMM",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 62.8,
+   "lon": 149.8333,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHMM",
+  "schedule": "DAILY 0000-0900",
+  "starts_at": "2026-12-11T00:00:00Z",
+  "upper": "1100M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-10T22:59:15Z",
+ "id": "notam-uhmm/2026/Y1175",
+ "issued_at": "2026-12-10T07:28:00Z",
+ "last_seen": "2026-12-10T22:59:15Z",
+ "number": "Y1175",
+ "positions": [
+  [
+   62.81611,
+   149.83389
+  ]
+ ],
+ "series": "notam-uhmm",
+ "source": {
+  "fetched_at": "2026-12-10T23:03:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 624858N1495002E.",
+ "text": "Y1175/26 NOTAMN\nQ)UHMM/QRTCA/IV/BO/W/000/040/6248N14950E002\nA)UHMM B)2612110000 C)2612120900\nD)DAILY 0000-0900\nE)AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 624858N1495002E.\nF)GND  G)1100M AMSL",
+ "year": 2026
+}
