@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-10T16:00:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "drone",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 45.1833,
+   "lon": 24.7333,
+   "radius_nm": 2
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-10T07:00:00Z",
+  "upper": "3600FT AMSL",
+  "upper_fl": 36
+ },
+ "first_seen": "2026-12-10T03:16:16Z",
+ "id": "notam-lrbb/2026/D5936",
+ "issued_at": "2026-12-09T14:04:00Z",
+ "last_seen": "2026-12-10T03:16:16Z",
+ "number": "D5936",
+ "positions": [
+  [
+   45.17333,
+   24.7075
+  ],
+  [
+   45.17917,
+   24.71278
+  ],
+  [
+   45.18889,
+   24.74333
+  ],
+  [
+   45.18444,
+   24.74417
+  ],
+  [
+   45.18306,
+   24.73778
+  ],
+  [
+   45.17611,
+   24.73222
+  ],
+  [
+   45.17333,
+   24.7075
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-10T03:19:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DANGER AREA ACTIVATED.   ",
+ "text": "D5936/26 NOTAMN\nQ) LRBB/QRDCA/IV/BO /W /000/036/4511N02444E002\nA) LRBB B) 2612100700 C) 2612101600\nE) DANGER AREA ACTIVATED.   \n   UNMANNED ACFT FLT WILL TAKE PLACE INTO THE FLW AREA:\n   451024N0244227E-451045N0244246E-451120N0244436E-451104N0244439E\n   451059N0244416E-451034N0244356E-451024N0244227E\nF) GND G) 3600FT AMSL",
+ "year": 2026
+}

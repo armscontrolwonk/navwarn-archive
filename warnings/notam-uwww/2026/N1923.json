@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 54.87111,
+    "lon": 56.085,
+    "radius_nm": 5.4
+   }
+  ],
+  "fir": "UWWW",
+  "kind": "restricted",
+  "location": "UWWW",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 54.8667,
+   "lon": 56.0833,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UWWW",
+  "schedule": "11-16 0000-2359",
+  "starts_at": "2026-12-11T00:00:00Z",
+  "upper": "3050M AGL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-10T03:16:16Z",
+ "id": "notam-uwww/2026/N1923",
+ "issued_at": "2026-12-09T13:50:00Z",
+ "last_seen": "2026-12-10T03:16:16Z",
+ "number": "N1923",
+ "positions": [
+  [
+   54.87111,
+   56.085
+  ]
+ ],
+ "series": "notam-uwww",
+ "source": {
+  "fetched_at": "2026-12-10T03:19:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 10KM CENTRE 545216N0560506E.",
+ "text": "N1923/26 NOTAMN\nQ)UWWW/QRTCA/IV/BO/W/000/999/5452N05605E006\nA)UWWW B)2612110000 C)2612162359\nD)11-16 0000-2359\nE)AIRSPACE CLSD WI CIRCLE RADIUS 10KM CENTRE 545216N0560506E.\n1. VIP FLT AND SUPPORTING FLT\n2. INTL AND DOM FLT VIA ATS RTE\n3. FLT FROM/TO UWUU AD\nF)GND  G)3050M AGL",
+ "year": 2026
+}

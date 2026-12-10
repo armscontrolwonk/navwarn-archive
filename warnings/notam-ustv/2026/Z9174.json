@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T14:00:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "20M AMSL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 68.0833,
+   "lon": 68.8167,
+   "radius_nm": 12
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0400-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-12T04:00:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-10T03:16:16Z",
+ "id": "notam-ustv/2026/Z9174",
+ "issued_at": "2026-12-09T15:24:00Z",
+ "last_seen": "2026-12-10T03:16:16Z",
+ "number": "Z9174",
+ "positions": [
+  [
+   67.935,
+   68.49472
+  ],
+  [
+   68.23333,
+   68.51694
+  ],
+  [
+   68.23222,
+   69.13917
+  ],
+  [
+   67.9275,
+   69.12528
+  ],
+  [
+   67.935,
+   68.49472
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-10T03:19:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Z9174/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6805N06849E012\nA)USTV B)2612120400 C)2612171400\nD)DAILY 0400-1400\nE)AIRSPACE CLSD WI AREA:\n675606N0682941E-681400N0683101E-681356N0690821E-\n675539N0690731E-675606N0682941E.\nF)20M AMSL  G)200M AMSL",
+ "year": 2026
+}

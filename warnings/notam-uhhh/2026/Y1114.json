@@ -1,0 +1,72 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T07:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 42.7625,
+    "lon": 130.58139,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.6,
+   "lon": 130.9333,
+   "radius_nm": 19
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "starts_at": "2026-12-13T22:00:00Z",
+  "upper": "2500M AMSL",
+  "upper_fl": 90
+ },
+ "first_seen": "2026-12-10T03:16:16Z",
+ "id": "notam-uhhh/2026/Y1114",
+ "issued_at": "2026-12-09T11:41:00Z",
+ "last_seen": "2026-12-10T03:16:16Z",
+ "number": "Y1114",
+ "positions": [
+  [
+   42.7625,
+   130.58139
+  ],
+  [
+   42.75944,
+   131.26111
+  ],
+  [
+   42.42556,
+   131.26861
+  ],
+  [
+   42.42722,
+   130.69583
+  ],
+  [
+   42.7625,
+   130.58139
+  ],
+  [
+   42.7625,
+   130.58139
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-10T03:19:14Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "13 18 2200-2359,",
+ "text": "Y1114/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/090/4236N13056E019\nA)UHHH B)2612132200 C)2612190700\nE)13 18 2200-2359,\n14 15 0000-0700 2200-2359,\n16 0000-0700 1000-1400,\n17 1000-1400,\n19 0000-0700.\nAIRSPACE CLSD AS FLW:\n1. AREA: 424545N1303453E-424534N1311540E-422532N1311607E-\n         422538N1304145E-424545N1303453E\n   2000M AMSL-2500M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 424545N1303453E\n   SFC-2500M AMSL.\nF)SFC  G)2500M AMSL",
+ "year": 2026
+}
