@@ -1,0 +1,73 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 62.91194,
+    "lon": 75.12639,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 62.8667,
+   "lon": 75.1333,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0500-1200",
+  "starts_at": "2026-12-13T05:00:00Z",
+  "upper": "290M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-ustv/2026/Z9319",
+ "issued_at": "2026-12-11T04:29:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "Z9319",
+ "positions": [
+  [
+   62.92444,
+   75.18583
+  ],
+  [
+   62.84833,
+   75.24472
+  ],
+  [
+   62.82444,
+   75.09444
+  ],
+  [
+   62.91639,
+   75.08333
+  ],
+  [
+   62.92444,
+   75.18583
+  ],
+  [
+   62.91194,
+   75.12639
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9319/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6252N07508E004\nA)USTV B)2612130500 C)2612171200\nD)DAILY 0500-1200\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 625528N0751109E-625054N0751441E-624928N0750540E-\n         625459N0750500E-625528N0751109E\n   250M AMSL-290M AMSL.\n2. WI CIRCLE RADIUS 0.1KM CENTRE 625443N0750735E\n   SFC-290M AMSL.\nF)SFC  G)290M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,81 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T13:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.93972,
+    "lon": 52.99444,
+    "radius_nm": 0.81
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.9167,
+   "lon": 53.0667,
+   "radius_nm": 5
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0500-1300",
+  "starts_at": "2026-12-14T05:00:00Z",
+  "upper": "350M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-ussv/2026/Z9385",
+ "issued_at": "2026-12-11T11:22:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "Z9385",
+ "positions": [
+  [
+   57.96417,
+   53.04361
+  ],
+  [
+   57.89389,
+   53.18833
+  ],
+  [
+   57.88083,
+   53.14889
+  ],
+  [
+   57.90833,
+   53.04444
+  ],
+  [
+   57.93528,
+   52.94667
+  ],
+  [
+   57.95556,
+   52.98472
+  ],
+  [
+   57.96417,
+   53.04361
+  ],
+  [
+   57.93972,
+   52.99444
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9385/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5755N05304E005\nA)USSV B)2612140500 C)2612191300\nD)DAILY 0500-1300\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 575751N0530237E-575338N0531118E-575251N0530856E-\n         575430N0530240E-575607N0525648E-575720N0525905E-\n         575751N0530237E\n   200M AMSL-350M AMSL.\n2. WI CIRCLE RADIUS 1.5KM CENTRE 575623N0525940E\n   GND-350M AMSL.\nF)GND  G)350M AMSL",
+ "year": 2026
+}

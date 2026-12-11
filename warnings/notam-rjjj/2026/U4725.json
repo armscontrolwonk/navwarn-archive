@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T11:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.0667,
+   "lon": 144.4667,
+   "radius_nm": 90
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-12T22:00:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4725",
+ "issued_at": "2026-12-11T01:51:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4725",
+ "positions": [
+  [
+   42.0,
+   145.0
+  ],
+  [
+   42.0,
+   146.0
+  ],
+  [
+   40.15278,
+   146.0
+  ],
+  [
+   40.15278,
+   142.94639
+  ],
+  [
+   41.55278,
+   143.49611
+  ],
+  [
+   42.0,
+   145.0
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4725/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/030/4104N14428E090\nA)RJJJ B)2612122200 C)2612201100\nD)2200/1100\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n420000N1450000E - 420000N1460000E - 400910N1460000E - 400910N1425647E\n- 413310N1432946E - 420000N1450000E \n(THE-HIGH-SEAS)\nWT: 4.0KG\nNUMBER: 2\nCONTACT INFORMATION: 090-302-37184, 090-302-32571\nF)SFC G)3000FT AMSL",
+ "year": 2026
+}

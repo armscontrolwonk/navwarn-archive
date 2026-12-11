@@ -1,0 +1,50 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T14:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "drone",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 39.7333,
+   "lon": 28.9333,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTBB",
+  "schedule": "MON-FRI 0500-1400",
+  "starts_at": "2026-12-14T05:00:00Z",
+  "upper": "856FT AGL",
+  "upper_fl": 94
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-ltbb/2026/C0666",
+ "issued_at": "2026-12-11T11:01:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "C0666",
+ "positions": [
+  [
+   39.70306,
+   28.93611
+  ],
+  [
+   39.76389,
+   28.91389
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE",
+ "text": "C0666/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /000/094/3944N02856E004\nA) LTBB B) 2612140500 C) 2612311400\nD) MON-FRI 0500-1400\nE) UNMANNED ACFT WILL TAKE PLACE\n1.AREA:CENTERED ON 394211N0285610E WITH RADIUS 0.5 NM\n2.AREA:CENTERED ON 394550N0285450E WITH RADIUS 1.02 NM\nF) SFC G) 856FT AGL",
+ "year": 2026
+}

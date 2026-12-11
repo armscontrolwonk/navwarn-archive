@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-30T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.9167,
+   "lon": 137.9833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T00:00:00Z",
+  "upper": "1214FT AMSL",
+  "upper_fl": 13
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4726",
+ "issued_at": "2026-12-11T02:31:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4726",
+ "positions": [
+  [
+   34.92472,
+   137.97889
+  ],
+  [
+   34.92472,
+   137.99889
+  ],
+  [
+   34.90222,
+   137.99889
+  ],
+  [
+   34.90222,
+   137.97889
+  ],
+  [
+   34.92472,
+   137.97889
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4726/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/013/3455N13759E002\nA)RJJJ B)2612140000 C)2701300700\nD)0000/0700\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n345529N1375844E - 345529N1375956E - 345408N1375956E - 345408N1375844E\n- 345529N1375844E \n(SHUCHI-GUN IN SHIZUOKA)\nWT: 1.41KG\nCONTACT INFORMATION: 053-462-8809\nF)SFC G)1214FT AMSL",
+ "year": 2026
+}

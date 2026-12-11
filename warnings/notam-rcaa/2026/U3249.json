@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-11T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.0667,
+   "lon": 121.3667,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T16:00:00Z",
+  "upper": "1800FT AMSL",
+  "upper_fl": 18
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rcaa/2026/U3249",
+ "issued_at": "2026-12-11T03:28:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U3249",
+ "positions": [
+  [
+   25.10083,
+   121.375
+  ],
+  [
+   25.09111,
+   121.39083
+  ],
+  [
+   25.02611,
+   121.38861
+  ],
+  [
+   25.04583,
+   121.33
+  ],
+  [
+   25.10083,
+   121.375
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3249/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/018/2504N12122E003\nA) RCAA\nB) 2612161600 C) 2702111600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261126001101\n2.LCA:LINKOU DISTRICT, NEW TAIPEI CITY\n3.COOR TEL:0931-038686, 0912-218136\n4.AREA AS FLW:\n250603N 1212230E\n250528N 1212327E\n250134N 1212319E\n250245N 1211948E\n250603N 1212230E\nF) SFC G) 1800FT AMSL",
+ "year": 2026
+}

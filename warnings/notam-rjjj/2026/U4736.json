@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-11T10:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 33.35,
+   "lon": 131.4333,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/1000",
+  "shape": "polygon",
+  "starts_at": "2027-01-09T22:00:00Z",
+  "upper": "3600FT AMSL",
+  "upper_fl": 36
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4736",
+ "issued_at": "2026-12-11T12:32:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4736",
+ "positions": [
+  [
+   33.36083,
+   131.4425
+  ],
+  [
+   33.34611,
+   131.45528
+  ],
+  [
+   33.34111,
+   131.44639
+  ],
+  [
+   33.3425,
+   131.42806
+  ],
+  [
+   33.36083,
+   131.4425
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4736/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/036/3321N13126E002\nA)RJJJ B)2701092200 C)2701111000\nD)2200/1000\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n332139N1312633E - 332046N1312719E - 332028N1312647E - 332033N1312541E\n- 332139N1312633E \nR-92(JUMONJI MANEUVERING AREA)\n(BEPPU-SHI,HAYAMI-GUN IN OITA)\nWT: 2.2KG\nNUMBER: 34\nCONTACT INFORMATION: 092-591-1020 (EXTENSION 6533)\nRMK: SOURCE/JSDF-G(RJDM)\nF)SFC G)3600FT AMSL",
+ "year": 2026
+}

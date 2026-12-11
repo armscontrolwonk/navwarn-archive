@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-12T13:00:00Z",
+ "extra": {
+  "fir": "UAAA",
+  "kind": "restricted",
+  "location": "UAAA",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 46.8833,
+   "lon": 75.1,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UAAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-12T04:00:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-uaaa/2026/A8077",
+ "issued_at": "2026-12-11T11:03:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "A8077",
+ "positions": [
+  [
+   46.87722,
+   75.10139
+  ],
+  [
+   46.87778,
+   75.105
+  ],
+  [
+   46.87861,
+   75.10861
+  ],
+  [
+   46.87583,
+   75.10833
+  ],
+  [
+   46.87528,
+   75.10472
+  ],
+  [
+   46.87472,
+   75.10111
+  ],
+  [
+   46.87722,
+   75.10139
+  ]
+ ],
+ "series": "notam-uaaa",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "A8077/26 NOTAMN\nQ) UAAA/QRTCA/IV/BO /W /000/030/4653N07506E001\nA) UAAA B) 2612120400 C) 2612121300\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nAREA BOUNDED BY:\n465238N 0750605E - 465240N 0750618E - 465243N 0750631E - 465233N \n0750630E - 465231N 0750617E - 465229N 0750604E - 465238N 0750605E\nF) GND G) 3000FT AMSL",
+ "year": 2026
+}

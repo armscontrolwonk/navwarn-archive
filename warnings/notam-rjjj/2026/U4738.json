@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T12:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 33.3167,
+   "lon": 131.2667,
+   "radius_nm": 5
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T21:00:00Z",
+  "upper": "4500FT AMSL",
+  "upper_fl": 45
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4738",
+ "issued_at": "2026-12-11T12:36:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4738",
+ "positions": [
+  [
+   33.30444,
+   131.19722
+  ],
+  [
+   33.32278,
+   131.28306
+  ],
+  [
+   33.31333,
+   131.34722
+  ],
+  [
+   33.28778,
+   131.32583
+  ],
+  [
+   33.3,
+   131.20278
+  ],
+  [
+   33.30444,
+   131.19722
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4738/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/045/3319N13116E005\nA)RJJJ B)2612152100 C)2612241200\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n331816N1311150E - 331922N1311659E - 331848N1312050E - 331716N1311933E\n- 331800N1311210E - 331816N1311150E \nR-91(HIJUDAI MANEUVERING AREA)\n(YUFU-SHI, KUSU-GUN IN OITA)\nWT: 4.5KG\nNUMBER: 2\nRMK: SOURCE/JSDF-G(RJDM)\nF)SFC G)4500FT AMSL",
+ "year": 2026
+}

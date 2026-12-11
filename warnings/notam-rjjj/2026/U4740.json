@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T09:03:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.8667,
+   "lon": 138.0667,
+   "radius_nm": 6
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2216/0903",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T22:16:00Z",
+  "upper": "8859FT AMSL",
+  "upper_fl": 89
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4740",
+ "issued_at": "2026-12-11T12:42:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4740",
+ "positions": [
+  [
+   36.93778,
+   138.07972
+  ],
+  [
+   36.89333,
+   138.15028
+  ],
+  [
+   36.77972,
+   138.0575
+  ],
+  [
+   36.78833,
+   138.03028
+  ],
+  [
+   36.91361,
+   138.04472
+  ],
+  [
+   36.93778,
+   138.07972
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4740/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/089/3652N13804E006\nA)RJJJ B)2612152216 C)2702170903\nD)2216/0903\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n365616N1380447E - 365336N1380901E - 364647N1380327E - 364718N1380149E\n- 365449N1380241E - 365616N1380447E \n(MYOKO-SHI,ITOIGAWA-SHI IN\nNIIGATA,NAGANO-SHI,KITAAZUMI-GUN,KAMIMINOCHI-GUN IN NAGANO)\nWT: 0.3KG\nFLT TIME:HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)8859FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T07:35:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.9333,
+   "lon": 137.45,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0735",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T00:00:00Z",
+  "upper": "2461FT AMSL",
+  "upper_fl": 25
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/U4741",
+ "issued_at": "2026-12-11T12:43:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U4741",
+ "positions": [
+  [
+   36.93417,
+   137.44083
+  ],
+  [
+   36.935,
+   137.44361
+  ],
+  [
+   36.93222,
+   137.445
+  ],
+  [
+   36.93111,
+   137.4425
+  ],
+  [
+   36.93417,
+   137.44083
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4741/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/025/3656N13727E001\nA)RJJJ B)2612160000 C)2612190735\nD)0000/0735\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n365603N1372627E - 365606N1372637E - 365556N1372642E - 365552N1372633E\n- 365603N1372627E \n(SHIMONIIKAWA-GUN IN TOYAMA)\nWT: 25KG\nFLT TIME:0000/SS\nF)SFC G)2461FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T10:00:00Z",
+ "extra": {
+  "fir": "VVHN",
+  "kind": "rocket",
+  "location": "VVHN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 19.0,
+   "lon": 105.9167,
+   "radius_nm": 14
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "VVHN",
+  "schedule": "DAILY 0300-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T03:00:00Z",
+  "upper": "10500FT AMSL",
+  "upper_fl": 105
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-vvhn/2026/A4880",
+ "issued_at": "2026-12-11T06:25:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "A4880",
+ "positions": [
+  [
+   19.19389,
+   105.8
+  ],
+  [
+   18.93833,
+   106.14806
+  ],
+  [
+   18.80306,
+   106.03667
+  ],
+  [
+   19.05861,
+   105.68889
+  ],
+  [
+   19.1125,
+   105.72806
+  ],
+  [
+   19.19389,
+   105.8
+  ]
+ ],
+ "series": "notam-vvhn",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ROCKET FRNG WILL TAKE PLACE WI:",
+ "text": "A4880/26 NOTAMN \nQ) VVHN/QWMLW/IV/BO/W/000/105/1900N10555E014\nA) VVHN B) 2612140300 C) 2612191000 \nD) DAILY 0300-1000\nE) ROCKET FRNG WILL TAKE PLACE WI:\n191138N1054800E - 185618N1060853E - 184811N1060212E - \n190331N1054120E - 190645N1054341E - 191138N1054800E\nBRG: E (095 DEG)\n- ALL FLIGHTS ARE PROHIBITED WITHIN THIS AREA.\nF) GND G) 10500FT AMSL",
+ "year": 2026
+}

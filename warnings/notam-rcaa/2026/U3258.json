@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T14:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 22.8667,
+   "lon": 121.35,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "2200-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T22:00:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rcaa/2026/U3258",
+ "issued_at": "2026-12-11T04:05:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U3258",
+ "positions": [
+  [
+   22.89389,
+   121.31028
+  ],
+  [
+   22.93361,
+   121.26778
+  ],
+  [
+   22.98139,
+   121.31194
+  ],
+  [
+   22.82361,
+   121.48056
+  ],
+  [
+   22.76833,
+   121.26917
+  ],
+  [
+   22.89389,
+   121.31028
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3258/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/030/2252N12121E008\nA) RCAA\nB) 2612152200 C) 2612171400\nD) 2200-1400\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261130001001\n2.LCA:DONGHE TOWNSHIP, TAITUNG COUNTY\n3.THE AREA OVERLAPS PART OF TAITUNG RIFT VALLEY TRAINING AREA, \n  PART OF ULM AIRSPACE HUATUNG AREAS AND PART OF VFR CORRIDOR C6,\n  ACFT ARE CTN ADZ.\n4.COOR TEL:02-82277755, 0937-010122\n5.AREA AS FLW:\n225338N 1211837E\n225601N 1211604E\n225853N 1211843E\n224925N 1212850E\n224606N 1211609E\n225338N 1211837E\nF) SFC G) 3000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-15T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 33.04083,
+    "lon": 129.99139,
+    "radius_nm": 0.81
+   }
+  ],
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 33.0333,
+   "lon": 129.9833,
+   "radius_nm": 1
+  },
+  "qcode": "QWELW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/1100",
+  "starts_at": "2026-12-13T22:00:00Z",
+  "upper": "3300FT AMSL",
+  "upper_fl": 33
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rjjj/2026/P6286",
+ "issued_at": "2026-12-11T09:22:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "P6286",
+ "positions": [
+  [
+   33.04083,
+   129.99139
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "CARGO DROP",
+ "text": "P6286/26 NOTAMN\nQ)RJJJ/QWELW/IV/BO/W/000/033/3302N12959E001\nA)RJJJ B)2612132200 C)2612151100\nD)2200/1100\nE)CARGO DROP\nPLACE:\nRADIUS 1.5KM CENTER 330227N1295929E\n(ONOBARU MANEUVERING AREA)\n(HIGASHISONOGI-GUN IN NAGASAKI,URESHINO-SHI IN SAGA)\nACFT: CH47 X 1\nWX COND: VMC ONLY\nRMK: SOURCE/JSDF-G(RJDM)\nF)SFC G)3300FT AMSL",
+ "year": 2026
+}

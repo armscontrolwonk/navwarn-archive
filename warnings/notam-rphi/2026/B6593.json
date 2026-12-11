@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T16:00:00Z",
+ "extra": {
+  "fir": "RPHI",
+  "kind": "exercise",
+  "location": "RPHI",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 14.3,
+   "lon": 120.8333,
+   "radius_nm": 8
+  },
+  "qcode": "QWELW",
+  "queried_fir": "RPHI",
+  "schedule": "2200-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T22:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rphi/2026/B6593",
+ "issued_at": "2026-12-11T10:00:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "B6593",
+ "positions": [
+  [
+   14.38472,
+   120.8825
+  ],
+  [
+   14.30111,
+   120.95389
+  ],
+  [
+   14.18444,
+   120.79139
+  ],
+  [
+   14.28611,
+   120.70222
+  ],
+  [
+   14.38472,
+   120.8825
+  ]
+ ],
+ "series": "notam-rphi",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL EXER WILL TAKE PLACE WI:",
+ "text": "B6593/26 NOTAMN\nQ) RPHI/QWELW/IV/BO /W /000/010/1418N12050E008\nA) RPHI B) 2612312200 C) 2703311600\nD) 2200-1600\nE) MIL EXER WILL TAKE PLACE WI:\n142305N 1205257E -\n141804N 1205714E -\n141104N 1204729E -\n141710N 1204208E -\n142305N 1205257E\n(CAVITE AREA).\nF) SFC G) 1000FT AMSL",
+ "year": 2026
+}

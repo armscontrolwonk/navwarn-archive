@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 22.2833,
+   "lon": 121.45,
+   "radius_nm": 15
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T16:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-rcaa/2026/U3254",
+ "issued_at": "2026-12-11T03:45:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "U3254",
+ "positions": [
+  [
+   22.16194,
+   121.45667
+  ],
+  [
+   22.49861,
+   121.35194
+  ],
+  [
+   22.51694,
+   121.42361
+  ],
+  [
+   22.335,
+   121.43528
+  ],
+  [
+   22.09278,
+   121.55944
+  ],
+  [
+   22.07778,
+   121.56306
+  ],
+  [
+   22.16194,
+   121.45667
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3254/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/080/2217N12127E015\nA) RCAA\nB) 2612151600 C) 2612171600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261201000903\n2.LCA:LANYU TOWNSHIP, TAITUNG COUNTY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C16 AND C20, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:02-82277755, 0937-010122\n5.AREA AS FLW:\n220943N 1212724E\n222955N 1212107E\n223101N 1212525E\n222006N 1212607E\n220534N 1213334E\n220440N 1213347E\n220943N 1212724E\nF) SFC G) 8000FT AMSL",
+ "year": 2026
+}

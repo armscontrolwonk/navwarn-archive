@@ -1,0 +1,101 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T07:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 59.65722,
+    "lon": 151.26778,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "UHMM",
+  "kind": "restricted",
+  "location": "UHMM",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.8667,
+   "lon": 151.7667,
+   "radius_nm": 22
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHMM",
+  "schedule": "15-18 0000-0700",
+  "starts_at": "2026-12-15T00:00:00Z",
+  "upper": "2500M AMSL",
+  "upper_fl": 90
+ },
+ "first_seen": "2026-12-11T15:19:07Z",
+ "id": "notam-uhmm/2026/Y1227",
+ "issued_at": "2026-12-11T08:05:00Z",
+ "last_seen": "2026-12-11T15:19:07Z",
+ "number": "Y1227",
+ "positions": [
+  [
+   59.65722,
+   151.26778
+  ],
+  [
+   60.13306,
+   152.1625
+  ],
+  [
+   60.11528,
+   152.13194
+  ],
+  [
+   60.05472,
+   152.25944
+  ],
+  [
+   60.08972,
+   152.32944
+  ],
+  [
+   60.13306,
+   152.1625
+  ],
+  [
+   59.69056,
+   151.22694
+  ],
+  [
+   59.63778,
+   151.19778
+  ],
+  [
+   59.61306,
+   151.37917
+  ],
+  [
+   60.05472,
+   152.25944
+  ],
+  [
+   60.11528,
+   152.13194
+  ],
+  [
+   59.67472,
+   151.36944
+  ],
+  [
+   59.69056,
+   151.22694
+  ]
+ ],
+ "series": "notam-uhmm",
+ "source": {
+  "fetched_at": "2026-12-11T15:22:45Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1227/26 NOTAMN\nQ)UHMM/QRTCA/IV/BO/W/000/090/5952N15146E022\nA)UHMM B)2612150000 C)2612180700\nD)15-18 0000-0700\nE)AIRSPACE CLSD AS FLW:\n1. WI CIRCLE RADIUS 3KM CENTRE 593926N1511604E\n   GND-300M AMSL.\n2. AREA: 600759N1520945E-600655N1520755E-600317N1521534E-\n         600523N1521946E-600759N1520945E\n   300M AMSL-2500M AMSL.\n3. AREA: 594126N1511337E-593816N1511152E-593647N1512245E-\n         600317N1521534E-600655N1520755E-594029N1512210E-\n         594126N1511337E\n   300M AMSL-2000M AMSL.\nF)GND  G)2500M AMSL",
+ "year": 2026
+}
