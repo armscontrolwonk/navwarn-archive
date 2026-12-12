@@ -1,0 +1,61 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T07:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 55.03583,
+    "lon": 82.95,
+    "radius_nm": 0.32
+   },
+   {
+    "lat": 55.0375,
+    "lon": 82.94861,
+    "radius_nm": 0.02
+   }
+  ],
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.0333,
+   "lon": 82.95,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "starts_at": "2026-12-14T06:00:00Z",
+  "upper": "310M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-12T09:42:51Z",
+ "id": "notam-unnt/2026/L7047",
+ "issued_at": "2026-12-12T09:02:00Z",
+ "last_seen": "2026-12-12T09:42:51Z",
+ "number": "L7047",
+ "positions": [
+  [
+   55.03583,
+   82.95
+  ],
+  [
+   55.0375,
+   82.94861
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-12T09:46:12Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "L7047/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/020/5502N08257E001\nA)UNNT B)2612140600 C)2612140700\nE)AIRSPACE CLSD AS FLW:\n1. WI CIRCLE RADIUS 0.6KM CENTRE 550209N0825700E\n   130M AMSL-310M AMSL.\n2. WI CIRCLE RADIUS 0.04KM CENTRE 550215N0825655E\n   GND-160M AMSL.\nF)GND  G)310M AMSL",
+ "year": 2026
+}

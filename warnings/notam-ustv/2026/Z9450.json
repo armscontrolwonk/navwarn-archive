@@ -1,0 +1,105 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.11667,
+    "lon": 65.45,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.1333,
+   "lon": 65.4833,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "12-16 1500-2359",
+  "starts_at": "2026-12-12T15:00:00Z",
+  "upper": "350M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-12T09:42:51Z",
+ "id": "notam-ustv/2026/Z9450",
+ "issued_at": "2026-12-11T16:37:00Z",
+ "last_seen": "2026-12-12T09:42:51Z",
+ "number": "Z9450",
+ "positions": [
+  [
+   57.19167,
+   65.45833
+  ],
+  [
+   57.19,
+   65.46333
+  ],
+  [
+   57.18667,
+   65.46167
+  ],
+  [
+   57.18667,
+   65.45833
+  ],
+  [
+   57.185,
+   65.45833
+  ],
+  [
+   57.185,
+   65.46167
+  ],
+  [
+   57.18667,
+   65.46167
+  ],
+  [
+   57.19,
+   65.46333
+  ],
+  [
+   57.16167,
+   65.54167
+  ],
+  [
+   57.07167,
+   65.52333
+  ],
+  [
+   57.09667,
+   65.44167
+  ],
+  [
+   57.15333,
+   65.385
+  ],
+  [
+   57.19167,
+   65.45833
+  ],
+  [
+   57.11667,
+   65.45
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-12T09:46:12Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Z9450/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/020/5708N06529E004\nA)USTV B)2612121500 C)2612162359\nD)12-16 1500-2359\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571130N0652730E-571124N0652748E-571112N0652742E-\n         571112N0652730E-571106N0652730E-571106N0652742E-\n         571112N0652742E-571124N0652748E-570942N0653230E-\n         570418N0653124E-570548N0652630E-570912N0652306E-\n         571130N0652730E\n   110M AMSL-350M AMSL.\n2. WI CIRCLE RADIUS 0.2KM CENTRE 570700N0652700E\n   GND-350M AMSL.\nF)GND  G)350M AMSL",
+ "year": 2026
+}

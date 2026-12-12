@@ -1,0 +1,87 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T12:00:00Z",
+ "extra": {
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 58.2333,
+   "lon": 57.2667,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "15 0700-1200, 16-20 0500-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T07:00:00Z",
+  "upper": "350M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-12T09:42:51Z",
+ "id": "notam-ussv/2026/Z9492",
+ "issued_at": "2026-12-12T07:03:00Z",
+ "last_seen": "2026-12-12T09:42:51Z",
+ "number": "Z9492",
+ "positions": [
+  [
+   58.27361,
+   57.34806
+  ],
+  [
+   58.26333,
+   57.35556
+  ],
+  [
+   58.24944,
+   57.27361
+  ],
+  [
+   58.225,
+   57.33694
+  ],
+  [
+   58.21194,
+   57.3225
+  ],
+  [
+   58.23389,
+   57.2375
+  ],
+  [
+   58.19639,
+   57.19722
+  ],
+  [
+   58.20111,
+   57.17833
+  ],
+  [
+   58.23056,
+   57.18972
+  ],
+  [
+   58.26917,
+   57.29861
+  ],
+  [
+   58.27361,
+   57.34806
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-12T09:46:12Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Z9492/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5814N05716E004\nA)USSV B)2612150700 C)2612201200\nD)15 0700-1200, 16-20 0500-1200\nE)AIRSPACE CLSD WI AREA:\n581625N0572053E-581548N0572120E-581458N0571625E-581330N0572013E-\n581243N0571921E-581402N0571415E-581147N0571150E-581204N0571042E-\n581350N0571123E-581609N0571755E-581625N0572053E.\nF)GND  G)350M AMSL",
+ "year": 2026
+}
