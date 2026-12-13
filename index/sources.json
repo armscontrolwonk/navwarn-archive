@@ -1,28 +1,28 @@
 {
  "counts": {
-  "active": 5383,
+  "active": 5247,
   "cancelled": 0,
-  "expired": 4,
+  "expired": 6,
   "stale_source": 43,
-  "withdrawn": 32689
+  "withdrawn": 33029
  },
- "indexed": "2026-12-12T09:46:18Z",
+ "indexed": "2026-12-13T04:40:36Z",
  "sources": {
   "amsa": {
    "cadence_days": 8,
-   "count": 19,
+   "count": 21,
    "last_error": null,
-   "last_new": 0,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_new": 2,
+   "last_ok": "2026-12-13T04:36:59Z",
    "last_updated": 0,
-   "last_withdrawn": 3,
-   "newest_issued_at": "2026-12-10T13:31:00Z",
+   "last_withdrawn": 0,
+   "newest_issued_at": "2026-12-13T02:30:00Z",
    "stale": false
   },
   "ccg": {
    "cadence_days": 3,
    "count": 1547,
-   "last_error": null,
+   "last_error": "2026-12-13T04:36:59Z RuntimeError: fetch failed https://nis.ccg-gcc.gc.ca/public/rest/messages/en/search?status=published&maxHits=50&page=1: <urlopen error timed out>",
    "last_new": 7,
    "last_ok": "2026-12-12T09:42:51Z",
    "last_updated": 7,
@@ -32,29 +32,29 @@
   },
   "daip": {
    "cadence_days": 2,
-   "count": 3797,
+   "count": 3659,
    "last_error": null,
-   "last_new": 247,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_new": 202,
+   "last_ok": "2026-12-13T04:36:59Z",
    "last_updated": 0,
-   "last_withdrawn": 399,
-   "newest_issued_at": "2026-12-12T09:33:00Z",
+   "last_withdrawn": 340,
+   "newest_issued_at": "2026-12-13T04:35:00Z",
    "stale": false
   },
   "faa_notam": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_ok": "2026-12-13T04:36:59Z",
    "stale": false
   },
   "kystverket": {
    "cadence_days": 8,
    "count": 4,
    "last_error": null,
-   "last_new": 1,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_new": 0,
+   "last_ok": "2026-12-13T04:36:59Z",
    "last_updated": 0,
-   "last_withdrawn": 1,
+   "last_withdrawn": 0,
    "newest_issued_at": "2026-12-12T06:30:00Z",
    "stale": false
   },
@@ -63,7 +63,7 @@
    "count": 43,
    "last_error": null,
    "last_new": 0,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_ok": "2026-12-13T04:36:59Z",
    "last_updated": 0,
    "last_withdrawn": 0,
    "newest_issued_at": "2026-03-10T21:15:00Z",
@@ -72,20 +72,20 @@
   "prip": {
    "cadence_days": null,
    "last_error": null,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_ok": "2026-12-13T04:36:59Z",
    "stale": false
   },
   "ukho": {
    "cadence_days": 8,
-   "count": 20,
+   "count": 22,
    "last_error": null,
-   "last_new": 0,
-   "last_ok": "2026-12-12T09:42:51Z",
+   "last_new": 2,
+   "last_ok": "2026-12-13T04:36:59Z",
    "last_updated": 0,
-   "last_withdrawn": 1,
-   "newest_issued_at": "2026-12-11T14:09:00Z",
+   "last_withdrawn": 0,
+   "newest_issued_at": "2026-12-12T21:20:00Z",
    "stale": false
   }
  },
- "updated": "2026-12-12T09:42:51Z"
+ "updated": "2026-12-13T04:36:59Z"
 }

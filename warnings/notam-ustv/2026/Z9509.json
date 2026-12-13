@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T15:00:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 65.8667,
+   "lon": 69.3833,
+   "radius_nm": 11
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T11:00:00Z",
+  "upper": "200M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-13T04:36:59Z",
+ "id": "notam-ustv/2026/Z9509",
+ "issued_at": "2026-12-12T09:51:00Z",
+ "last_seen": "2026-12-13T04:36:59Z",
+ "number": "Z9509",
+ "positions": [
+  [
+   65.84,
+   68.93944
+  ],
+  [
+   65.95444,
+   69.0375
+  ],
+  [
+   65.78889,
+   69.72083
+  ],
+  [
+   44.03333,
+   69.59222
+  ],
+  [
+   65.84,
+   68.93944
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-13T04:40:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD:",
+ "text": "Z9509/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6552N06923E011\nA)USTV B)2612141100 C)2612141500\nE)AIRSPACE CLSD:\n655024N0685622E-655716N0690215E-654720N0694315E-\n4402N0693532E-655024N0685622E.\nF)SFC  G)200M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T13:00:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "exercise",
+  "location": "VABF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 21.65,
+   "lon": 69.65,
+   "radius_nm": 20
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VABF",
+  "schedule": "1100-1300",
+  "starts_at": "2026-12-14T11:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-12-13T04:36:59Z",
+ "id": "notam-vabf/2026/A2011",
+ "issued_at": "2026-12-12T14:23:00Z",
+ "last_seen": "2026-12-13T04:36:59Z",
+ "number": "A2011",
+ "positions": [
+  [
+   21.65,
+   69.65
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-13T04:40:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLOSED WI 20NM RADIUS OF PORBANDAR ARP (2139N06939E)",
+ "text": "A2011/26 NOTAMN\nQ) VABF/QWELW/IV/BO/W/000/080/2139N06939E020\nA) VABF B) 2612141100 C) 2612161300\nD) 1100-1300\nE) AIRSPACE CLOSED WI 20NM RADIUS OF PORBANDAR ARP (2139N06939E)\n   DUE MILITARY EXER\n\nF) SFC G) 8000FT AMSL",
+ "year": 2026
+}
