@@ -1,0 +1,95 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T16:00:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.55,
+   "lon": 42.4667,
+   "radius_nm": 18
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "15-20 0500-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T05:00:00Z",
+  "upper": "900M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-13T21:51:38Z",
+ "id": "notam-urrv/2026/N2134",
+ "issued_at": "2026-12-13T06:32:00Z",
+ "last_seen": "2026-12-13T21:51:38Z",
+ "number": "N2134",
+ "positions": [
+  [
+   44.53139,
+   42.47806
+  ],
+  [
+   44.41083,
+   42.82556
+  ],
+  [
+   44.36278,
+   42.75889
+  ],
+  [
+   44.44778,
+   42.55028
+  ],
+  [
+   44.46111,
+   42.49111
+  ],
+  [
+   44.45361,
+   42.4925
+  ],
+  [
+   44.59056,
+   42.06167
+  ],
+  [
+   44.69583,
+   42.09861
+  ],
+  [
+   44.64861,
+   42.12306
+  ],
+  [
+   44.56833,
+   42.36611
+  ],
+  [
+   44.6475,
+   42.42944
+  ],
+  [
+   44.63611,
+   42.45861
+  ],
+  [
+   44.53139,
+   42.47806
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-13T21:55:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "N2134/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/030/4433N04228E018\nA)URRV B)2612150500 C)2612201600\nD)15-20 0500-1600\nE)AIRSPACE CLSD WI AREA:\n443153N0422841E-442439N0424932E-442146N0424532E-442652N0423301E-\n442740N0422928E-442713N0422933E-443526N0420342E-444145N0420555E-\n443855N0420723E-443406N0422158E-443851N0422546E-443810N0422731E-\n443153N0422841E.\nF)GND  G)900M AMSL",
+ "year": 2026
+}

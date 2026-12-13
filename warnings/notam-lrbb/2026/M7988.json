@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T08:00:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "exercise",
+  "location": "LRBB",
+  "lower": "164FT AGL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 47.1167,
+   "lon": 26.95,
+   "radius_nm": 38
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T03:00:00Z",
+  "upper": "3281FT AGL",
+  "upper_fl": 117
+ },
+ "first_seen": "2026-12-13T21:51:38Z",
+ "id": "notam-lrbb/2026/M7988",
+ "issued_at": "2026-12-13T17:00:00Z",
+ "last_seen": "2026-12-13T21:51:38Z",
+ "number": "M7988",
+ "positions": [
+  [
+   47.715,
+   26.99694
+  ],
+  [
+   47.2,
+   27.01667
+  ],
+  [
+   46.93333,
+   26.92667
+  ],
+  [
+   46.77167,
+   26.88306
+  ],
+  [
+   46.52194,
+   26.91028
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-13T21:55:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.   ",
+ "text": "M7988/26 NOTAMN\nQ) LRBB/QWELW/IV/BO /W /000/117/4707N02657E038\nA) LRBB B) 2612140300 C) 2612140800\nE) NAVIGATION WARNING.   \n   MIL FLT WILL TAKE PLACE INTO AN AREA BOUNDED BY 5NM EITHER SIDE\n   OF A STRAIGHT LINE CONNECTING THE FLW POINTS OF COORD:\n   474254N0265949E-471200N0270100E-465600N0265536E-464618N0265259E  \n   463119N0265437E\n   FLT WILL BE COOR BTN CIV AND MIL ATC\n   EXPECT RADAR VECTORING\nF) 164FT AGL G) 3281FT AGL",
+ "year": 2026
+}

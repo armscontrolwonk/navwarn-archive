@@ -1,0 +1,61 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T16:55:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.02083,
+    "lon": 30.7875,
+    "radius_nm": 1.62
+   },
+   {
+    "lat": 60.02083,
+    "lon": 30.7875,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.0167,
+   "lon": 30.7833,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "starts_at": "2026-12-19T07:05:00Z",
+  "upper": "900M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-13T21:51:38Z",
+ "id": "notam-ulll/2026/Q3934",
+ "issued_at": "2026-12-13T08:48:00Z",
+ "last_seen": "2026-12-13T21:51:38Z",
+ "number": "Q3934",
+ "positions": [
+  [
+   60.02083,
+   30.7875
+  ],
+  [
+   60.02083,
+   30.7875
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-13T21:55:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Q3934/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/030/6001N03047E001\nA)ULLL B)2612190705 C)2612191655\nE)AIRSPACE CLSD AS FLW:\n1. WI SECTOR AZM 120-300 DEG RADIUS 3KM CENTRE 600115N0304715E\n   SFC-300M AMSL.\n2. WI SECTOR AZM 300-120 DEG RADIUS 3KM CENTRE 600115N0304715E\n   SFC-900M AMSL.\nF)SFC  G)900M AMSL",
+ "year": 2026
+}

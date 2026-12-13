@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T07:00:00Z",
+ "extra": {
+  "fir": "UATT",
+  "kind": "restricted",
+  "location": "UATT",
+  "lower": "FL330",
+  "lower_fl": 330,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 45.4,
+   "lon": 55.8833,
+   "radius_nm": 79
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UATT",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T05:40:00Z",
+  "upper": "FL410",
+  "upper_fl": 410
+ },
+ "first_seen": "2026-12-13T21:51:38Z",
+ "id": "notam-uatt/2026/C8540",
+ "issued_at": "2026-12-13T15:14:00Z",
+ "last_seen": "2026-12-13T21:51:38Z",
+ "number": "C8540",
+ "positions": [
+  [
+   45.02917,
+   54.12611
+  ],
+  [
+   45.92083,
+   57.46722
+  ],
+  [
+   45.73917,
+   57.67056
+  ],
+  [
+   45.52,
+   57.66222
+  ],
+  [
+   44.66694,
+   54.53056
+  ],
+  [
+   45.02917,
+   54.12611
+  ]
+ ],
+ "series": "notam-uatt",
+ "source": {
+  "fetched_at": "2026-12-13T21:55:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "C8540/26 NOTAMN\nQ) UATT/QRMCA/IV/BO /W /330/410/4524N05553E079\nA) UATT B) 2612140540 C) 2612140700\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n450145N 0540734E - 455515N 0572802E - 454421N 0574014E - \n453112N 0573944E - 444001N 0543150E - 450145N 0540734E.\nF) FL330 G) FL410",
+ "year": 2026
+}

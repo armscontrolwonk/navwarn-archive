@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-14T11:00:00Z",
+ "extra": {
+  "fir": "UAII",
+  "kind": "restricted",
+  "location": "UAII",
+  "lower": "FL340",
+  "lower_fl": 340,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.7167,
+   "lon": 64.6667,
+   "radius_nm": 163
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UAII",
+  "shape": "polygon",
+  "starts_at": "2026-12-14T05:30:00Z",
+  "upper": "FL400",
+  "upper_fl": 400
+ },
+ "first_seen": "2026-12-13T21:51:38Z",
+ "id": "notam-uaii/2026/C8526",
+ "issued_at": "2026-12-13T12:28:00Z",
+ "last_seen": "2026-12-13T21:51:38Z",
+ "number": "C8526",
+ "positions": [
+  [
+   43.55806,
+   68.00028
+  ],
+  [
+   44.88667,
+   65.73333
+  ],
+  [
+   46.04444,
+   62.23306
+  ],
+  [
+   46.12833,
+   61.62556
+  ],
+  [
+   45.77944,
+   61.19944
+  ],
+  [
+   45.6175,
+   62.0225
+  ],
+  [
+   44.50444,
+   65.39472
+  ],
+  [
+   43.39278,
+   67.30833
+  ],
+  [
+   43.55806,
+   68.00028
+  ]
+ ],
+ "series": "notam-uaii",
+ "source": {
+  "fetched_at": "2026-12-13T21:55:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "C8526/26 NOTAMN\nQ) UAII/QRMCA/IV/BO /W /340/400/4443N06440E163\nA) UAII B) 2612140530 C) 2612141100\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n433329N 0680001E - 445312N 0654400E - 460240N 0621359E - \n460742N 0613732E - 454646N 0611158E - 453703N 0620121E - \n443016N 0652341E - 432334N 0671830E - 433329N 0680001E\nF) FL340 G) FL400",
+ "year": 2026
+}
