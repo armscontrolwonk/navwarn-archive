@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T11:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.6167,
+   "lon": 42.8167,
+   "radius_nm": 5
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "0500-1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T05:00:00Z",
+  "upper": "6600FT AMSL",
+  "upper_fl": 66
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-ltaa/2026/A5727",
+ "issued_at": "2026-12-14T12:45:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "A5727",
+ "positions": [
+  [
+   38.66667,
+   42.75
+  ],
+  [
+   38.56667,
+   42.75
+  ],
+  [
+   38.56667,
+   42.875
+  ],
+  [
+   38.66667,
+   42.875
+  ],
+  [
+   38.66667,
+   42.75
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI VAN TMA: 384000N0424500E",
+ "text": "A5727/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/066/3837N04249E005\nA) LTAA B) 2612210500 C) 2612231100\nD) 0500-1100\nE) GUN FIRING WILL TAKE PLACE WI VAN TMA: 384000N0424500E\n383400N0424500E 383400N0425230E \n384000N0425230E 384000N0424500E\nF) SFC G) 6600FT AMSL",
+ "year": 2026
+}

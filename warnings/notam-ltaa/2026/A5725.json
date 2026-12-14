@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T19:00:00Z",
+ "extra": {
+  "fir": "LTXX",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.3833,
+   "lon": 31.1667,
+   "radius_nm": 19
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTBB",
+  "schedule": "0700-1900",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T07:00:00Z",
+  "upper": "8000FT AMSL",
+  "upper_fl": 80
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-ltaa/2026/A5725",
+ "issued_at": "2026-12-14T12:32:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "A5725",
+ "positions": [
+  [
+   41.5575,
+   30.85778
+  ],
+  [
+   41.18917,
+   30.86611
+  ],
+  [
+   41.18139,
+   31.38944
+  ],
+  [
+   41.21722,
+   31.42083
+  ],
+  [
+   41.30417,
+   31.41083
+  ],
+  [
+   41.34444,
+   31.50556
+  ],
+  [
+   41.56556,
+   31.48417
+  ],
+  [
+   41.5575,
+   30.85778
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NON-FRNG TEST FLIGHT WILL TAKE PLACE WI: 413327N0305128E ",
+ "text": "A5725/26 NOTAMN\nQ) LTXX/QWELW/IV/BO /W /000/080/4123N03110E019\nA) LTAA LTBB B) 2612150700 C) 2612161900\nD) 0700-1900\nE) NON-FRNG TEST FLIGHT WILL TAKE PLACE WI: 413327N0305128E \n411121N0305158E 411053N0312322E 411302N0312515E 411815N0312439E \n412040N0313020E 413356N0312903E 413327N0305128E\nF) SFC G) 8000FT AMSL",
+ "year": 2026
+}

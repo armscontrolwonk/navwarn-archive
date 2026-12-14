@@ -1,0 +1,72 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 62.5475,
+    "lon": 114.07556,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "UEEE",
+  "kind": "restricted",
+  "location": "UEEE",
+  "lower": "330M AMSL",
+  "lower_fl": 10,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 62.55,
+   "lon": 114.0833,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UEEE",
+  "starts_at": "2026-12-16T09:00:00Z",
+  "upper": "800M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-ueee/2026/Y1316",
+ "issued_at": "2026-12-14T09:38:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "Y1316",
+ "positions": [
+  [
+   62.535,
+   114.05389
+  ],
+  [
+   62.54056,
+   114.04778
+  ],
+  [
+   62.55556,
+   114.10472
+  ],
+  [
+   62.55306,
+   114.11361
+  ],
+  [
+   62.535,
+   114.05389
+  ],
+  [
+   62.5475,
+   114.07556
+  ]
+ ],
+ "series": "notam-ueee",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1316/26 NOTAMN\nQ)UEEE/QRTCA/IV/BO/W/010/030/6233N11405E002\nA)UEEE B)2612160900 C)2612161100\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 623206N1140314E-623226N1140252E-623320N1140617E-\n         623311N1140649E-623206N1140314E\n2. WI CIRCLE RADIUS 0.1KM CENTRE 623251N1140432E\nF)330M AMSL  G)800M AMSL",
+ "year": 2026
+}

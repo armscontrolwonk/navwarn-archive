@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T14:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.52417,
+    "lon": 30.18611,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.5167,
+   "lon": 30.1833,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "DAILY 0701-1400",
+  "starts_at": "2026-12-18T07:01:00Z",
+  "upper": "300M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-ulll/2026/Q4033",
+ "issued_at": "2026-12-14T14:23:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "Q4033",
+ "positions": [
+  [
+   60.52417,
+   30.18611
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 603127N0301110E.",
+ "text": "Q4033/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/010/6031N03011E001\nA)ULLL B)2612180701 C)2612231400\nD)DAILY 0701-1400\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 603127N0301110E.\nF)SFC  G)300M AMSL",
+ "year": 2026
+}

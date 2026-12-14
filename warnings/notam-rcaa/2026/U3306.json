@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-30T23:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 22.7167,
+   "lon": 120.2333,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "1900-2300",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T19:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-rcaa/2026/U3306",
+ "issued_at": "2026-12-14T03:36:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "U3306",
+ "positions": [
+  [
+   22.71417,
+   120.25806
+  ],
+  [
+   22.69833,
+   120.23389
+  ],
+  [
+   22.71778,
+   120.19611
+  ],
+  [
+   22.74278,
+   120.24389
+  ],
+  [
+   22.71417,
+   120.25806
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3306/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/010/2243N12014E003\nA) RCAA\nB) 2612311900 C) 2703302300\nD) 1900-2300\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261208001501\n2.LCA:MITUO DISTRICT, KAOHSIUNG CITY\n3.THE AREA OVERLAPS RCR27, ACFT ARE CTN ADZ.\n4.COOR TEL:0937-650819, 0980-620950, 0963-673733\n5.AREA AS FLW:\n224251N 1201529E\n224154N 1201402E\n224304N 1201146E\n224434N 1201438E\n224251N 1201529E\nF) SFC G) 1000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T11:00:00Z",
+ "extra": {
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 52.6,
+   "lon": 81.1,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "schedule": "DAILY 0400-1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-16T04:00:00Z",
+  "upper": "330M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-unnt/2026/L7214",
+ "issued_at": "2026-12-14T11:15:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "L7214",
+ "positions": [
+  [
+   52.62028,
+   81.18639
+  ],
+  [
+   52.61694,
+   81.15444
+  ],
+  [
+   52.58889,
+   81.02972
+  ],
+  [
+   52.58778,
+   81.02639
+  ],
+  [
+   52.575,
+   81.01056
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "L7214/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/020/5236N08106E004\nA)UNNT B)2612160400 C)2612181100\nD)DAILY 0400-1100\nE)AIRSPACE CLSD WI 0.05KM EITHER SIDE OF LINE JOINING POINTS:\n523713N0811111E-523701N0810916E-523520N0810147E-\n523516N0810135E-523430N0810038E\nF)GND  G)330M AMSL",
+ "year": 2026
+}

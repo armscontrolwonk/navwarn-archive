@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-26T19:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "drone",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.3667,
+   "lon": 28.75,
+   "radius_nm": 29
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTBB",
+  "schedule": "DAILY 0500-1900",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T05:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-ltbb/2026/A5723",
+ "issued_at": "2026-12-14T12:12:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "A5723",
+ "positions": [
+  [
+   36.68333,
+   28.66667
+  ],
+  [
+   36.58333,
+   28.63333
+  ],
+  [
+   36.5,
+   29.0
+  ],
+  [
+   36.4,
+   29.08333
+  ],
+  [
+   36.31667,
+   29.0
+  ],
+  [
+   36.16667,
+   29.23333
+  ],
+  [
+   36.11667,
+   29.23333
+  ],
+  [
+   36.23333,
+   28.9
+  ],
+  [
+   36.6,
+   28.26667
+  ],
+  [
+   36.68333,
+   28.66667
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT TEST FLIGHT WILL TAKE PLACE WI DALAMAN ",
+ "text": "A5723/26 NOTAMN\nQ) LTBB/QWULW/IV/BO /W /000/010/3622N02845E029\nA) LTBB B) 2612200500 C) 2612261900\nD) DAILY 0500-1900\nE) UNMANNED ACFT TEST FLIGHT WILL TAKE PLACE WI DALAMAN \nTMA:364100N0284000E 363500N0283800E 363000N0290000E 362400N0290500E \n361900N0290000E 361000N0291400E 360700N0291400E 361400N0285400E \n363600N0281600E 364100N0284000E\nF) SFC G) 1000FT AMSL",
+ "year": 2026
+}

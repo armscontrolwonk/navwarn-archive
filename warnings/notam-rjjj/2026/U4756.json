@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-10T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.4833,
+   "lon": 140.8667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T00:00:00Z",
+  "upper": "4922FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-rjjj/2026/U4756",
+ "issued_at": "2026-12-14T03:31:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "U4756",
+ "positions": [
+  [
+   42.48139,
+   140.86583
+  ],
+  [
+   42.49194,
+   140.87167
+  ],
+  [
+   42.4925,
+   140.85361
+  ],
+  [
+   42.48139,
+   140.85139
+  ],
+  [
+   42.4775,
+   140.85833
+  ],
+  [
+   42.48139,
+   140.86583
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4756/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/050/4229N14052E002\nA)RJJJ B)2612150000 C)2703100800\nD)0000/0800\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n422853N1405157E - 422931N1405218E - 422933N1405113E - 422853N1405105E\n- 422839N1405130E - 422853N1405157E \n(DATE-SHI IN HOKKAIDO)\nWT: 15.8KG\n\nRMK: THIS AREA IS INCLUDED IN HK12-4\nF)SFC G)4922FT AMSL",
+ "year": 2026
+}

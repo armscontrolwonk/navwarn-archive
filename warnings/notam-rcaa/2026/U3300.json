@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T09:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 21.85,
+   "lon": 120.7,
+   "radius_nm": 6
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "0000-0900",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T00:00:00Z",
+  "upper": "1500FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-rcaa/2026/U3300",
+ "issued_at": "2026-12-14T03:30:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "U3300",
+ "positions": [
+  [
+   21.92417,
+   120.72583
+  ],
+  [
+   21.91528,
+   120.73972
+  ],
+  [
+   21.77972,
+   120.70833
+  ],
+  [
+   21.76972,
+   120.66194
+  ],
+  [
+   21.92222,
+   120.70222
+  ],
+  [
+   21.92417,
+   120.72583
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3300/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/015/2151N12042E006\nA) RCAA\nB) 2701010000 C) 2703310900\nD) 0000-0900\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261208001301\n2.LCA:HENGCHUN TOWNSHIP, PINGTUNG COUNTY\n3.THE AREA OVERLAPS PART OF NANWAN TRAINING AREA \n  AND PART OF VFR CORRIDOR C8, ACFT ARE CTN ADZ.\n4.COOR TEL:0937-650819, 0980-620950, 0963-673733\n5.AREA AS FLW:\n215527N 1204333E\n215455N 1204423E\n214647N 1204230E\n214611N 1203943E\n215520N 1204208E\n215527N 1204333E\nF) SFC G) 1500FT AMSL",
+ "year": 2026
+}

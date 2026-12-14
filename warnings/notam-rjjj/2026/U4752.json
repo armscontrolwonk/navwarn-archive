@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-16T03:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.6667,
+   "lon": 136.55,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T23:15:00Z",
+  "upper": "178FT AMSL",
+  "upper_fl": 2
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-rjjj/2026/U4752",
+ "issued_at": "2026-12-13T23:30:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "U4752",
+ "positions": [
+  [
+   34.67417,
+   136.55222
+  ],
+  [
+   34.67139,
+   136.55722
+  ],
+  [
+   34.67083,
+   136.55694
+  ],
+  [
+   34.67361,
+   136.55167
+  ],
+  [
+   34.67417,
+   136.55222
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4752/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/002/3440N13633E001\nA)RJJJ B)2612152315 C)2612160300\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n344027N1363308E - 344017N1363326E - 344015N1363325E - 344025N1363306E\n- 344027N1363308E \n(TSU-SHI IN MIE)\nWT: 0.9KG\nF)SFC G)178FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,90 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-15T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 33.1833,
+   "lon": 129.7333,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T01:00:00Z",
+  "upper": "2232FT AMSL",
+  "upper_fl": 23
+ },
+ "first_seen": "2026-12-14T14:24:04Z",
+ "id": "notam-rjjj/2026/U4768",
+ "issued_at": "2026-12-14T11:19:00Z",
+ "last_seen": "2026-12-14T14:24:04Z",
+ "number": "U4768",
+ "positions": [
+  [
+   33.18361,
+   129.7825
+  ],
+  [
+   33.18361,
+   129.78694
+  ],
+  [
+   33.18417,
+   129.79083
+  ],
+  [
+   33.18361,
+   129.79417
+  ],
+  [
+   33.1825,
+   129.79694
+  ],
+  [
+   33.17861,
+   129.79611
+  ],
+  [
+   33.17889,
+   129.7925
+  ],
+  [
+   33.17889,
+   129.78722
+  ],
+  [
+   33.18028,
+   129.78389
+  ],
+  [
+   33.18111,
+   129.78278
+  ],
+  [
+   33.18361,
+   129.7825
+  ],
+  [
+   33.18389,
+   129.68917
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-14T14:27:38Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4768/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/023/3311N12944E004\nA)RJJJ B)2612150100 C)2612150700\nE)UNMANNED ACFT:\n(1)AREA: BOUNDED BY FLW POINTS\n331101N1294657E - 331101N1294713E - 331103N1294727E - 331101N1294739E\n- 331057N1294749E - 331043N1294746E - 331044N1294733E -\n331044N1294714E - 331049N1294702E - 331052N1294658E - 331101N1294657E\n(2)AREA: RADIUS 290M CENTER 331102N1294121E \n(SASEBO-SHI IN NAGASAKI)\nWT: 1.1KG\nF)SFC G)2232FT AMSL",
+ "year": 2026
+}
