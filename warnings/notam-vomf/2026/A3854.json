@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T12:00:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "firing",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 14.6833,
+   "lon": 73.0167,
+   "radius_nm": 72
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "VOMF",
+  "schedule": "0300-0800 0930-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T03:00:00Z",
+  "upper": "20000FT AMSL",
+  "upper_fl": 200
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-vomf/2026/A3854",
+ "issued_at": "2026-12-15T06:03:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "A3854",
+ "positions": [
+  [
+   14.53333,
+   73.86667
+  ],
+  [
+   15.5,
+   73.33333
+  ],
+  [
+   15.8,
+   72.16667
+  ],
+  [
+   13.56667,
+   73.15
+  ],
+  [
+   14.53333,
+   73.86667
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG PRACTICE WI AREA BOUNDED BY COORD:",
+ "text": "A3854/26 NOTAMN\nQ) VOMF/QWMLW/IV/BO/W/000/200/1441N07301E072\nA) VOMF B) 2612230300 C) 2612301200\nD) 0300-0800 0930-1200\nE) FRNG PRACTICE WI AREA BOUNDED BY COORD:\n   1432N07352E-\n   1530N07320E-\n   1548N07210E-\n   1334N07309E-\n   1432N07352E\nF) SFC G) 20000FT AMSL",
+ "year": 2026
+}

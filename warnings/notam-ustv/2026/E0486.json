@@ -1,0 +1,65 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-18T15:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.96944,
+    "lon": 68.78611,
+    "radius_nm": 0.22
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.0,
+   "lon": 68.7667,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "17 18 0400-1500",
+  "starts_at": "2026-12-17T04:00:00Z",
+  "upper": "180M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-ustv/2026/E0486",
+ "issued_at": "2026-12-15T08:47:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "E0486",
+ "positions": [
+  [
+   60.96944,
+   68.78611
+  ],
+  [
+   60.97,
+   68.78639
+  ],
+  [
+   61.04028,
+   68.74
+  ],
+  [
+   61.04111,
+   68.73611
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "E0486/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6100N06846E003\nA)USTV B)2612170400 C)2612181500\nD)17 18 0400-1500\nE)AIRSPACE CLSD AS FLW:\n1. WI CIRCLE RADIUS 0.4KM CENTRE 605810N0684710E\n   GND-180M AMSL.\n2. WI 1.5KM EITHER SIDE OF LINE JOINING POINTS:\n   605812N0684711E-610225N0684424E-610228N0684410E.\n   50M AMSL-180M AMSL.\nF)GND  G)180M AMSL",
+ "year": 2026
+}

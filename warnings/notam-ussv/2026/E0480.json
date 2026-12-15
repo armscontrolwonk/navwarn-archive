@@ -1,0 +1,102 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.37917,
+    "lon": 61.00194,
+    "radius_nm": 0.22
+   },
+   {
+    "lat": 56.52556,
+    "lon": 60.86722,
+    "radius_nm": 0.22
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.4667,
+   "lon": 60.9167,
+   "radius_nm": 8
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0500-1200",
+  "starts_at": "2026-12-17T05:00:00Z",
+  "upper": "450M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-ussv/2026/E0480",
+ "issued_at": "2026-12-15T06:51:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "E0480",
+ "positions": [
+  [
+   56.585,
+   60.89722
+  ],
+  [
+   56.44778,
+   60.95778
+  ],
+  [
+   56.39,
+   61.02361
+  ],
+  [
+   56.35417,
+   60.97917
+  ],
+  [
+   56.35028,
+   60.94472
+  ],
+  [
+   56.46861,
+   60.80583
+  ],
+  [
+   56.51722,
+   60.80194
+  ],
+  [
+   56.56528,
+   60.82694
+  ],
+  [
+   56.58278,
+   60.85556
+  ],
+  [
+   56.585,
+   60.89722
+  ],
+  [
+   56.37917,
+   61.00194
+  ],
+  [
+   56.52556,
+   60.86722
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "E0480/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5628N06055E008\nA)USSV B)2612170500 C)2612191200\nD)DAILY 0500-1200\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 563506N0605350E-562652N0605728E-562324N0610125E-\n         562115N0605845E-562101N0605641E-562807N0604821E-\n         563102N0604807E-563355N0604937E-563458N0605120E-\n         563506N0605350E\n   400M AMSL-450M AMSL.\n2. WI CIRCLE RADIUS 0.4KM CENTRE 562245N0610007E\n   GND-450M AMSL.\n3. WI CIRCLE RADIUS 0.4KM CENTRE 563132N0605202E\n   GND-450M AMSL.\nF)GND  G)450M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-02T09:15:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.4333,
+   "lon": 139.7833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2218/0915",
+  "shape": "polygon",
+  "starts_at": "2026-12-19T22:18:00Z",
+  "upper": "3934FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-rjjj/2026/U4783",
+ "issued_at": "2026-12-15T03:54:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "U4783",
+ "positions": [
+  [
+   36.43389,
+   139.7675
+  ],
+  [
+   36.41417,
+   139.78417
+  ],
+  [
+   36.4175,
+   139.79389
+  ],
+  [
+   36.43194,
+   139.79361
+  ],
+  [
+   36.44306,
+   139.78306
+  ],
+  [
+   36.44167,
+   139.77917
+  ],
+  [
+   36.43389,
+   139.7675
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4783/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/040/3626N13947E002\nA)RJJJ B)2612192218 C)2703020915\nD)2218/0915\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n362602N1394603E - 362451N1394703E - 362503N1394738E - 362555N1394737E\n- 362635N1394659E - 362630N1394645E - 362602N1394603E \n(TOCHIGI-SHI, SHIMOTSUGA-GUN IN TOCHIGI)\nWT: 15KG\nNUMBER: 3\nFLT TIME: HJ\nF)SFC G)3934FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T12:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.0833,
+   "lon": 139.8333,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0700/1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-24T07:00:00Z",
+  "upper": "984FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-rjjj/2026/U4777",
+ "issued_at": "2026-12-14T23:35:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "U4777",
+ "positions": [
+  [
+   35.09222,
+   139.84139
+  ],
+  [
+   35.08361,
+   139.84278
+  ],
+  [
+   35.08222,
+   139.8225
+  ],
+  [
+   35.0925,
+   139.82111
+  ],
+  [
+   35.09417,
+   139.84056
+  ],
+  [
+   35.09222,
+   139.84139
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4777/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/010/3505N13950E002\nA)RJJJ B)2612240700 C)2612251200\nD)0700/1200\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n350532N1395029E - 350501N1395034E - 350456N1394921E - 350533N1394916E\n- 350539N1395026E - 350532N1395029E \n(MINAMIBOSO-SHI IN CHIBA)\nWT: 1.1KG\nF)SFC G)984FT AMSL",
+ "year": 2026
+}

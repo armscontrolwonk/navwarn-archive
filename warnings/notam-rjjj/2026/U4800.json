@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T08:34:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.5167,
+   "lon": 137.65,
+   "radius_nm": 12
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2135/0834",
+  "shape": "polygon",
+  "starts_at": "2026-12-15T21:35:00Z",
+  "upper": "10828FT AMSL",
+  "upper_fl": 109
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-rjjj/2026/U4800",
+ "issued_at": "2026-12-15T09:00:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "U4800",
+ "positions": [
+  [
+   36.64222,
+   137.58306
+  ],
+  [
+   36.38139,
+   137.49667
+  ],
+  [
+   36.38167,
+   137.66083
+  ],
+  [
+   36.64361,
+   137.79944
+  ],
+  [
+   36.64222,
+   137.58306
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4800/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/109/3631N13739E012\nA)RJJJ B)2612152135 C)2702170834\nD)2135/0834\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n363832N1373459E - 362253N1372948E - 362254N1373939E - 363837N1374758E\n- 363832N1373459E \n(TOYAMA-SHI, KUROBE-SHI, NAKANIIKAWA-GUN IN TOYAMA, OMACHI-SHI IN\nNAGANO, HIDA-SHI, TAKAYAMA-SHI IN GIFU)\nWT: 0.3KG\nFLT TIME: HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)10828FT AMSL",
+ "year": 2026
+}

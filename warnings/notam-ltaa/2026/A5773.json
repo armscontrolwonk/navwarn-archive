@@ -1,0 +1,91 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-03T13:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.5,
+   "lon": 43.0667,
+   "radius_nm": 4
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "0500-1300",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T05:00:00Z",
+  "upper": "28000FT AMSL",
+  "upper_fl": 280
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-ltaa/2026/A5773",
+ "issued_at": "2026-12-15T13:17:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "A5773",
+ "positions": [
+  [
+   40.55722,
+   43.06861
+  ],
+  [
+   40.52389,
+   43.08417
+  ],
+  [
+   40.51333,
+   43.08083
+  ],
+  [
+   40.50056,
+   43.09139
+  ],
+  [
+   40.48222,
+   43.11444
+  ],
+  [
+   40.47806,
+   43.10667
+  ],
+  [
+   40.47111,
+   43.11194
+  ],
+  [
+   40.45944,
+   43.06056
+  ],
+  [
+   40.48556,
+   43.03833
+  ],
+  [
+   40.49,
+   43.0225
+  ],
+  [
+   40.53833,
+   43.02556
+  ],
+  [
+   40.55722,
+   43.06861
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FIRING EXERCISE WILL TAKE PLACE WI KARS TMA: 403326N0430407E ",
+ "text": "A5773/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/280/4030N04304E004\nA) LTAA B) 2612210500 C) 2702031300\nD) 0500-1300\nE) FIRING EXERCISE WILL TAKE PLACE WI KARS TMA: 403326N0430407E \n403126N0430503E 403048N0430451E 403002N0430529E 402856N0430652E \n402841N0430624E 402816N0430643E 402734N0430338E 402908N0430218E \n402924N0430121E 403218N0430132E 403326N0430407E\nF) SFC G) 28000FT AMSL",
+ "year": 2026
+}

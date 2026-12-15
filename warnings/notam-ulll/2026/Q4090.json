@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T18:30:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.9333,
+   "lon": 30.3333,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T13:00:00Z",
+  "upper": "1500M AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-ulll/2026/Q4090",
+ "issued_at": "2026-12-15T09:19:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "Q4090",
+ "positions": [
+  [
+   59.93222,
+   30.36028
+  ],
+  [
+   59.93028,
+   30.35944
+  ],
+  [
+   59.935,
+   30.32111
+  ],
+  [
+   59.93583,
+   30.31389
+  ],
+  [
+   59.94028,
+   30.30972
+  ],
+  [
+   59.94306,
+   30.3175
+  ],
+  [
+   59.94083,
+   30.32056
+  ],
+  [
+   59.93694,
+   30.32111
+  ],
+  [
+   59.93222,
+   30.36028
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Q4090/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/050/5956N03020E001\nA)ULLL B)2612201300 C)2612201830\nE)AIRSPACE CLSD WI AREA:\n595556N0302137E-595549N0302134E-595606N0301916E-595609N0301850E-\n595625N0301835E-595635N0301903E-595627N0301914E-595613N0301916E-\n595556N0302137E.\nF)SFC  G)1500M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T08:00:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "restricted",
+  "location": "RKRR",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.4833,
+   "lon": 127.0833,
+   "radius_nm": 19
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "RKRR",
+  "schedule": "18 21-22 0000-0800",
+  "shape": "polygon",
+  "starts_at": "2026-12-18T00:00:00Z",
+  "upper": "9000FT AGL",
+  "upper_fl": 90
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-rkrr/2026/D3861",
+ "issued_at": "2026-12-15T01:55:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "D3861",
+ "positions": [
+  [
+   34.68,
+   127.06611
+  ],
+  [
+   34.73278,
+   127.27917
+  ],
+  [
+   34.25,
+   127.28333
+  ],
+  [
+   34.25,
+   126.8875
+  ],
+  [
+   34.68,
+   127.06611
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO DANGER AREA ACT AS FLW",
+ "text": "D3861/26 NOTAMN  \nQ)RKRR/QRDCA/IV/BO/W/000/090/3429N12705E019\nA)RKRR B)2612180000 C)2612220800\nD)18 21-22 0000-0800\nE)TEMPO DANGER AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n344048N1270358E-344358N1271645E-341500N1271700E-341500N1265315E-34354\n4N1265923E-344048N1270358E\nF)SFC G)9000FT AGL",
+ "year": 2026
+}

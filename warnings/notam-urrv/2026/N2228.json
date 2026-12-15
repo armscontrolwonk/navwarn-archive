@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T17:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 44.91667,
+    "lon": 41.81667,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.9167,
+   "lon": 41.8167,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "JAN 04-08 0100-1700",
+  "starts_at": "2027-01-04T01:00:00Z",
+  "upper": "300M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-urrv/2026/N2228",
+ "issued_at": "2026-12-15T08:25:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "N2228",
+ "positions": [
+  [
+   44.91667,
+   41.81667
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 1KM CENTRE 445500N0414900E.",
+ "text": "N2228/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/010/4455N04149E001\nA)URRV B)2701040100 C)2701081700\nD)JAN 04-08 0100-1700\nE)AIRSPACE CLSD WI CIRCLE RADIUS 1KM CENTRE 445500N0414900E.\nF)SFC  G)300M AMSL",
+ "year": 2026
+}

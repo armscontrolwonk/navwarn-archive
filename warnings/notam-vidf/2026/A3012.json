@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T15:00:00Z",
+ "extra": {
+  "fir": "VIDF",
+  "kind": "firing",
+  "location": "VIDF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "qcode": "QRDCA",
+  "queried_fir": "VIDF",
+  "schedule": "18-24 0230-1100 1230-1500",
+  "shape": "polygon",
+  "starts_at": "2026-12-18T02:30:00Z",
+  "upper": "04000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-15T14:04:34Z",
+ "id": "notam-vidf/2026/A3012",
+ "issued_at": "2026-12-15T11:15:00Z",
+ "last_seen": "2026-12-15T14:04:34Z",
+ "number": "A3012",
+ "positions": [
+  [
+   30.61033,
+   77.06472
+  ],
+  [
+   30.5671,
+   77.01727
+  ],
+  [
+   30.54266,
+   77.05156
+  ],
+  [
+   30.52179,
+   77.08684
+  ],
+  [
+   30.56184,
+   77.12632
+  ],
+  [
+   30.61033,
+   77.06472
+  ]
+ ],
+ "series": "notam-vidf",
+ "source": {
+  "fetched_at": "2026-12-15T14:07:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NARAINGARH FLD FRNG RANGE VID 122 ACT.",
+ "text": "A3012/26 NOTAMN\nQ) VIDF/QRDCA/IV/BO/W/000/040/3037N07704E999\nA) VIDF B) 2612180230 C) 2612241500\nD) 18-24 0230-1100 1230-1500\nE) NARAINGARH FLD FRNG RANGE VID 122 ACT.\nDRONE OPERATION IN AREA BOUNDED BY COORDINATES\n303637.18N 0770353.00E - 303401.57N0770102.17E -\n303233.56N0770305.63E - 303118.46N 0770512.61E - 303342.62N\n0770734.75E-303637.18N 0770353.00E.\nF) GND G) 04000FT AMSL",
+ "year": 2026
+}
