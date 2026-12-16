@@ -1,0 +1,43 @@
+{
+ "cancels": [
+  "notam-urrv/2026/N1943"
+ ],
+ "expires_at": "2026-12-24T00:45:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "route",
+  "location": "URRV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 44.05,
+   "lon": 38.65,
+   "radius_nm": 38
+  },
+  "qcode": "QARLC",
+  "queried_fir": "URRV",
+  "schedule": "DAILY 0045-0530 1700-0045",
+  "starts_at": "2026-12-16T17:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-urrv/2026/N2326",
+ "issued_at": "2026-12-16T17:01:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "N2326",
+ "positions": [],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "N2326/26 NOTAMR N1943/26\nQ)URRV/QARLC/IV/NBO/E/000/999/4403N03839E038\nA)URRV B)2612161700 C)2612240045\nD)DAILY 0045-0530 1700-0045\nE)ATS RTE SEGMENTS CLSD:\nA277 BAKRI-LIMAS,\nB549 IPVIR-LAZAREVSKOYE NDB (LA).\nF)SFC  G)UNL",
+ "year": 2026
+}

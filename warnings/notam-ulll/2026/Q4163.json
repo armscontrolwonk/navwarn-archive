@@ -1,0 +1,64 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T21:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 59.95,
+    "lon": 30.31667,
+    "radius_nm": 107.99
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 58.85,
+   "lon": 27.5,
+   "radius_nm": 110
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "starts_at": "2026-12-20T15:00:00Z",
+  "upper": "FL270",
+  "upper_fl": 270
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-ulll/2026/Q4163",
+ "issued_at": "2026-12-16T08:00:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "Q4163",
+ "positions": [
+  [
+   58.8625,
+   27.50889
+  ],
+  [
+   61.73944,
+   29.985
+  ],
+  [
+   59.95,
+   30.31667
+  ],
+  [
+   58.8625,
+   27.50889
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Q4163/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/270/5851N02730E110\nA)ULLL B)2612201500 C)2612232100\nE)AIRSPACE CLSD WI AREA:\nFROM 585145N 0273032E ALONG STATE BORDER TO 614422N 0295906E, THEN\nALONG ARC CLOCKWISE RADIUS 200KM CENTRE 595700N 0301900E TO\n585145N 0273032E\nRESTRICTIONS NOT AFFECTED:\n- VIP FLT AND ACFT FOR THEIR SUPPORT,\n- INTL AND DOM SKED FLT ALONG ATS RTE.\nF)GND  G)FL270",
+ "year": 2026
+}

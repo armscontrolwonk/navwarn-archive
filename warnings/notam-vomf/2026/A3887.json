@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T11:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "drone",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 13.1667,
+   "lon": 77.7833,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VOMF",
+  "schedule": "0330-1130",
+  "shape": "polygon",
+  "starts_at": "2027-01-05T03:30:00Z",
+  "upper": "200FT AGL",
+  "upper_fl": 34
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-vomf/2026/A3887",
+ "issued_at": "2026-12-16T11:11:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A3887",
+ "positions": [
+  [
+   13.14028,
+   77.77278
+  ],
+  [
+   13.21028,
+   77.77361
+  ],
+  [
+   13.21,
+   77.8125
+  ],
+  [
+   13.14,
+   77.81111
+  ],
+  [
+   13.14028,
+   77.77278
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UAS/UAV FLY WI THE AREA BOUNDED BY COORD:",
+ "text": "A3887/26 NOTAMN\nQ) VOMF/QWULW/IV/BO/W/000/034/1310N07747E003\nA) VOMF B) 2701050330 C) 2701081130\nD) 0330-1130\nE) UAS/UAV FLY WI THE AREA BOUNDED BY COORD:\n130825N0774622E-131237N0774625E-131236N0774845E-\n130824N0774840E-130825N0774622E.\nDRONE OPS ALLOWED ONLY DRG BIAL RWY CLOSURE.\nF) SFC G) 200FT AGL",
+ "year": 2026
+}

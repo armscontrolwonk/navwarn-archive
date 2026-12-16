@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-22T14:00:00Z",
+ "extra": {
+  "fir": "WSJC",
+  "kind": "drone",
+  "location": "WSJC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 1.4667,
+   "lon": 103.9,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WSJC",
+  "schedule": "DEC 23-31 0000-1400, JAN 01-31 0000-1400, FEB 01-28 0000-1400, MAR 01-22 0000-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T00:00:00Z",
+  "upper": "400FT AMSL",
+  "upper_fl": 4
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-wsjc/2026/A3760",
+ "issued_at": "2026-12-16T04:18:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A3760",
+ "positions": [
+  [
+   1.49404,
+   103.9021
+  ],
+  [
+   1.4907,
+   103.91963
+  ],
+  [
+   1.47761,
+   103.92946
+  ],
+  [
+   1.44979,
+   103.9284
+  ],
+  [
+   1.4434,
+   103.92174
+  ],
+  [
+   1.44484,
+   103.89045
+  ]
+ ],
+ "series": "notam-wsjc",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA VEHICLE ACT WILL BE CONDUCTED ALONG",
+ "text": "A3760/26 NOTAMN\nQ)WSJC/QWULW/IV/BO/W/000/004/0128N10354E002\nA)WSJC B)2612230000 C)2703221400\nD)DEC 23-31 0000-1400, JAN 01-31 0000-1400, FEB 01-28 0000-1400,\nMAR 01-22 0000-1400\nE)UA VEHICLE ACT WILL BE CONDUCTED ALONG\n012938.54N1035407.57E-012926.52N1035510.65E-\n012839.40N1035546.06E-012659.25N1035542.25E-\n012636.23N1035518.27E-012641.44N1035325.63E.\nF)SFC G)400FT AMSL",
+ "year": 2026
+}

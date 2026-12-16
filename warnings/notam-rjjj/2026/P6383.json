@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T13:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.3167,
+   "lon": 138.85,
+   "radius_nm": 1
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "11-13 18-19 2200/1300",
+  "shape": "polygon",
+  "starts_at": "2027-01-11T22:00:00Z",
+  "upper": "9000FT AMSL",
+  "upper_fl": 90
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-rjjj/2026/P6383",
+ "issued_at": "2026-12-16T02:27:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "P6383",
+ "positions": [
+  [
+   35.31556,
+   138.83944
+  ],
+  [
+   35.30583,
+   138.8525
+  ],
+  [
+   35.30889,
+   138.83444
+  ],
+  [
+   35.31556,
+   138.83944
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER",
+ "text": "P6383/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/090/3519N13851E001\nA)RJJJ B)2701112200 C)2701201300\nD)11-13 18-19 2200/1300\nE)FRNG EXER\n1.WEAPON: 60MORTAR\n2.AREA  : BOUNDED BY FLW POINTS\n351856N1385022E - 351821N1385109E - 351832N1385004E - 351856N1385022E\nR-114(HIGASHIFUJI MANEUVERING AREA)\n (GOTENBA-SHI IN SHIZUOKA)\n3.RMK   : SOURCE/JSDF-G(RJAT)\nF)SFC G)9000FT AMSL",
+ "year": 2026
+}

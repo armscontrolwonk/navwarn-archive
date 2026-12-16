@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T23:59:00Z",
+ "extra": {
+  "fir": "LCCC",
+  "kind": "restricted",
+  "location": "LCCC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.55,
+   "lon": 33.0,
+   "radius_nm": 10
+  },
+  "qcode": "QRACA",
+  "queried_fir": "LCCC",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T00:00:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-lccc/2026/A1432",
+ "issued_at": "2026-12-16T12:36:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A1432",
+ "positions": [
+  [
+   34.57028,
+   33.19056
+  ],
+  [
+   34.65722,
+   32.87111
+  ],
+  [
+   34.51417,
+   32.81417
+  ],
+  [
+   34.595,
+   32.99083
+  ],
+  [
+   34.57028,
+   33.19056
+  ]
+ ],
+ "series": "notam-lccc",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AKROTIRI AREA ACTIVATED AS DESCRIBED BELOW:",
+ "text": "A1432/26 NOTAMN\nQ) LCCC/QRACA/IV/NBO/W /000/030/3433N03300E010\nA) LCCC B) 2701010000 C) 2703312359EST\nE) AKROTIRI AREA ACTIVATED AS DESCRIBED BELOW:\n343413N 0331126E - 343926N 0325216E - 343051N 0324851E \nTHEN ANTICLOCKWISE ARC WITH RADIUS 10NM CENTRED ON \n343542N 0325927E TO 343413N 0331126E/AH UK A1\nF) SFC G) 3000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,82 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T18:00:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "exercise",
+  "location": "LRBB",
+  "lower": "1000FT AGL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 46.7333,
+   "lon": 26.3167,
+   "radius_nm": 70
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-17T08:00:00Z",
+  "upper": "FL105",
+  "upper_fl": 105
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-lrbb/2026/M8033",
+ "issued_at": "2026-12-16T14:46:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "M8033",
+ "positions": [
+  [
+   46.51667,
+   26.9
+  ],
+  [
+   46.62444,
+   26.57889
+  ],
+  [
+   46.79028,
+   25.79611
+  ],
+  [
+   47.17333,
+   24.89639
+  ],
+  [
+   47.50694,
+   25.46306
+  ],
+  [
+   47.20722,
+   26.36306
+  ],
+  [
+   46.82417,
+   27.46278
+  ],
+  [
+   46.22417,
+   27.66278
+  ],
+  [
+   46.38778,
+   27.21306
+  ],
+  [
+   46.51667,
+   26.9
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.   ",
+ "text": "M8033/26 NOTAMN\nQ) LRBB/QWELW/IV/BO /W /000/105/4644N02619E070\nA) LRBB B) 2612170800 C) 2612171800\nE) NAVIGATION WARNING.   \n   MIL FLT WILL TAKE PLACE INTO AN AREA BOUNDED BY 5NM EITHER SIDE\n   OF A STRAIGHT LINE CONNECTING THE FLW POINTS OF COORD:\n   463100N0265400E-463728N0263444E-464725N0254746E-471024N0245347E\n   473025N0252747E-471226N0262147E-464927N0272746E-461327N0273946E\n   462316N0271247E-463100N0265400E\n   FLT WILL BE COOR BTN CIV AND MIL ATC\nF) 1000FT AGL G) FL105",
+ "year": 2026
+}

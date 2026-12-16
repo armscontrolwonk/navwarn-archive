@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-21T15:30:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "firing",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.55,
+   "lon": 26.4667,
+   "radius_nm": 19
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTBB",
+  "schedule": "20 0400-1200, 21 0800-1530",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T04:00:00Z",
+  "upper": "10000FT AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-ltbb/2026/A5788",
+ "issued_at": "2026-12-16T12:43:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A5788",
+ "positions": [
+  [
+   40.61667,
+   26.07833
+  ],
+  [
+   40.65,
+   26.81667
+  ],
+  [
+   40.58333,
+   26.85
+  ],
+  [
+   40.31667,
+   26.21667
+  ],
+  [
+   40.61667,
+   26.07833
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST FLIGHT WITH FIRING WILL TAKE PLACE.",
+ "text": "A5788/26 NOTAMN\nQ) LTBB/QWMLW/IV/BO /W /000/100/4033N02628E019\nA) LTBB B) 2612200400 C) 2612211530\nD) 20 0400-1200, 21 0800-1530\nE) TEST FLIGHT WITH FIRING WILL TAKE PLACE.\nAREA: 403700N0260442E 403900N0264900E 403500N0265100E \n401900N0261300E 403700N0260442E\nF) SFC G) 10000FT AMSL",
+ "year": 2026
+}

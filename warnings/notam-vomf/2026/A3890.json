@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-27T11:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "drone",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 13.1333,
+   "lon": 77.8833,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VOMF",
+  "schedule": "0330-1130",
+  "shape": "polygon",
+  "starts_at": "2027-01-18T03:30:00Z",
+  "upper": "200FT AGL",
+  "upper_fl": 34
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-vomf/2026/A3890",
+ "issued_at": "2026-12-16T11:29:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A3890",
+ "positions": [
+  [
+   13.04694,
+   77.82722
+  ],
+  [
+   13.0825,
+   77.82917
+  ],
+  [
+   13.13556,
+   77.83028
+  ],
+  [
+   13.13139,
+   77.84889
+  ],
+  [
+   13.25194,
+   77.85361
+  ],
+  [
+   13.25056,
+   77.96139
+  ],
+  [
+   13.04472,
+   77.95528
+  ],
+  [
+   13.04694,
+   77.82722
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UAS/UAV FLY WI THE AREA BOUNDED BY COORD:",
+ "text": "A3890/26 NOTAMN\nQ) VOMF/QWULW/IV/BO/W/000/034/1308N07753E008\nA) VOMF B) 2701180330 C) 2701271130\nD) 0330-1130\nE) UAS/UAV FLY WI THE AREA BOUNDED BY COORD:\n130249N0774938E-130457N0774945E-130808N0774949E-\n130753N0775056E-131507N0775113E-131502N0775741E-\n130241N0775719E-130249N0774938E\nF) SFC G) 200FT AGL",
+ "year": 2026
+}

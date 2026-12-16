@@ -1,0 +1,87 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-21T09:30:00Z",
+ "extra": {
+  "fir": "VVHN",
+  "kind": "drone",
+  "location": "VVHN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 21.4667,
+   "lon": 106.8,
+   "radius_nm": 11
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VVHN",
+  "schedule": "DAILY 0100-0930",
+  "shape": "polygon",
+  "starts_at": "2026-12-19T01:00:00Z",
+  "upper": "3800FT AMSL",
+  "upper_fl": 38
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-vvhn/2026/A4975",
+ "issued_at": "2026-12-16T04:53:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A4975",
+ "positions": [
+  [
+   21.50944,
+   106.65806
+  ],
+  [
+   21.51028,
+   106.725
+  ],
+  [
+   21.52028,
+   106.75
+  ],
+  [
+   21.52028,
+   106.975
+  ],
+  [
+   21.43889,
+   106.975
+  ],
+  [
+   21.445,
+   106.89194
+  ],
+  [
+   21.42917,
+   106.83111
+  ],
+  [
+   21.425,
+   106.61111
+  ],
+  [
+   21.46472,
+   106.65611
+  ],
+  [
+   21.49167,
+   106.66694
+  ],
+  [
+   21.50944,
+   106.65806
+  ]
+ ],
+ "series": "notam-vvhn",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE WI:",
+ "text": "A4975/26 NOTAMN \nQ) VVHN/QWULW/IV/BO/W/000/038/2128N10648E011\nA) VVHN B) 2612190100 C) 2612210930 \nD) DAILY 0100-0930\nE) UNMANNED ACFT WILL TAKE PLACE WI:\n213034N1063929E - 213037N1064330E - 213113N1064500E - \n213113N1065830E - 212620N1065830E - 212642N1065331E - \n212545N1064952E - 212530N1063640E - 212753N1063922E - \n212930N1064001E - 213034N1063929E\n- ALL FLIGHTS ARE PROHIBITED WITHIN THIS AREA.\nF) GND G) 3800FT AMSL",
+ "year": 2026
+}

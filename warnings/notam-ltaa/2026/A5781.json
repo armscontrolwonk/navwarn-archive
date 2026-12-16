@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T23:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "drone",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.8,
+   "lon": 38.6833,
+   "radius_nm": 13
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTAA",
+  "schedule": "0001-2359",
+  "shape": "polygon",
+  "starts_at": "2026-12-17T00:01:00Z",
+  "upper": "5000FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-ltaa/2026/A5781",
+ "issued_at": "2026-12-16T10:08:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A5781",
+ "positions": [
+  [
+   36.89167,
+   38.45167
+  ],
+  [
+   36.83722,
+   38.59139
+  ],
+  [
+   36.71667,
+   38.74667
+  ],
+  [
+   36.71639,
+   38.90083
+  ],
+  [
+   36.87944,
+   38.72028
+  ],
+  [
+   36.89167,
+   38.45167
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE WI GAP TMA: 365330N0382706E ",
+ "text": "A5781/26 NOTAMN\nQ) LTAA/QWULW/IV/BO /W /000/050/3648N03841E013\nA) LTAA B) 2612170001 C) 2612252359\nD) 0001-2359\nE) UNMANNED ACFT WILL TAKE PLACE WI GAP TMA: 365330N0382706E \n365014N0383529E 364300N0384448E 364259N0385403E 365246N0384313E \n365330N0382706E\nF) SFC G) 5000FT AMSL",
+ "year": 2026
+}

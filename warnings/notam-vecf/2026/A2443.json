@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T12:00:00Z",
+ "extra": {
+  "fir": "VECF",
+  "kind": "other",
+  "location": "VECF",
+  "lower": "2300FT AGL",
+  "lower_fl": 20,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 27.1667,
+   "lon": 88.3167,
+   "radius_nm": 15
+  },
+  "qcode": "QWYLW",
+  "queried_fir": "VECF",
+  "schedule": "0130-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-17T01:30:00Z",
+  "upper": "11500FT AGL",
+  "upper_fl": 130
+ },
+ "first_seen": "2026-12-16T21:11:01Z",
+ "id": "notam-vecf/2026/A2443",
+ "issued_at": "2026-12-16T11:00:00Z",
+ "last_seen": "2026-12-16T21:11:01Z",
+ "number": "A2443",
+ "positions": [
+  [
+   27.32028,
+   88.12278
+  ],
+  [
+   27.35111,
+   88.34722
+  ],
+  [
+   27.16222,
+   88.3975
+  ],
+  [
+   27.15667,
+   88.53444
+  ],
+  [
+   27.02889,
+   88.53333
+  ],
+  [
+   27.04361,
+   88.17806
+  ],
+  [
+   27.32028,
+   88.12278
+  ]
+ ],
+ "series": "notam-vecf",
+ "source": {
+  "fetched_at": "2026-12-16T21:15:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AERIAL LIDAR SURVEY INPR WI COORD:",
+ "text": "A2443/26 NOTAMN\nQ) VECF/QWYLW/IV/NBO/W/020/130/2710N08819E015\nA) VECF B) 2612170130 C) 2612311200\nD) 0130-1200\nE) AERIAL LIDAR SURVEY INPR WI COORD:\nA.271913N 0880722E\nB.272104N 0882050E\nC.270944N 0882351E\nD.270924N 0883204E\nE.270144N 0883200E\nF.270237N 0881041E AND\nA.271913N 0880722E\nF) 2300FT AGL G) 11500FT AGL",
+ "year": 2026
+}
