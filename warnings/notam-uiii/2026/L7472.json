@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T13:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 51.76361,
+    "lon": 107.54611,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "UIII",
+  "kind": "restricted",
+  "location": "UIII",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.75,
+   "lon": 107.5333,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UIII",
+  "schedule": "19-24 0500-1300",
+  "starts_at": "2026-12-19T05:00:00Z",
+  "upper": "680M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-17T06:01:45Z",
+ "id": "notam-uiii/2026/L7472",
+ "issued_at": "2026-12-17T05:52:00Z",
+ "last_seen": "2026-12-17T06:01:45Z",
+ "number": "L7472",
+ "positions": [
+  [
+   51.76361,
+   107.54611
+  ]
+ ],
+ "series": "notam-uiii",
+ "source": {
+  "fetched_at": "2026-12-17T06:06:49Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.1KM CENTRE 514549N1073246E.",
+ "text": "L7472/26 NOTAMN\nQ)UIII/QRTCA/IV/BO/W/000/030/5145N10732E001\nA)UIII B)2612190500 C)2612241300\nD)19-24 0500-1300\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.1KM CENTRE 514549N1073246E.\nF)GND  G)680M AMSL",
+ "year": 2026
+}

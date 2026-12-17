@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-17T07:00:00Z",
+ "extra": {
+  "fir": "UATT",
+  "kind": "restricted",
+  "location": "UATT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 50.45,
+   "lon": 57.15,
+   "radius_nm": 8
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UATT",
+  "shape": "polygon",
+  "starts_at": "2026-12-17T04:50:00Z",
+  "upper": "2000FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-17T06:01:45Z",
+ "id": "notam-uatt/2026/C8611",
+ "issued_at": "2026-12-17T04:50:00Z",
+ "last_seen": "2026-12-17T06:01:45Z",
+ "number": "C8611",
+ "positions": [
+  [
+   50.42583,
+   56.98861
+  ],
+  [
+   50.44889,
+   57.04306
+  ],
+  [
+   50.5425,
+   57.20333
+  ],
+  [
+   50.50028,
+   57.31389
+  ],
+  [
+   50.5,
+   57.25
+  ],
+  [
+   50.36111,
+   57.25028
+  ],
+  [
+   50.42583,
+   56.98861
+  ]
+ ],
+ "series": "notam-uatt",
+ "source": {
+  "fetched_at": "2026-12-17T06:06:49Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "C8611/26 NOTAMN\nQ) UATT/QRTCA/IV/BO /W /000/020/5027N05709E008\nA) UATT B) 2612170450 C) 2612170700\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nAREA BOUNDED BY:\n502533N 0565919E - 502656N 0570235E - 503233N 0571212E - \n503001N 0571850E - 503000N 0571500E - 502140N 0571501E - \n502533N 0565919E\nF) GND G) 2000FT AMSL",
+ "year": 2026
+}

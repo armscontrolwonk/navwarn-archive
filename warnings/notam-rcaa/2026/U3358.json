@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 21.7667,
+   "lon": 120.55,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "6000FT AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-17T06:01:45Z",
+ "id": "notam-rcaa/2026/U3358",
+ "issued_at": "2026-12-17T03:18:00Z",
+ "last_seen": "2026-12-17T06:01:45Z",
+ "number": "U3358",
+ "positions": [
+  [
+   21.78333,
+   120.66667
+  ],
+  [
+   21.73333,
+   120.43333
+  ],
+  [
+   21.7475,
+   120.41917
+  ],
+  [
+   21.80139,
+   120.65917
+  ],
+  [
+   21.78333,
+   120.66667
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-17T06:06:49Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3358/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/060/2146N12033E008\nA) RCAA\nB) 2612311600 C) 2703311600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261029001201\n2.LCA:HENGCHUN TOWNSHIP, PINGTUNG COUNTY\n3.THE AREA OVERLAPS PART OF A5 MIL TRAINING AREA, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0908-156005, 0985-750572, 0922-115168\n5.AREA AS FLW:\n214700N 1204000E\n214400N 1202600E\n214451N 1202509E\n214805N 1203933E\n214700N 1204000E\nF) SFC G) 6000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.2,
+   "lon": 140.0667,
+   "radius_nm": 2
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "2300/0800",
+  "shape": "polygon",
+  "starts_at": "2027-01-18T23:00:00Z",
+  "upper": "4920FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-17T06:01:45Z",
+ "id": "notam-rjjj/2026/P6402",
+ "issued_at": "2026-12-17T01:12:00Z",
+ "last_seen": "2026-12-17T06:01:45Z",
+ "number": "P6402",
+ "positions": [
+  [
+   37.22333,
+   140.03861
+  ],
+  [
+   37.20139,
+   140.08833
+  ],
+  [
+   37.18667,
+   140.10167
+  ],
+  [
+   37.18361,
+   140.09972
+  ],
+  [
+   37.18722,
+   140.07889
+  ],
+  [
+   37.20889,
+   140.02889
+  ],
+  [
+   37.22333,
+   140.03861
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-17T06:06:49Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG:",
+ "text": "P6402/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/050/3712N14004E002\nA)RJJJ B)2701182300 C)2701200800\nD)2300/0800\nE)FRNG:\nWEAPON: 155HOWITZER\nAREA: BOUNDED BY FLW POINTS\n371324N1400219E - 371205N1400518E - 371112N1400606E - 371101N1400559E\n- 371114N1400444E - 371232N1400144E - 371324N1400219E\n(IWASE-GUN,NISHISHIRAKAWA-GUN IN FUKUSHIMA)\n(SHIRAKAWANUNOBIKIYAMA MANEUVERING AREA)\nRMK: SOURCE/JSDF-G(RJSU)\nF)SFC G)4920FT AMSL",
+ "year": 2026
+}

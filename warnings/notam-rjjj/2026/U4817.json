@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.75,
+   "lon": 138.9667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T00:00:00Z",
+  "upper": "1100FT AMSL",
+  "upper_fl": 11
+ },
+ "first_seen": "2026-12-17T06:01:45Z",
+ "id": "notam-rjjj/2026/U4817",
+ "issued_at": "2026-12-17T03:27:00Z",
+ "last_seen": "2026-12-17T06:01:45Z",
+ "number": "U4817",
+ "positions": [
+  [
+   34.76071,
+   138.97322
+  ],
+  [
+   34.75797,
+   138.97275
+  ],
+  [
+   34.75407,
+   138.97203
+  ],
+  [
+   34.7525,
+   138.97178
+  ],
+  [
+   34.74849,
+   138.97127
+  ],
+  [
+   34.7427,
+   138.97164
+  ],
+  [
+   34.74059,
+   138.97184
+  ],
+  [
+   34.76071,
+   138.97322
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-17T06:06:49Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4817/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/011/3445N13858E002\nA)RJJJ B)2612230000 C)2612240700\nD)0000/0700\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n344538.57N1385823.59E - 344528.69N1385821.90E - 344514.64N1385819.31E\n- 344509.01N1385818.39E - 344454.58N1385816.57E -\n344433.73N1385817.91E - 344426.11N1385818.64E - 344538.57N1385823.59E\n(KAMO-GUN IN SHIZUOKA)\nWT: 15.8KG\nCONTACT INFORMATION: 03-5521-0036\nF)SFC G)1100FT AMSL",
+ "year": 2026
+}
