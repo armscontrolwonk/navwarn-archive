@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T09:15:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "drone",
+  "location": "VABF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.05,
+   "lon": 72.6,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VABF",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T06:30:00Z",
+  "upper": "60M AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-vabf/2026/A2038",
+ "issued_at": "2026-12-17T12:44:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "A2038",
+ "positions": [
+  [
+   23.01139,
+   72.63667
+  ],
+  [
+   23.06222,
+   72.53833
+  ],
+  [
+   23.07556,
+   72.55611
+  ],
+  [
+   23.06111,
+   72.63444
+  ],
+  [
+   23.01139,
+   72.63667
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DRONE OPS WI THE AREA BOUNDED BY COORD: 230041N 0723812E POINT 1-",
+ "text": "A2038/26 NOTAMN\nQ) VABF/QWULW/IV/BO/W/000/005/2303N07236E004\nA) VABF B) 2612230630 C) 2612230915\nE) DRONE OPS WI THE AREA BOUNDED BY COORD: 230041N 0723812E POINT 1-\n   230344N 0723218E POINT 2-230432N 0723322E POINT 3-230340N 0723804E\n   POINT 4-230041N 0723812E POINT 1\nF) SFC G) 60M AGL",
+ "year": 2026
+}

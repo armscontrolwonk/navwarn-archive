@@ -1,0 +1,52 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.85083,
+    "lon": 53.20056,
+    "radius_nm": 5.4
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.85,
+   "lon": 53.2,
+   "radius_nm": 6
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "starts_at": "2026-12-19T00:00:00Z",
+  "upper": "3050M AGL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-ussv/2026/E0665",
+ "issued_at": "2026-12-17T07:04:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "E0665",
+ "positions": [
+  [
+   56.85083,
+   53.20056
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 10KM CENTRE 565103N0531202E.",
+ "text": "E0665/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/999/5651N05312E006\nA)USSV B)2612190000 C)2612242359\nE)AIRSPACE CLSD WI CIRCLE RADIUS 10KM CENTRE 565103N0531202E.\nRESTRICTION NOT AFFECT:\n1. VIP FLT AND SUPPORTING FLT\n2. INTL AND DOM FLT VIA ATS RTE\n3. FLT FROM/TO USII AD.\nF)GND  G)3050M AGL",
+ "year": 2026
+}

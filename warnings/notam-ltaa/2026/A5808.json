@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T17:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.2,
+   "lon": 34.6833,
+   "radius_nm": 34
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "1200-1300 1600-1700",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T12:00:00Z",
+  "upper": "15000FT AMSL",
+  "upper_fl": 150
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-ltaa/2026/A5808",
+ "issued_at": "2026-12-17T08:36:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "A5808",
+ "positions": [
+  [
+   36.47917,
+   34.62667
+  ],
+  [
+   36.21667,
+   35.36667
+  ],
+  [
+   36.0,
+   35.23333
+  ],
+  [
+   36.0,
+   34.19611
+  ],
+  [
+   36.1875,
+   34.00667
+  ],
+  [
+   36.47917,
+   34.62667
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TRAINING FLIGHT WILL TAKE PLACE WI ADANA MILITARY TMA:",
+ "text": "A5808/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /000/150/3612N03441E034\nA) LTAA B) 2612231200 C) 2612241700\nD) 1200-1300 1600-1700\nE) TRAINING FLIGHT WILL TAKE PLACE WI ADANA MILITARY TMA:\n362845N0343736E 361300N0352200E 360000N0351400E \n360000N0341146E 361115N0340024E 362845N0343736E\nF) SFC G) 15000FT AMSL",
+ "year": 2026
+}

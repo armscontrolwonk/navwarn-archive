@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T09:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "15000FT AMSL",
+  "lower_fl": 150,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.0167,
+   "lon": 32.4167,
+   "radius_nm": 29
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0700-0900",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T07:00:00Z",
+  "upper": "50000FT AMSL",
+  "upper_fl": 500
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-ltaa/2026/A5813",
+ "issued_at": "2026-12-17T09:45:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "A5813",
+ "positions": [
+  [
+   38.41278,
+   32.08861
+  ],
+  [
+   38.41639,
+   32.73139
+  ],
+  [
+   38.255,
+   32.87833
+  ],
+  [
+   38.03639,
+   32.61833
+  ],
+  [
+   37.77806,
+   32.61972
+  ],
+  [
+   37.68722,
+   32.75028
+  ],
+  [
+   37.58444,
+   32.61694
+  ],
+  [
+   38.11667,
+   31.88333
+  ],
+  [
+   38.41278,
+   32.08861
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "EXERCISE WILL TAKE PLACE WI KONYA MIL TMA:",
+ "text": "A5813/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /150/500/3801N03225E029\nA) LTAA B) 2612220700 C) 2612230900\nD) 0700-0900\nE) EXERCISE WILL TAKE PLACE WI KONYA MIL TMA:\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\n\nAREA(LTTSA-62R): 382446N0320519E 382459N0324353E 381518N0325242E \n380211N0323706E 374641N0323711E 374114N0324501E 373504N0323701E \n380700N0315300E 382446N0320519E\nF) 15000FT AMSL G) 50000FT AMSL",
+ "year": 2026
+}

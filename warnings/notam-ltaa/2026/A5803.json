@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T18:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 39.3833,
+   "lon": 31.35,
+   "radius_nm": 20
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0700-1800",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T07:00:00Z",
+  "upper": "28000FT AMSL",
+  "upper_fl": 280
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-ltaa/2026/A5803",
+ "issued_at": "2026-12-17T08:03:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "A5803",
+ "positions": [
+  [
+   39.58333,
+   31.05
+  ],
+  [
+   39.58333,
+   31.66667
+  ],
+  [
+   39.41667,
+   31.75
+  ],
+  [
+   39.18333,
+   31.05
+  ],
+  [
+   39.58333,
+   31.05
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TRAINING FLIGHT WILL TAKE PLACE WI ESKISEHIR MILITARY TMA :",
+ "text": "A5803/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /000/280/3923N03121E020\nA) LTAA B) 2612220700 C) 2612241800\nD) 0700-1800\nE) TRAINING FLIGHT WILL TAKE PLACE WI ESKISEHIR MILITARY TMA :\n393500N0310300E 393500N0314000E 392500N0314500E \n391100N0310300E 393500N0310300E\nF) SFC G) 28000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T12:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.9,
+   "lon": 32.6667,
+   "radius_nm": 3
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "0700-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T07:00:00Z",
+  "upper": "50000FT AMSL",
+  "upper_fl": 500
+ },
+ "first_seen": "2026-12-17T13:21:34Z",
+ "id": "notam-ltaa/2026/A5798",
+ "issued_at": "2026-12-17T07:41:00Z",
+ "last_seen": "2026-12-17T13:21:34Z",
+ "number": "A5798",
+ "positions": [
+  [
+   37.93333,
+   32.64278
+  ],
+  [
+   37.93333,
+   32.68
+  ],
+  [
+   37.88333,
+   32.68
+  ],
+  [
+   37.88333,
+   32.64278
+  ],
+  [
+   37.93333,
+   32.64278
+  ],
+  [
+   37.93333,
+   32.64278
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-17T13:25:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TRAINING FLIGHT WILL TAKE PLACE.",
+ "text": "A5798/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /000/500/3754N03240E003\nA) LTAA B) 2612220700 C) 2612231200\nD) 0700-1200\nE) TRAINING FLIGHT WILL TAKE PLACE.\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA: 375600N0323834E 375600N0324048E 375300N0324048E \n375300N0323834E 375600N0323834E 375600N0323834E\nF) SFC G) 50000FT AMSL",
+ "year": 2026
+}
