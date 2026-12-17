@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-30T12:30:00Z",
+ "extra": {
+  "fir": "VIDF",
+  "kind": "drone",
+  "location": "VIDF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 30.5333,
+   "lon": 79.5667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VIDF",
+  "schedule": "DLY 0330-0630 1030-1230",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T03:30:00Z",
+  "upper": "09200FT AMSL",
+  "upper_fl": 92
+ },
+ "first_seen": "2026-12-17T22:12:23Z",
+ "id": "notam-vidf/2026/A3028",
+ "issued_at": "2026-12-17T15:43:00Z",
+ "last_seen": "2026-12-17T22:12:23Z",
+ "number": "A3028",
+ "positions": [
+  [
+   30.53111,
+   79.57083
+  ],
+  [
+   30.55417,
+   79.56167
+  ],
+  [
+   30.53111,
+   79.57083
+  ],
+  [
+   30.52806,
+   79.59472
+  ]
+ ],
+ "series": "notam-vidf",
+ "source": {
+  "fetched_at": "2026-12-17T22:15:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ARMY MINI RPA OPS PLANNED AT AULI. RTE OF OPS FM 303152N0793415E",
+ "text": "A3028/26 NOTAMN\nQ) VIDF/QWULW/IV/BO/W/000/092/3032N07934E002\nA) VIDF B) 2612200330 C) 2701301230\nD) DLY 0330-0630 1030-1230\nE) ARMY MINI RPA OPS PLANNED AT AULI. RTE OF OPS FM 303152N0793415E\n(AULI HELIPAD) TO 303315N0793342E(JOSHIMATH HELIPAD) AND\n303152N0793415E(AULI HELIPAD) TO 303141N0793541E(PARSARI HELIPAD).\nOPR CTC NR 7055636772.\nF) GND G) 09200FT AMSL",
+ "year": 2026
+}

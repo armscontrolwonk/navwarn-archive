@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-14T09:00:00Z",
+ "extra": {
+  "fir": "RPHI",
+  "kind": "restricted",
+  "location": "RPHI",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 14.2833,
+   "lon": 120.6333,
+   "radius_nm": 4
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RPHI",
+  "schedule": "0000-0900",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T00:00:00Z",
+  "upper": "2000FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-17T22:12:23Z",
+ "id": "notam-rphi/2026/B6696",
+ "issued_at": "2026-12-17T20:44:00Z",
+ "last_seen": "2026-12-17T22:12:23Z",
+ "number": "B6696",
+ "positions": [
+  [
+   14.28722,
+   120.5675
+  ],
+  [
+   14.33667,
+   120.63444
+  ],
+  [
+   14.27139,
+   120.68889
+  ],
+  [
+   14.22167,
+   120.61972
+  ],
+  [
+   14.28722,
+   120.5675
+  ]
+ ],
+ "series": "notam-rphi",
+ "source": {
+  "fetched_at": "2026-12-17T22:15:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT WI:",
+ "text": "B6696/26 NOTAMN\nQ) RPHI/QRTCA/IV/BO /W /000/020/1417N12038E004\nA) RPHI B) 2701040000 C) 2701140900\nD) 0000-0900\nE) TEMPO RESTRICTED AREA ACT WI:\n141714N 1203403E - \n142012N 1203804E - \n141617N 1204120E - \n141318N 1203711E - \n141714N 1203403E\n(MARINE BARRACKS GREGORIO LIM, TERNATE, CAVITE)\n\nRMK: LIVE FIRE EXER. NON-PARTICIPATING ACFT NOT ALLOWED.\nF) SFC G) 2000FT AMSL",
+ "year": 2026
+}

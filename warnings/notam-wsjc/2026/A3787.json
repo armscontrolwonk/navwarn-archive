@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-27T10:00:00Z",
+ "extra": {
+  "fir": "WSJC",
+  "kind": "exercise",
+  "location": "WSJC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 4.8333,
+   "lon": 104.1667,
+   "radius_nm": 11
+  },
+  "qcode": "QWELW",
+  "queried_fir": "WSJC",
+  "schedule": "DEC 25 2300-2359, 26 0001-1000 2300-2359, 27 0001-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T23:00:00Z",
+  "upper": "FL250",
+  "upper_fl": 250
+ },
+ "first_seen": "2026-12-17T22:12:23Z",
+ "id": "notam-wsjc/2026/A3787",
+ "issued_at": "2026-12-17T16:26:00Z",
+ "last_seen": "2026-12-17T22:12:23Z",
+ "number": "A3787",
+ "positions": [
+  [
+   4.70167,
+   104.28306
+  ],
+  [
+   4.70167,
+   104.0425
+  ],
+  [
+   4.95444,
+   104.04389
+  ],
+  [
+   4.95028,
+   104.29694
+  ],
+  [
+   4.70167,
+   104.28306
+  ]
+ ],
+ "series": "notam-wsjc",
+ "source": {
+  "fetched_at": "2026-12-17T22:15:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL ACT WILL TAKE PLACE WI 044206N1041659E-044206N1040233E-",
+ "text": "A3787/26 NOTAMN\nQ)WSJC/QWELW/IV/BO/W/000/250/0450N10410E011\nA)WSJC B)2612252300 C)2612271000\nD)DEC 25 2300-2359, 26 0001-1000 2300-2359, 27 0001-1000\nE)MIL ACT WILL TAKE PLACE WI 044206N1041659E-044206N1040233E-\n045716N1040238E-045701N1041749E-044206N1041659E.\nF)SFC G)FL250",
+ "year": 2026
+}
