@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T04:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.3833,
+   "lon": 140.3167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0200/0400",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T02:00:00Z",
+  "upper": "985FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4831",
+ "issued_at": "2026-12-17T23:32:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4831",
+ "positions": [
+  [
+   35.38694,
+   140.3225
+  ],
+  [
+   35.38694,
+   140.32361
+  ],
+  [
+   35.38556,
+   140.32361
+  ],
+  [
+   35.38556,
+   140.3225
+  ],
+  [
+   35.38694,
+   140.3225
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4831/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/010/3523N14019E001\nA)RJJJ B)2701010200 C)2702170400\nD)0200/0400\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n352313N1401921E - 352313N1401925E - 352308N1401925E - 352308N1401921E\n- 352313N1401921E \n(CHOSEI-GUN IN CHIBA)\nWT: 1.1KG\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)985FT AMSL",
+ "year": 2026
+}

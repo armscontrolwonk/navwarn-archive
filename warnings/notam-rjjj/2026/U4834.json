@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-29T08:45:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.75,
+   "lon": 138.9667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2219/0845",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T22:19:00Z",
+  "upper": "936FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4834",
+ "issued_at": "2026-12-17T23:35:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4834",
+ "positions": [
+  [
+   34.74861,
+   138.97139
+  ],
+  [
+   34.74056,
+   138.97194
+  ],
+  [
+   34.74056,
+   138.97194
+  ],
+  [
+   34.74056,
+   138.97167
+  ],
+  [
+   34.74861,
+   138.97111
+  ],
+  [
+   34.75306,
+   138.97167
+  ],
+  [
+   34.75306,
+   138.97167
+  ],
+  [
+   34.75306,
+   138.97194
+  ],
+  [
+   34.74861,
+   138.97139
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4834/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/010/3445N13858E002\nA)RJJJ B)2612202219 C)2701290845\nD)2219/0845\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n344455N1385817E - 344426N1385819E - 344426N1385819E - 344426N1385818E\n- 344455N1385816E - 344511N1385818E - 344511N1385818E -\n344511N1385819E - 344455N1385817E \n(KAMO-GUN IN SHIZUOKA)\nWT: 15.8KG\nFLT TIME: HJ\nF)SFC G)936FT AMSL",
+ "year": 2026
+}

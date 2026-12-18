@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-10T09:21:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.2167,
+   "lon": 140.0833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2223/0921",
+  "shape": "polygon",
+  "starts_at": "2027-01-14T22:23:00Z",
+  "upper": "2999FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4837",
+ "issued_at": "2026-12-18T01:04:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4837",
+ "positions": [
+  [
+   36.21611,
+   140.07028
+  ],
+  [
+   36.21306,
+   140.07361
+  ],
+  [
+   36.22361,
+   140.10139
+  ],
+  [
+   36.22778,
+   140.09833
+  ],
+  [
+   36.21611,
+   140.07028
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4837/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/030/3613N14005E002\nA)RJJJ B)2701142223 C)2703100921\nD)2223/0921\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n361258N1400413E - 361247N1400425E - 361325N1400605E - 361340N1400554E\n- 361258N1400413E \n(TSUKUBA-SHI,SAKURAGAWA-SHI  IN IBARAKI)\nWT: 9.2KG\nNUMBER: 2\nFLT TIME: HJ\nF)SFC G)2999FT AMSL",
+ "year": 2026
+}

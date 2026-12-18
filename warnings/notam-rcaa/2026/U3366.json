@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-28T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.2,
+   "lon": 120.6833,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "1000-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T10:00:00Z",
+  "upper": "900FT AMSL",
+  "upper_fl": 9
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rcaa/2026/U3366",
+ "issued_at": "2026-12-18T01:44:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U3366",
+ "positions": [
+  [
+   24.20056,
+   120.68417
+  ],
+  [
+   24.20056,
+   120.68944
+  ],
+  [
+   24.19556,
+   120.68944
+  ],
+  [
+   24.19583,
+   120.68444
+  ],
+  [
+   24.20056,
+   120.68417
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3366/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/009/2412N12041E001\nA) RCAA\nB) 2612291000 C) 2701281600\nD) 1000-1600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261202000401\n2.LCA:BEITUN DISTRICT, TAICHUNG CITY\n3.THE AREA OVERLAPS PART OF VFR CORRIDOR C3, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0975-316977, 0933-928186, 0956-524555\n5.AREA AS FLW:\n241202N 1204103E\n241202N 1204122E\n241144N 1204122E\n241145N 1204104E\n241202N 1204103E\nF) SFC G) 900FT AMSL",
+ "year": 2026
+}

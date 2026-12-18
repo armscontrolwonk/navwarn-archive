@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-15T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.3333,
+   "lon": 139.0,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2027-01-08T00:00:00Z",
+  "upper": "486FT AMSL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4829",
+ "issued_at": "2026-12-17T23:29:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4829",
+ "positions": [
+  [
+   36.32556,
+   138.99194
+  ],
+  [
+   36.32667,
+   138.99389
+  ],
+  [
+   36.32694,
+   138.99722
+  ],
+  [
+   36.32444,
+   138.99806
+  ],
+  [
+   36.32417,
+   138.995
+  ],
+  [
+   36.32556,
+   138.99194
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4829/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/005/3620N13900E001\nA)RJJJ B)2701080000 C)2702150700\nD)0000/0700\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n361932N1385931E - 361936N1385938E - 361937N1385950E - 361928N1385953E\n- 361927N1385942E - 361932N1385931E \n(TAKASAKI-SHI IN GUNMA)\nWT: 4.3KG\nF)SFC G)486FT AMSL",
+ "year": 2026
+}

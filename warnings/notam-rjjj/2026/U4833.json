@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-14T09:25:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 39.0167,
+   "lon": 140.3667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/0925",
+  "shape": "polygon",
+  "starts_at": "2027-01-17T22:00:00Z",
+  "upper": "2789FT AMSL",
+  "upper_fl": 28
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4833",
+ "issued_at": "2026-12-17T23:34:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4833",
+ "positions": [
+  [
+   39.01361,
+   140.37639
+  ],
+  [
+   39.01333,
+   140.37222
+  ],
+  [
+   39.01167,
+   140.37194
+  ],
+  [
+   39.01167,
+   140.37639
+  ],
+  [
+   39.01361,
+   140.37639
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4833/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/028/3901N14022E001\nA)RJJJ B)2701172200 C)2703140925\nD)2200/0925\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n390049N1402235E - 390048N1402220E - 390042N1402219E - 390042N1402235E\n- 390049N1402235E \n(YUZAWA-SHI IN AKITA)\nWT:15.8KG\nNUMBER:2\nFLT TIME:2200/SS\nF)SFC G)2789FT AMSL",
+ "year": 2026
+}

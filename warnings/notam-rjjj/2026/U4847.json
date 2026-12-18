@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-24T03:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 26.5,
+   "lon": 127.8333,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0100/0300",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T01:00:00Z",
+  "upper": "952FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-18T05:32:41Z",
+ "id": "notam-rjjj/2026/U4847",
+ "issued_at": "2026-12-18T04:59:00Z",
+ "last_seen": "2026-12-18T05:32:41Z",
+ "number": "U4847",
+ "positions": [
+  [
+   26.49583,
+   127.84056
+  ],
+  [
+   26.495,
+   127.84222
+  ],
+  [
+   26.49444,
+   127.84111
+  ],
+  [
+   26.495,
+   127.84028
+  ],
+  [
+   26.49583,
+   127.84056
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T05:36:36Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4847/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/010/2630N12750E001\nA)RJJJ B)2612210100 C)2612240300\nD)0100/0300\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n262945N1275026E - 262942N1275032E - 262940N1275028E - 262942N1275025E\n- 262945N1275026E \n(KUNIGAMI-GUN IN OKINAWA)\nWT: 1KG\nF)SFC G)952FT AMSL",
+ "year": 2026
+}
