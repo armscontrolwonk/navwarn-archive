@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-22T10:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.8167,
+   "lon": 100.9833,
+   "radius_nm": 12
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 0700-1000",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T07:00:00Z",
+  "upper": "2000FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-18T22:07:41Z",
+ "id": "notam-wmfc/2026/A5228",
+ "issued_at": "2026-12-18T15:39:00Z",
+ "last_seen": "2026-12-18T22:07:41Z",
+ "number": "A5228",
+ "positions": [
+  [
+   3.83165,
+   100.79926
+  ],
+  [
+   3.8498,
+   100.92554
+  ],
+  [
+   3.84191,
+   101.18573
+  ],
+  [
+   3.81314,
+   101.18484
+  ],
+  [
+   3.82107,
+   100.92716
+  ],
+  [
+   3.80316,
+   100.80339
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-18T22:11:03Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACTIVITY  WILL TAKE PLACE WITHIN 12NM RADIUS OF COORDINATE ",
+ "text": "A5228/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/020/0349N10059E012\nA) WMFC B) 2612230700 C) 2703221000 \nD)DLY 0700-1000\nE)UA ACTIVITY  WILL TAKE PLACE WITHIN 12NM RADIUS OF COORDINATE \n034953.93N 1004757.34E - \n035059.29N 1005531.93E -\n035030.87N 1011108.62E -\n034847.32N 1011105.42E -\n034915.85N 1005537.79E -\n034811.39N 1004812.20E\n(PANTAI SUNGAI LANG,SELANGOR)\nF) SFC                             G) 2000FT AMSL",
+ "year": 2026
+}

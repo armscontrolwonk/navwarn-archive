@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T14:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "65000FT AMSL",
+  "lower_fl": 650,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.1333,
+   "lon": 35.3833,
+   "radius_nm": 19
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "1000-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T10:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-18T22:07:41Z",
+ "id": "notam-ltaa/2026/A5849",
+ "issued_at": "2026-12-18T12:59:00Z",
+ "last_seen": "2026-12-18T22:07:41Z",
+ "number": "A5849",
+ "positions": [
+  [
+   42.18583,
+   35.78722
+  ],
+  [
+   42.40417,
+   35.57306
+  ],
+  [
+   42.08778,
+   34.98389
+  ],
+  [
+   41.86972,
+   35.19722
+  ],
+  [
+   42.18583,
+   35.78722
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-18T22:11:03Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE.",
+ "text": "A5849/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /650/999/4208N03523E019\nA) LTAA B) 2612211000 C) 2612221400\nD) 1000-1400\nE) GUN FIRING WILL TAKE PLACE.\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA(LTTSA-36R): 421109N0354714E 422415N0353423E 420516N0345902E \n415211N0351150E 421109N0354714E\n\nVERTICAL LIMITS: 65000FT AMSL-105000FT AMSL\nF) 65000FT AMSL G) UNL",
+ "year": 2026
+}

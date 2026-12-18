@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-27T16:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.3333,
+   "lon": 35.9167,
+   "radius_nm": 62
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "DAILY 1000-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T10:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-18T22:07:41Z",
+ "id": "notam-ltaa/2026/A5860",
+ "issued_at": "2026-12-18T15:40:00Z",
+ "last_seen": "2026-12-18T22:07:41Z",
+ "number": "A5860",
+ "positions": [
+  [
+   42.01278,
+   34.64278
+  ],
+  [
+   42.70278,
+   34.655
+  ],
+  [
+   42.67944,
+   36.8975
+  ],
+  [
+   42.52167,
+   37.26
+  ],
+  [
+   41.75833,
+   36.62389
+  ],
+  [
+   41.61667,
+   35.53333
+  ],
+  [
+   42.01278,
+   34.64278
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-18T22:11:03Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI SINOP TMA.",
+ "text": "A5860/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/999/4220N03555E062\nA) LTAA B) 2612231000 C) 2612271600\nD) DAILY 1000-1600\nE) GUN FIRING WILL TAKE PLACE WI SINOP TMA.\nRMK: AIR TRAFFIC FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA(LTTSA-26R): 420046N0343834E 424210N0343918E 424046N0365351E \n423118N0371536E 414530N0363726E 413700N0353200E 420046N0343834E\nVERTICAL LIMITS: SFC-105000FT AMSL\nF) SFC G) UNL",
+ "year": 2026
+}
