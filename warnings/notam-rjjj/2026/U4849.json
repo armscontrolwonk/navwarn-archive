@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T09:03:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.9333,
+   "lon": 143.1,
+   "radius_nm": 23
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2218/0903",
+  "shape": "polygon",
+  "starts_at": "2026-12-19T22:18:00Z",
+  "upper": "5906FT AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-rjjj/2026/U4849",
+ "issued_at": "2026-12-18T06:24:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "U4849",
+ "positions": [
+  [
+   44.27083,
+   142.88278
+  ],
+  [
+   43.92056,
+   142.58611
+  ],
+  [
+   43.65194,
+   143.15333
+  ],
+  [
+   43.65694,
+   143.42778
+  ],
+  [
+   44.03417,
+   143.20528
+  ],
+  [
+   44.27083,
+   142.88278
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4849/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/060/4356N14306E023\nA)RJJJ B)2612192218 C)2702170903\nD)2218/0903\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n441615N1425258E - 435514N1423510E - 433907N1430912E - 433925N1432540E\n- 440203N1431219E - 441615N1425258E \n(KITAMI-SHI,SHIBETSU-SHI,MONBETSU-SHI,TORO-GUN,KAMIKAWA-GUN,MONBETSU-\nGUN IN HOKKAIDO)\nWT: 0.3KG\nFLT TIME:HJ\nRMK: THIS NOTAM WILL BE INCORPORATED IN SUP\nF)SFC G)5906FT AMSL",
+ "year": 2026
+}

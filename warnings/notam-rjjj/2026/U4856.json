@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-17T08:23:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.1,
+   "lon": 139.7833,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2148/0823",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T21:48:00Z",
+  "upper": "1352FT AMSL",
+  "upper_fl": 14
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-rjjj/2026/U4856",
+ "issued_at": "2026-12-18T08:46:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "U4856",
+ "positions": [
+  [
+   36.10972,
+   139.77833
+  ],
+  [
+   36.10028,
+   139.79139
+  ],
+  [
+   36.09889,
+   139.78972
+  ],
+  [
+   36.10861,
+   139.77667
+  ],
+  [
+   36.10972,
+   139.77833
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT(FIXED WING):",
+ "text": "U4856/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/014/3606N13947E002\nA)RJJJ B)2612232148 C)2702170823\nD)2148/0823\nE)UNMANNED ACFT(FIXED WING):\nAREA: BOUNDED BY FLW POINTS\n360635N1394642E - 360601N1394729E - 360556N1394723E - 360631N1394636E\n- 360635N1394642E \n(NODA-SHI IN CHIBA, SASHIMA-GUN IN IBARAKI)\nWT: 15KG\nNUMBER: 3\nFLT TIME: HJ\nRMK: THIS AREA IS INCLUDED IN KK4-4,KK4-7\nF)SFC G)1352FT AMSL",
+ "year": 2026
+}

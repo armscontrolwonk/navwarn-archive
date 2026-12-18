@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T17:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "firing",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.7667,
+   "lon": 26.6667,
+   "radius_nm": 8
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T03:00:00Z",
+  "upper": "10000FT AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-ltbb/2026/A5832",
+ "issued_at": "2026-12-18T06:14:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "A5832",
+ "positions": [
+  [
+   38.67722,
+   26.73556
+  ],
+  [
+   38.69278,
+   26.55
+  ],
+  [
+   38.8575,
+   26.58194
+  ],
+  [
+   38.855,
+   26.77278
+  ],
+  [
+   38.74528,
+   26.75917
+  ],
+  [
+   38.67722,
+   26.73556
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI IZMIR TMA: ",
+ "text": "A5832/26 NOTAMN\nQ) LTBB/QWMLW/IV/BO /W /000/100/3846N02640E008\nA) LTBB B) 2612220300 C) 2612221700\nE) GUN FIRING WILL TAKE PLACE WI IZMIR TMA: \n384038N0264408E 384134N0263300E 385127N0263455E 385118N0264622E \n384443N0264533E 384038N0264408E\nF) SFC G) 10000FT AMSL",
+ "year": 2026
+}

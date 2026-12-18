@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T11:30:00Z",
+ "extra": {
+  "fir": "VOXX",
+  "kind": "firing",
+  "location": "VOMF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 15.45,
+   "lon": 84.5167,
+   "radius_nm": 136
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "VOMF",
+  "schedule": "0730-1130",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T07:30:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-vomf/2026/A3918",
+ "issued_at": "2026-12-18T11:32:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "A3918",
+ "positions": [
+  [
+   16.77167,
+   83.92667
+  ],
+  [
+   16.61167,
+   86.48833
+  ],
+  [
+   13.92,
+   85.36833
+  ],
+  [
+   14.22833,
+   82.56833
+  ],
+  [
+   16.77167,
+   83.92667
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVAL SHIPS FRNG EXER WI AREA BOUNDED BY THE COORD:",
+ "text": "A3918/26 NOTAMN\nQ) VOXX/QWMLW/IV/BO/W/000/999/1527N08431E136\nA) VOMF VECF B) 2612210730 C) 2612231130\nD) 0730-1130\nE) NAVAL SHIPS FRNG EXER WI AREA BOUNDED BY THE COORD:\n164618N0835536E-\n163642N0862918E-\n135512N0852206E-\n141342N0823406E-\n164618N0835536E\n\nTHE FLW ATS ROUTES/SEGMENTS NOT AVBL:\n\n1. Q10 NOT AVBL BTN SUGAN-OLSOR. NO ALTN RTE\n2. N877 NOT AVBL BTN NODAX-DUMAR. NO ALTN RTE\n3. L518 NOT AVBL BTN SUGAN-DUMAR. NO ALTN RTE\n4. L301 NOT AVBL BTN URKOK-DOGEM. ALTN RTE: URKOK-DCT-NIKIR-DCT-MEPIP\n(BIDIRECTIONAL).\n5. L510 NOT AVBL BTN DOGEM-BIDEX. NO ALTN RTE\n6. W32 NOT AVBL BTN DOGEM-BIDEX. NO ALTN RTE\nF) GND G) UNL",
+ "year": 2026
+}

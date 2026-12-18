@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T13:00:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.6167,
+   "lon": 72.6167,
+   "radius_nm": 8
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T04:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-ustv/2026/E0771",
+ "issued_at": "2026-12-18T10:32:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "E0771",
+ "positions": [
+  [
+   60.74778,
+   72.69944
+  ],
+  [
+   60.61889,
+   72.65056
+  ],
+  [
+   60.61889,
+   72.65056
+  ],
+  [
+   60.4975,
+   72.54472
+  ],
+  [
+   60.61889,
+   72.65056
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "E0771/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/040/6037N07237E008\nA)USTV B)2612200400 C)2612201300\nE)AIRSPACE CLSD AS FLW:\n1. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n604452N0724158E-603708N0723902E\n500M AMSL-1000M AMSL.\n2. WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n603708N0723902E-602951N0723241E\n500M AMSL-1000M AMSL.\n3. WI SECTOR CENTRE 603708N0723902E AZM 169-020 DEG RADIUS 5.5KM\nSFC-500M AMSL.\nF)SFC  G)1000M AMSL",
+ "year": 2026
+}

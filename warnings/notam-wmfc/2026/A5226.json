@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "firing",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 4.2833,
+   "lon": 100.2333,
+   "radius_nm": 6
+  },
+  "qcode": "QRDCA",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 0000-0900",
+  "shape": "polygon",
+  "starts_at": "2027-01-11T00:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-wmfc/2026/A5226",
+ "issued_at": "2026-12-18T11:24:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "A5226",
+ "positions": [
+  [
+   4.33333,
+   100.15
+  ],
+  [
+   4.3,
+   100.33333
+  ],
+  [
+   4.25,
+   100.33333
+  ],
+  [
+   4.25,
+   100.15
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING ACT BY APMM WILL TAKE PLACE WI THE FLW COORDS:",
+ "text": "A5226/26 NOTAMN\nQ) WMFC/QRDCA/IV/BO /W /000/010/0417N10014E006\nA) WMFC B) 2701110000 C) 2701150900 \nD)DLY 0000-0900\nE)GUN FIRING ACT BY APMM WILL TAKE PLACE WI THE FLW COORDS:\n\n042000.00N 1000900.00E - 041800.00N 1002000.00E -\n041500.00N 1002000.00E - 041500.00N 1000900.00E \nF) SFC                             G) 1000FT AMSL",
+ "year": 2026
+}

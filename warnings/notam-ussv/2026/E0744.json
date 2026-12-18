@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-29T14:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.6175,
+    "lon": 57.13056,
+    "radius_nm": 0.32
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.6167,
+   "lon": 57.1167,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "21 23-25 28 29 0400-1400",
+  "starts_at": "2026-12-21T04:00:00Z",
+  "upper": "400M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-18T12:56:36Z",
+ "id": "notam-ussv/2026/E0744",
+ "issued_at": "2026-12-18T05:51:00Z",
+ "last_seen": "2026-12-18T12:56:36Z",
+ "number": "E0744",
+ "positions": [
+  [
+   57.6175,
+   57.13056
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-18T13:00:09Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.6KM CENTRE 573703N0570750E.",
+ "text": "E0744/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5737N05707E001\nA)USSV B)2612210400 C)2612291400\nD)21 23-25 28 29 0400-1400\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.6KM CENTRE 573703N0570750E.\nF)GND  G)400M AMSL",
+ "year": 2026
+}
