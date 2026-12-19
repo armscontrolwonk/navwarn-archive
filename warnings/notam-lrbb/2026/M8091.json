@@ -1,0 +1,102 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-20T23:59:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "exercise",
+  "location": "LRBB",
+  "lower": "1000FT AGL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.7667,
+   "lon": 24.8667,
+   "radius_nm": 96
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-20T00:00:00Z",
+  "upper": "FL105",
+  "upper_fl": 105
+ },
+ "first_seen": "2026-12-19T12:25:48Z",
+ "id": "notam-lrbb/2026/M8091",
+ "issued_at": "2026-12-19T12:23:00Z",
+ "last_seen": "2026-12-19T12:25:48Z",
+ "number": "M8091",
+ "positions": [
+  [
+   45.21667,
+   26.96667
+  ],
+  [
+   45.13333,
+   26.61667
+  ],
+  [
+   45.18333,
+   25.65
+  ],
+  [
+   45.11667,
+   24.78333
+  ],
+  [
+   44.43333,
+   24.36667
+  ],
+  [
+   44.31667,
+   23.88333
+  ],
+  [
+   44.22028,
+   23.1875
+  ],
+  [
+   44.20861,
+   22.92278
+  ],
+  [
+   44.31667,
+   23.88333
+  ],
+  [
+   44.11806,
+   24.67889
+  ],
+  [
+   44.85,
+   24.86667
+  ],
+  [
+   45.11667,
+   24.78333
+  ],
+  [
+   45.18333,
+   25.65
+  ],
+  [
+   45.13333,
+   26.61667
+  ],
+  [
+   45.21667,
+   26.96667
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-19T12:29:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.   ",
+ "text": "M8091/26 NOTAMN\nQ) LRBB/QWELW/IV/BO /W /000/105/4446N02452E096\nA) LRBB B) 2612200000 C) 2612202359\nE) NAVIGATION WARNING.   \n   MIL FLT WILL TAKE PLACE INTO AN AREA BOUNDED BY 5NM EITHER SIDE\n   OF A STRAIGHT LINE CONNECTING THE FLW POINTS OF COORD:\n   451300N0265800E-450800N0263700E-451100N0253900E-450700N0244700E\n   442600N0242200E-441900N0235300E-441313N0231115E-441231N0225522E\n   441900N0235300E-440705N0244044E-445100N0245200E-450700N0244700E\n   451100N0253900E-450800N0263700E-451300N0265800E\n   FLT WILL BE COOR BTN CIV AND MIL ATC\nF) 1000FT AGL G) FL105",
+ "year": 2026
+}

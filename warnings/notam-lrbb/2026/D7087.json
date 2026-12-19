@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-19T16:00:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "drone",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.9333,
+   "lon": 21.5667,
+   "radius_nm": 10
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-19T08:30:00Z",
+  "upper": "695FT AMSL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-19T12:25:48Z",
+ "id": "notam-lrbb/2026/D7087",
+ "issued_at": "2026-12-19T08:22:00Z",
+ "last_seen": "2026-12-19T12:25:48Z",
+ "number": "D7087",
+ "positions": [
+  [
+   45.02389,
+   21.38278
+  ],
+  [
+   45.01361,
+   21.40278
+  ],
+  [
+   45.00056,
+   21.63472
+  ],
+  [
+   44.85806,
+   21.73972
+  ],
+  [
+   44.88833,
+   21.56472
+  ],
+  [
+   44.89417,
+   21.55694
+  ],
+  [
+   45.02389,
+   21.38278
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-19T12:29:44Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.",
+ "text": "D7087/26 NOTAMN\nQ) LRBB/QWULW/IV/BO /W /000/007/4456N02134E010\nA) LRBB B) 2612190830 C) 2612191600\nE) NAVIGATION WARNING.\n   UNMANNED ACFT FLT WILL TAKE PLACE INTO THE FLW AREA:\n   450126N0212258E-450049N0212410E-450002N0213805E-445129N0214423E\n   445318N0213353E-445339N0213325E-ALONG SERBIAN BORDER-\n   450126N0212258E\nF) GND G) 695FT AMSL",
+ "year": 2026
+}
