@@ -1,0 +1,41 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T12:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.05,
+   "lon": 36.1167,
+   "radius_nm": 44
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "21 1000-1400, 22 0800-1200",
+  "starts_at": "2026-12-21T10:00:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-19T21:26:46Z",
+ "id": "notam-ltaa/2026/A5881",
+ "issued_at": "2026-12-19T19:16:00Z",
+ "last_seen": "2026-12-19T21:26:46Z",
+ "number": "A5881",
+ "positions": [],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-19T21:29:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEST(FIRIN",
+ "text": "A5881/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/999/4203N03607E044\nA) LTAA B) 2612211000 C) 2612221200\nD) 21 1000-1400, 22 0800-1200\nE) TEST(FIRING) WILL TAKE PLACE.\nRMK: FLOW REGULATION NOTAM SHALL BE ISSUED.\nAREA(LTTSA-29R): 415211N0351150E 421109N0354714E 421452N0354342E \n421444N0360333E 421303N0370314E 414650N0364400E 414331N0355819E \n415211N0351150E \n\nVERTICAL LIMITS: SFC-105000FT AMSL\nF) SFC G) UNL",
+ "year": 2026
+}

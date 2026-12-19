@@ -1,0 +1,39 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T12:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.2667,
+   "lon": 35.8833,
+   "radius_nm": 88
+  },
+  "qcode": "QANLC",
+  "queried_fir": "LTAA",
+  "schedule": "21 1000-1400, 22 0800-1200",
+  "starts_at": "2026-12-21T10:00:00Z",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-19T21:26:46Z",
+ "id": "notam-ltaa/2026/A5882",
+ "issued_at": "2026-12-19T19:26:00Z",
+ "last_seen": "2026-12-19T21:26:46Z",
+ "number": "A5882",
+ "positions": [],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-19T21:29:57Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "SEE NOTAM: A5881/26",
+ "text": "A5882/26 NOTAMN\nQ) LTAA/QANLC/I /NBO/E /000/999/4216N03553E088\nA) LTAA B) 2612211000 C) 2612221200\nD) 21 1000-1400, 22 0800-1200\nE) SEE NOTAM: A5881/26\nRNAV ROUTES AND SEGMENTS AFFECTED DURING TEST FIRING AS FOLLOWS: \n1. AWY L/UL851 KUGOS-KARDE SEGMENT CLSD.\n2. AWY M/UM10 OLUPO-GOKPA SEGMENT CLSD.\nINSTEAD OF THIS ROUTE ALL ACFT, COULD FOLLOW OLUPO-DCT-CRM.\n3. AWY M/UM859 OSDIP-KARDE SEGMENT CLSD.\nALL ACFT THAT WILL EXIT FROM 'ROLIN' VIA THIS ROUTE, COULD FOLLOW \nUDROS-DCT-CRM-DCT-ROLIN ,\nALL ACFT THAT WILL EXIT FROM 'REBLO' AND 'NOLGA' VIA THIS ROUTE, \nCOULD FOLLOW UDROS-DCT-CRM-M/UM11-TBN\n4. AWY UM860 SIN-CRM SEGMENT CLSD.\n5. AWY N/UN644 SIN-KARDE SEGMENT CLSD,\nALL ACFT THAT WILL EXIT FROM 'ROLIN' VIA THIS ROUTE, COULD FOLLOW \nINB-DCT-CRM-DCT-ROLIN,\nALL ACFT USING THIS ROUTE VIA WESTBOUND, COULD FOLLOW FALAZ-DCT-CRM.\n\nVERTICAL LIMITS: SFC-105000FT AMSL",
+ "year": 2026
+}
