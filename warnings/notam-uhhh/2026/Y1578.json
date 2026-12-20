@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T07:00:00Z",
+ "extra": {
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "10M AMSL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 50.3667,
+   "lon": 127.45,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T04:00:00Z",
+  "upper": "300M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-20T21:43:10Z",
+ "id": "notam-uhhh/2026/Y1578",
+ "issued_at": "2026-12-20T16:12:00Z",
+ "last_seen": "2026-12-20T21:43:10Z",
+ "number": "Y1578",
+ "positions": [
+  [
+   50.35,
+   127.46139
+  ],
+  [
+   50.35778,
+   127.45444
+  ],
+  [
+   50.36278,
+   127.45444
+  ],
+  [
+   50.3725,
+   127.46333
+  ],
+  [
+   50.37694,
+   127.46222
+  ],
+  [
+   50.38056,
+   127.46333
+  ],
+  [
+   50.38361,
+   127.46194
+  ],
+  [
+   50.39111,
+   127.44861
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-20T21:46:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.1KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "Y1578/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/010/5022N12727E002\nA)UHHH B)2612220400 C)2612220700\nE)AIRSPACE CLSD WI 0.1KM EITHER SIDE OF LINE JOINING POINTS:\n502100N1272741E-502128N1272716E-502146N1272716E-502221N1272748E-\n502237N1272744E-502250N1272748E-502301N1272743E-502328N1272655E.\nF)10M AMSL  G)300M AMSL",
+ "year": 2026
+}
