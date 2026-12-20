@@ -1,0 +1,90 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-27T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 53.38111,
+    "lon": 51.82111,
+    "radius_nm": 0.54
+   },
+   {
+    "lat": 53.29056,
+    "lon": 51.55778,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "UWWW",
+  "kind": "restricted",
+  "location": "UWWW",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 53.2333,
+   "lon": 51.7333,
+   "radius_nm": 16
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UWWW",
+  "schedule": "DAILY 0500-1200",
+  "starts_at": "2026-12-22T05:00:00Z",
+  "upper": "400M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-20T12:32:00Z",
+ "id": "notam-uwww/2026/N2520",
+ "issued_at": "2026-12-20T11:31:00Z",
+ "last_seen": "2026-12-20T12:32:00Z",
+ "number": "N2520",
+ "positions": [
+  [
+   53.36056,
+   51.39194
+  ],
+  [
+   53.17083,
+   51.39806
+  ],
+  [
+   53.28222,
+   52.08333
+  ],
+  [
+   53.44639,
+   51.75222
+  ],
+  [
+   53.44444,
+   51.4925
+  ],
+  [
+   53.36778,
+   51.44667
+  ],
+  [
+   53.36056,
+   51.39194
+  ],
+  [
+   53.38111,
+   51.82111
+  ],
+  [
+   53.29056,
+   51.55778
+  ]
+ ],
+ "series": "notam-uwww",
+ "source": {
+  "fetched_at": "2026-12-20T12:35:19Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N2520/26 NOTAMN\nQ)UWWW/QRTCA/IV/BO/W/000/020/5314N05144E016\nA)UWWW B)2612220500 C)2612271200\nD)DAILY 0500-1200\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 532138N0512331E-531015N0512353E-531656N0520500E-\n         532647N0514508E-532640N0512933E-532204N0512648E-\n         532138N0512331E\n   200M AMSL-400M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 532252N0514916E\n   GND-400M AMSL.\n3. WI CIRCLE RADIUS 1KM CENTRE 531726N0513328E\n   GND-400M AMSL.\nF)GND  G)400M AMSL",
+ "year": 2026
+}
