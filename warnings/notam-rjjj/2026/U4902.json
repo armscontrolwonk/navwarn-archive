@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T00:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.4333,
+   "lon": 144.0833,
+   "radius_nm": 9
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2230/0000",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T22:30:00Z",
+  "upper": "5972FT AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4902",
+ "issued_at": "2026-12-21T07:05:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4902",
+ "positions": [
+  [
+   43.48333,
+   144.0
+  ],
+  [
+   43.5,
+   144.13333
+  ],
+  [
+   43.5,
+   144.25
+  ],
+  [
+   43.4,
+   144.21667
+  ],
+  [
+   43.35,
+   144.05
+  ],
+  [
+   43.35,
+   143.93333
+  ],
+  [
+   43.41667,
+   143.91667
+  ],
+  [
+   43.48333,
+   144.0
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4902/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/060/4326N14405E009\nA)RJJJ B)2612212230 C)2612230000\nD)2230/0000\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n432900N1440000E - 433000N1440800E - 433000N1441500E - 432400N1441300E\n- 432100N1440300E - 432100N1435600E - 432500N1435500E -\n432900N1440000E \n(KUSHIRO-SHI, KAWAKAMI-GUN, AKAN-GUN, SHIRANUKA-GUN, ASHORO-GUN,\nABASHIRI-GUN IN HOKKAIDO)\nWT: 1.1KG\nRMK: THIS AREA IS INCLUDED IN HK2-2\nF)SFC G)5972FT AMSL",
+ "year": 2026
+}

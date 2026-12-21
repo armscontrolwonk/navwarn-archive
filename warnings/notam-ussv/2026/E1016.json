@@ -1,0 +1,89 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-29T20:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.1675,
+    "lon": 53.09556,
+    "radius_nm": 0.81
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.1333,
+   "lon": 53.0333,
+   "radius_nm": 5
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0500-2000",
+  "starts_at": "2026-12-24T05:00:00Z",
+  "upper": "700M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-ussv/2026/E1016",
+ "issued_at": "2026-12-21T08:28:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "E1016",
+ "positions": [
+  [
+   57.18,
+   52.95167
+  ],
+  [
+   57.08917,
+   52.92222
+  ],
+  [
+   57.08694,
+   52.95556
+  ],
+  [
+   57.09528,
+   52.97528
+  ],
+  [
+   57.13333,
+   53.01194
+  ],
+  [
+   57.15111,
+   53.06278
+  ],
+  [
+   57.15611,
+   53.11417
+  ],
+  [
+   57.18139,
+   53.13639
+  ],
+  [
+   57.18,
+   52.95167
+  ],
+  [
+   57.1675,
+   53.09556
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "E1016/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/030/5708N05302E005\nA)USSV B)2612240500 C)2612292000\nD)DAILY 0500-2000\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 571048N0525706E-570521N0525520E-570513N0525720E-\n         570543N0525831E-570800N0530043E-570904N0530346E-\n         570922N0530651E-571053N0530811E-571048N0525706E\n   350M AMSL-700M AMSL.\n2. WI CIRCLE RADIUS 1.5KM CENTRE 571003N0530544E\n   GND-700M AMSL.\nF)GND  G)700M AMSL",
+ "year": 2026
+}

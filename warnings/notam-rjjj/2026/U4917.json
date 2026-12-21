@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-22T23:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.4833,
+   "lon": 138.6667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0800/2300",
+  "shape": "polygon",
+  "starts_at": "2027-01-12T08:00:00Z",
+  "upper": "3902FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4917",
+ "issued_at": "2026-12-21T10:13:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4917",
+ "positions": [
+  [
+   35.48602,
+   138.65589
+  ],
+  [
+   35.48531,
+   138.65589
+  ],
+  [
+   35.47863,
+   138.66799
+  ],
+  [
+   35.47386,
+   138.66672
+  ],
+  [
+   35.47394,
+   138.66115
+  ],
+  [
+   35.47712,
+   138.65131
+  ],
+  [
+   35.48299,
+   138.65389
+  ],
+  [
+   35.48442,
+   138.65394
+  ],
+  [
+   35.48602,
+   138.65589
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4917/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/040/3529N13840E002\nA)RJJJ B)2701120800 C)2701222300\nD)0800/2300\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n352909.69N1383921.22E - 352907.12N1383921.22E - 352843.06N1384004.75E\n- 352825.91N1384000.19E - 352826.20N1383940.14E -\n352837.63N1383904.73E - 352858.78N1383914.01E - 352903.90N1383914.20E\n- 352909.69N1383921.22E \n(MINAMITSURU-GUN IN YAMANASHI)\nWT: 1.6KG\nCONTACT INFORMATION: 03-4236-0080\nF)SFC G)3902FT AMSL",
+ "year": 2026
+}

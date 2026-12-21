@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T22:30:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.75,
+   "lon": 143.0167,
+   "radius_nm": 31
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T21:15:00Z",
+  "upper": "3281FT AMSL",
+  "upper_fl": 33
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4906",
+ "issued_at": "2026-12-21T08:14:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4906",
+ "positions": [
+  [
+   43.21667,
+   142.8
+  ],
+  [
+   42.8,
+   142.98333
+  ],
+  [
+   42.53333,
+   143.1
+  ],
+  [
+   42.26667,
+   143.23333
+  ],
+  [
+   42.38333,
+   143.46667
+  ],
+  [
+   43.2,
+   143.25
+  ],
+  [
+   43.13333,
+   143.0
+  ],
+  [
+   43.21667,
+   142.8
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4906/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/033/4245N14301E031\nA)RJJJ B)2612222115 C)2612222230\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n431300N1424800E - 424800N1425900E - 423200N1430600E - 421600N1431400E\n- 422300N1432800E - 431200N1431500E - 430800N1430000E -\n431300N1424800E \n(OBIHIRO-SHI, KATO-GUN, KAMIKAWA-GUN, KASAI-GUN, HIROO-GUN,\nNAKAGAWA-GUN IN HOKKAIDO)\n(EXC TOKACHI CTR,OBIHIRO CTR)\nWT: 1.1KG\nRMK: THIS AREA IS INCLUDED IN\nHK2-1,HK2-2,HK2-4,HK2-5,HK2-13,HK2-14,HK2-7,HK2-9,HK2-11\nF)SFC G)3281FT AMSL",
+ "year": 2026
+}

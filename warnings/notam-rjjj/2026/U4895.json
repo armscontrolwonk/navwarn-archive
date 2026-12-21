@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T22:30:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.75,
+   "lon": 142.8,
+   "radius_nm": 11
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T21:15:00Z",
+  "upper": "10992FT AMSL",
+  "upper_fl": 110
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4895",
+ "issued_at": "2026-12-21T06:37:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4895",
+ "positions": [
+  [
+   42.85,
+   142.63333
+  ],
+  [
+   42.71667,
+   142.6
+  ],
+  [
+   42.65,
+   142.96667
+  ],
+  [
+   42.75,
+   143.0
+  ],
+  [
+   42.85,
+   142.63333
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4895/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/110/4245N14248E011\nA)RJJJ B)2612222115 C)2612222230\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n425100N1423800E - 424300N1423600E - 423900N1425800E - 424500N1430000E\n- 425100N1423800E \n(OBIHIRO-SHI, SARU-GUN, NIIKAPPU-GUN, KASAI-GUN IN HOKKAIDO)\nWT: 1.1KG\nRMK: THIS AREA IS INCLUDED IN HK2-7\nF)SFC G)10992FT AMSL",
+ "year": 2026
+}

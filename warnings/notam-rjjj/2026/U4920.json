@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-22T07:40:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.5667,
+   "lon": 140.75,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2150/0740",
+  "shape": "polygon",
+  "starts_at": "2027-01-17T21:50:00Z",
+  "upper": "2658FT AMSL",
+  "upper_fl": 27
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4920",
+ "issued_at": "2026-12-21T11:40:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4920",
+ "positions": [
+  [
+   37.56944,
+   140.74028
+  ],
+  [
+   37.55722,
+   140.73333
+  ],
+  [
+   37.55861,
+   140.71861
+  ],
+  [
+   37.55056,
+   140.71972
+  ],
+  [
+   37.54778,
+   140.73583
+  ],
+  [
+   37.55528,
+   140.74444
+  ],
+  [
+   37.55694,
+   140.76667
+  ],
+  [
+   37.56889,
+   140.76778
+  ],
+  [
+   37.56944,
+   140.74028
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U4920/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/027/3734N14045E003\nA)RJJJ B)2701172150 C)2701220740\nD)2150/0740\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n373410N1404425E - 373326N1404400E - 373331N1404307E - 373302N1404311E\n- 373252N1404409E - 373319N1404440E - 373325N1404600E -\n373408N1404604E - 373410N1404425E \n(FUTABA-GUN IN FUKUSHIMA)\nWT: 2.1KG\nCONTACT INFORMATION: 090-2988-3675\nRMK: THIS AREA IS INCLUDED IN TH12-3\nF)SFC G)2658FT AMSL",
+ "year": 2026
+}

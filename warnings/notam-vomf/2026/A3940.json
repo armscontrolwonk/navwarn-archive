@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T06:30:00Z",
+ "extra": {
+  "fir": "VOMF",
+  "kind": "exercise",
+  "location": "VOMF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 10.6667,
+   "lon": 81.0333,
+   "radius_nm": 54
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VOMF",
+  "schedule": "22 23 0330-0630",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T03:30:00Z",
+  "upper": "FL400",
+  "upper_fl": 400
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-vomf/2026/A3940",
+ "issued_at": "2026-12-21T10:39:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "A3940",
+ "positions": [
+  [
+   10.16667,
+   80.28333
+  ],
+  [
+   10.16667,
+   81.8
+  ],
+  [
+   11.16667,
+   81.8
+  ],
+  [
+   11.16667,
+   80.28333
+  ],
+  [
+   10.16667,
+   80.28333
+  ]
+ ],
+ "series": "notam-vomf",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE RESERVATION FOR INDIAN AIRFORCE EXER WI THE AREA BOUNDED",
+ "text": "A3940/26 NOTAMN\nQ) VOMF/QWELW/IV/BO/W/000/400/1040N08102E054\nA) VOMF B) 2612220330 C) 2612230630\nD) 22 23 0330-0630\nE) AIRSPACE RESERVATION FOR INDIAN AIRFORCE EXER WI THE AREA BOUNDED\nBY\nTHE COORD:\n1010N 08017E-\n1010N 08148E-\n1110N 08148E-\n1110N 08017E-\n1010N 08017E\n\nTHE FLW ATS ROUTES/SEGMENTS NOT AVBL:\n1. T3   NOT AVBL BTN BEBOK-ADKIT. NO ALTN RTE\n2. N564 NOT AVBL BTN AKMIL-DUGOS. NO ALTN RTE\n3. N563 NOT AVBL BTN AKMIL-ADKIT. NO ALTN RTE\nF) SFC G) FL400",
+ "year": 2026
+}

@@ -1,0 +1,81 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T06:30:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 46.82806,
+    "lon": 142.85972,
+    "radius_nm": 0.05
+   }
+  ],
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 46.8167,
+   "lon": 142.8667,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "DAILY 0000-0630",
+  "starts_at": "2026-12-23T00:00:00Z",
+  "upper": "150M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-uhhh/2026/Y1619",
+ "issued_at": "2026-12-21T12:48:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "Y1619",
+ "positions": [
+  [
+   46.86167,
+   142.87194
+  ],
+  [
+   46.835,
+   142.915
+  ],
+  [
+   46.79361,
+   142.90389
+  ],
+  [
+   46.77944,
+   142.89194
+  ],
+  [
+   46.77667,
+   142.85444
+  ],
+  [
+   46.81333,
+   142.82833
+  ],
+  [
+   46.86167,
+   142.87194
+  ],
+  [
+   46.82806,
+   142.85972
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1619/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/010/4649N14252E003\nA)UHHH B)2612230000 C)2612250630\nD)DAILY 0000-0630\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 465142N1425219E-465006N1425454E-464737N1425414E-\n         464646N1425331E-464636N1425116E-464848N1424942E-\n         465142N1425219E\n   100M AMSL-150M AMSL.\n2. WI CIRCLE RADIUS 0.1KM CENTRE 464941N1425135E\n   GND-150M AMSL.\nF)GND  G)150M AMSL",
+ "year": 2026
+}

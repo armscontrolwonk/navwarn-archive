@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-21T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.8833,
+   "lon": 141.5,
+   "radius_nm": 4
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "19 2300/0300 20 0400/0800 2300/0300 21 0400/0800",
+  "shape": "polygon",
+  "starts_at": "2027-01-19T23:00:00Z",
+  "upper": "4000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/P6489",
+ "issued_at": "2026-12-21T12:28:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "P6489",
+ "positions": [
+  [
+   42.89722,
+   141.47722
+  ],
+  [
+   42.89028,
+   141.48861
+  ],
+  [
+   42.87361,
+   141.46944
+  ],
+  [
+   42.87611,
+   141.46056
+  ],
+  [
+   42.88389,
+   141.45694
+  ],
+  [
+   42.89722,
+   141.47722
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER WILL BE CONDUCTED WITHIN R-138 SHIMAMATSU",
+ "text": "P6489/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/040/4253N14130E004\nA)RJJJ B)2701192300 C)2701210800\nD)19 2300/0300 20 0400/0800 2300/0300 21 0400/0800\nE)FRNG EXER WILL BE CONDUCTED WITHIN R-138 SHIMAMATSU\n1.WEAPON: 81MORTAR,120MORTAR\n2.AREA: BOUNDED BY FLW POINTS\n425350N1412838E - 425325N1412919E -\n425225N1412810E - 425234N1412738E -\n425302N1412725E - 425350N1412838E\n(ENIWA-SHI IN HOKKAIDO)\n3.RMK: (1)REF AIP PAGE ENR5.1-8\n(2)SOURCE JSDF-G(RJCO)\nF)SFC G)4000FT AMSL",
+ "year": 2026
+}

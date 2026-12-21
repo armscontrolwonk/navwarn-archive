@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T09:00:00Z",
+ "extra": {
+  "fir": "UHMM",
+  "kind": "restricted",
+  "location": "UHMM",
+  "lower": "FL170",
+  "lower_fl": 170,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.2167,
+   "lon": 161.1333,
+   "radius_nm": 48
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHMM",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T23:00:00Z",
+  "upper": "FL210",
+  "upper_fl": 210
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-uhmm/2026/Y1611",
+ "issued_at": "2026-12-21T09:42:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "Y1611",
+ "positions": [
+  [
+   56.81667,
+   160.38333
+  ],
+  [
+   57.91667,
+   160.7
+  ],
+  [
+   57.9,
+   161.4
+  ],
+  [
+   57.81667,
+   161.96667
+  ],
+  [
+   57.81667,
+   162.08333
+  ],
+  [
+   57.66667,
+   162.01667
+  ],
+  [
+   56.76667,
+   161.65
+  ],
+  [
+   56.51667,
+   161.55
+  ]
+ ],
+ "series": "notam-uhmm",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1611/26 NOTAMN\nQ)UHMM/QRTCA/IV/BO/W/170/210/5713N16108E048\nA)UHMM B)2612212300 C)2612220900\nE)AIRSPACE CLSD AS FLW:\n1. WI 5KM EITHER SIDE OF LINE JOINING POINTS:\n   564900N1602300E-575500N1604200E-575400N1612400E.\n   FL170-FL170.\n2. WI 5KM EITHER SIDE OF LINE JOINING POINTS:\n   574900N1615800E-574900N1620500E-574000N1620100E.\n   FL210-FL210.\n3. WI 5KM EITHER SIDE OF LINE JOINING POINTS:\n   564600N1613900E-563100N1613300E.\n   FL210-FL210.\nF)FL170  G)FL210",
+ "year": 2026
+}

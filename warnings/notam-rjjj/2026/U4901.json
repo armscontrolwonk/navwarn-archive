@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T00:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.5167,
+   "lon": 144.5,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2230/0000",
+  "shape": "polygon",
+  "starts_at": "2026-12-21T22:30:00Z",
+  "upper": "2100FT AMSL",
+  "upper_fl": 21
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-rjjj/2026/U4901",
+ "issued_at": "2026-12-21T07:05:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "U4901",
+ "positions": [
+  [
+   43.56111,
+   144.62778
+  ],
+  [
+   43.48333,
+   144.65
+  ],
+  [
+   43.53333,
+   144.33333
+  ],
+  [
+   43.56111,
+   144.62778
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4901/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/021/4331N14430E008\nA)RJJJ B)2612212230 C)2612230000\nD)2230/0000\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n433340N1443740E - 432900N1443900E - 433200N1442000E - 433340N1443740E\n(KAWAKAMI-GUN IN HOKKAIDO)\nWT: 1.1KG\nF)SFC G)2100FT AMSL",
+ "year": 2026
+}

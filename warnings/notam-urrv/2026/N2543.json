@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T16:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 43.40972,
+    "lon": 43.58583,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "URRV",
+  "kind": "restricted",
+  "location": "URRV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.4,
+   "lon": 43.5833,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "URRV",
+  "schedule": "DAILY 0700-1600",
+  "starts_at": "2026-12-23T07:00:00Z",
+  "upper": "140M AGL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-21T15:40:25Z",
+ "id": "notam-urrv/2026/N2543",
+ "issued_at": "2026-12-21T06:35:00Z",
+ "last_seen": "2026-12-21T15:40:25Z",
+ "number": "N2543",
+ "positions": [
+  [
+   43.40972,
+   43.58583
+  ]
+ ],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-21T15:43:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 432435N0433509E.",
+ "text": "N2543/26 NOTAMN\nQ)URRV/QRTCA/IV/BO/W/000/999/4324N04335E002\nA)URRV B)2612230700 C)2612251600\nD)DAILY 0700-1600\nE)AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 432435N0433509E.\nF)GND  G)140M AGL",
+ "year": 2026
+}
