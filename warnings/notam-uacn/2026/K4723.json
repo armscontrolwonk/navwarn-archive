@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-22T05:00:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "drone",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.1167,
+   "lon": 71.4,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "UACN",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T02:30:00Z",
+  "upper": "2800FT AMSL",
+  "upper_fl": 28
+ },
+ "first_seen": "2026-12-22T00:45:14Z",
+ "id": "notam-uacn/2026/K4723",
+ "issued_at": "2026-12-21T16:59:00Z",
+ "last_seen": "2026-12-22T00:45:14Z",
+ "number": "K4723",
+ "positions": [
+  [
+   51.12583,
+   71.39389
+  ],
+  [
+   51.12417,
+   71.40444
+  ],
+  [
+   51.11528,
+   71.40111
+  ],
+  [
+   51.11722,
+   71.38972
+  ],
+  [
+   51.12583,
+   71.39389
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-22T00:48:26Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE",
+ "text": "K4723/26 NOTAMN\nQ) UACN/QWULW/IV/BO /W /000/028/5107N07124E001\nA) UACN B) 2612220230 C) 2612220500\nE) UNMANNED ACFT WILL TAKE PLACE\nAREA BOUNDED BY:\n510733N 0712338E - 510727N 0712416E - 510655N 0712404E - 510702N \n0712323E - 510733N 0712338E.\nF) GND G) 2800FT AMSL",
+ "year": 2026
+}
