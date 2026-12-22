@@ -1,0 +1,58 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T15:20:00Z",
+ "extra": {
+  "fir": "UAII",
+  "kind": "restricted",
+  "location": "UAII",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.45,
+   "lon": 69.1667,
+   "radius_nm": 11
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UAII",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T14:40:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-22T23:15:10Z",
+ "id": "notam-uaii/2026/C8759",
+ "issued_at": "2026-12-22T17:43:00Z",
+ "last_seen": "2026-12-22T23:15:10Z",
+ "number": "C8759",
+ "positions": [
+  [
+   42.3875,
+   69.37111
+  ],
+  [
+   42.60278,
+   69.13389
+  ],
+  [
+   42.30639,
+   69.04417
+  ],
+  [
+   42.3875,
+   69.37111
+  ]
+ ],
+ "series": "notam-uaii",
+ "source": {
+  "fetched_at": "2026-12-22T23:18:40Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "C8759/26 NOTAMN\nQ) UAII/QRTCA/IV/BO /W /000/030/4227N06910E011\nA) UAII B) 2612231440 C) 2612231520\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nAREA BOUNDED BY:\n422315N 0692216E - 423610N 0690802E - 421823N 0690239E - \n422315N 0692216E\nF) GND G) 3000FT AMSL",
+ "year": 2026
+}

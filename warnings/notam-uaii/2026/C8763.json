@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T10:20:00Z",
+ "extra": {
+  "fir": "UAII",
+  "kind": "restricted",
+  "location": "UAII",
+  "lower": "FL240",
+  "lower_fl": 240,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 43.6667,
+   "lon": 73.05,
+   "radius_nm": 88
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UAII",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T06:40:00Z",
+  "upper": "FL290",
+  "upper_fl": 290
+ },
+ "first_seen": "2026-12-22T23:15:10Z",
+ "id": "notam-uaii/2026/C8763",
+ "issued_at": "2026-12-22T20:19:00Z",
+ "last_seen": "2026-12-22T23:15:10Z",
+ "number": "C8763",
+ "positions": [
+  [
+   43.37611,
+   74.2825
+  ],
+  [
+   43.28389,
+   73.51611
+  ],
+  [
+   42.76278,
+   73.20833
+  ],
+  [
+   43.06306,
+   71.25028
+  ],
+  [
+   43.41167,
+   71.25528
+  ],
+  [
+   43.92028,
+   73.63806
+  ],
+  [
+   44.22556,
+   74.86861
+  ],
+  [
+   43.73361,
+   74.18
+  ],
+  [
+   43.37611,
+   74.2825
+  ]
+ ],
+ "series": "notam-uaii",
+ "source": {
+  "fetched_at": "2026-12-22T23:18:40Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "C8763/26 NOTAMN\nQ) UAII/QRMCA/IV/BO /W /240/290/4340N07303E088\nA) UAII B) 2612230640 C) 2612231020\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n432234N 0741657E - 431702N 0733058E - 424546N 0731230E - 430347N \n0711501E - 432442N 0711519E - 435513N 0733817E - 441332N 0745207E - \n434401N 0741048E - 432234N 0741657E\nF) FL240 G) FL290",
+ "year": 2026
+}
