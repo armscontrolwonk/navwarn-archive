@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-21T14:15:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "15000FT AMSL",
+  "lower_fl": 150,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.6333,
+   "lon": 31.9333,
+   "radius_nm": 33
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "1115-1415",
+  "shape": "polygon",
+  "starts_at": "2027-01-11T11:15:00Z",
+  "upper": "25000FT AMSL",
+  "upper_fl": 250
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-ltaa/2026/A5920",
+ "issued_at": "2026-12-22T10:51:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "A5920",
+ "positions": [
+  [
+   38.91667,
+   32.43333
+  ],
+  [
+   39.16139,
+   32.00111
+  ],
+  [
+   39.04111,
+   31.63528
+  ],
+  [
+   38.52472,
+   31.30667
+  ],
+  [
+   38.11972,
+   31.8825
+  ],
+  [
+   38.91667,
+   32.43333
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TRAINING FLIGHT WILL TAKE PLACE WI : 385500N0322600E ",
+ "text": "A5920/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /150/250/3838N03156E033\nA) LTAA B) 2701111115 C) 2701211415\nD) 1115-1415\nE) TRAINING FLIGHT WILL TAKE PLACE WI : 385500N0322600E \n390941N0320004E 390228N0313807E 383129N0311824E 380711N0315257E \n385500N0322600E\nF) 15000FT AMSL G) 25000FT AMSL",
+ "year": 2026
+}

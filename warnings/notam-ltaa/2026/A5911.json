@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T14:15:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "21000FT AMSL",
+  "lower_fl": 210,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.5667,
+   "lon": 32.45,
+   "radius_nm": 51
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "schedule": "1115-1415",
+  "shape": "polygon",
+  "starts_at": "2027-01-19T11:15:00Z",
+  "upper": "24000FT AMSL",
+  "upper_fl": 240
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-ltaa/2026/A5911",
+ "issued_at": "2026-12-22T09:07:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "A5911",
+ "positions": [
+  [
+   37.21667,
+   33.1
+  ],
+  [
+   37.1,
+   33.25
+  ],
+  [
+   36.01056,
+   31.92944
+  ],
+  [
+   36.01861,
+   31.67806
+  ],
+  [
+   37.21667,
+   33.1
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "EXERCISE WILL TAKE PLACE WI: 371300N0330600E 370600N0331500E ",
+ "text": "A5911/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /210/240/3634N03227E051\nA) LTAA B) 2701191115 C) 2701201415\nD) 1115-1415\nE) EXERCISE WILL TAKE PLACE WI: 371300N0330600E 370600N0331500E \n360038N0315546E 360107N0314041E 371300N0330600E\nF) 21000FT AMSL G) 24000FT AMSL",
+ "year": 2026
+}

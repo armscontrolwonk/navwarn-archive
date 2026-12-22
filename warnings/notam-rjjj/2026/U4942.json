@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T04:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.9667,
+   "lon": 134.6,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0100/0400",
+  "shape": "polygon",
+  "starts_at": "2026-12-24T01:00:00Z",
+  "upper": "1936FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-rjjj/2026/U4942",
+ "issued_at": "2026-12-22T08:20:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "U4942",
+ "positions": [
+  [
+   34.96472,
+   134.59389
+  ],
+  [
+   34.96389,
+   134.59361
+  ],
+  [
+   34.96333,
+   134.59417
+  ],
+  [
+   34.96306,
+   134.59417
+  ],
+  [
+   34.96222,
+   134.59667
+  ],
+  [
+   34.96111,
+   134.59806
+  ],
+  [
+   34.9625,
+   134.59861
+  ],
+  [
+   34.96361,
+   134.59861
+  ],
+  [
+   34.96472,
+   134.59389
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4942/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/020/3458N13436E001\nA)RJJJ B)2612240100 C)2612250400\nD)0100/0400\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n345753N1343538E - 345750N1343537E - 345748N1343539E - 345747N1343539E\n- 345744N1343548E - 345740N1343553E - 345745N1343555E -\n345749N1343555E - 345753N1343538E \n(HIMEJI-SHI IN HYOGO)\nWT: 0.8KG\nRMK: THIS AREA IS INCLUDED IN CK21-2\nF)SFC G)1936FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-10T08:21:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.3667,
+   "lon": 138.5667,
+   "radius_nm": 15
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2157/0821",
+  "shape": "polygon",
+  "starts_at": "2027-01-09T21:57:00Z",
+  "upper": "9922FT AMSL",
+  "upper_fl": 100
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-rjjj/2026/U4934",
+ "issued_at": "2026-12-22T02:31:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "U4934",
+ "positions": [
+  [
+   36.48194,
+   138.31972
+  ],
+  [
+   36.50583,
+   138.765
+  ],
+  [
+   36.26361,
+   138.80556
+  ],
+  [
+   36.17611,
+   138.51944
+  ],
+  [
+   36.31667,
+   138.53028
+  ],
+  [
+   36.37278,
+   138.38806
+  ],
+  [
+   36.48194,
+   138.31972
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4934/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/100/3622N13834E015\nA)RJJJ B)2701092157 C)2702100821\nD)2157/0821\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n362855N1381911E - 363021N1384554E - 361549N1384820E - 361034N1383110E\n- 361900N1383149E - 362222N1382317E - 362855N1381911E \n(UEDA-SHI, KITASAKU-GUN, SAKU-SHI, KOMORO-SHI, TOMI-SHI IN NAGANO,\nAGATSUMA-GUN, TAKASAKI-SHI, ANNAKA-SHI, TOMIOKA-SHI, KANRA-GUN IN\nGUNMA)\nWT: 1KG\nFLT TIME: HJ\nF)SFC G)9922FT AMSL",
+ "year": 2026
+}

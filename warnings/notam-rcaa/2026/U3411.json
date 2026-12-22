@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-28T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "1000FT AMSL",
+  "lower_fl": 10,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 21.6,
+   "lon": 120.6667,
+   "radius_nm": 23
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "6000FT AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-rcaa/2026/U3411",
+ "issued_at": "2026-12-22T02:51:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "U3411",
+ "positions": [
+  [
+   21.45528,
+   120.30139
+  ],
+  [
+   21.82278,
+   120.34472
+  ],
+  [
+   21.73556,
+   121.02917
+  ],
+  [
+   21.40556,
+   121.01278
+  ],
+  [
+   21.45528,
+   120.30139
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3411/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/010/060/2136N12040E023\nA) RCAA\nB) 2612311600 C) 2702281600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261121001101\n2.LCA:XIYU TOWNSHIP, PENGHU COUNTY\n3.THE AREA OVERLAPS PART OF A4 MIL TRAINING AREA AND RCR43, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0917-097885, 0938-927209\n5.AREA AS FLW:\n212719N 1201805E\n214922N 1202041E\n214408N 1210145E\n212420N 1210046E\n212719N 1201805E\nF) 1000FT AMSL G) 6000FT AMSL",
+ "year": 2026
+}

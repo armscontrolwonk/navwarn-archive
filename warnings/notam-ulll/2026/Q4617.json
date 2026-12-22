@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T15:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 61.74778,
+    "lon": 33.12611,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "ULLL",
+  "kind": "restricted",
+  "location": "ULLL",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 61.7333,
+   "lon": 33.1167,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "ULLL",
+  "schedule": "24 25 0700-1500",
+  "starts_at": "2026-12-24T07:00:00Z",
+  "upper": "220M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-ulll/2026/Q4617",
+ "issued_at": "2026-12-22T08:56:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "Q4617",
+ "positions": [
+  [
+   61.74778,
+   33.12611
+  ]
+ ],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 614452N0330734E.",
+ "text": "Q4617/26 NOTAMN\nQ)ULLL/QRTCA/IV/BO/W/000/010/6144N03307E002\nA)ULLL B)2612240700 C)2612251500\nD)24 25 0700-1500\nE)AIRSPACE CLSD WI CIRCLE RADIUS 2KM CENTRE 614452N0330734E.\nF)SFC  G)220M AMSL",
+ "year": 2026
+}

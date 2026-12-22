@@ -1,0 +1,64 @@
+{
+ "cancels": [
+  "notam-ltbb/2026/A4247"
+ ],
+ "expires_at": "2027-03-31T20:59:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "drone",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 40.6167,
+   "lon": 26.6833,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-22T13:41:00Z",
+  "upper": "35000FT AMSL",
+  "upper_fl": 350
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-ltbb/2026/A5939",
+ "issued_at": "2026-12-22T13:45:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "A5939",
+ "positions": [
+  [
+   40.6325,
+   26.53361
+  ],
+  [
+   40.50889,
+   26.60972
+  ],
+  [
+   40.59833,
+   26.83694
+  ],
+  [
+   40.725,
+   26.76306
+  ],
+  [
+   40.6325,
+   26.53361
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE WI AREA: 403757N0263201E ",
+ "text": "A5939/26 NOTAMR A4247/26\nQ) LTBB/QWULW/IV/BO /W /000/350/4037N02641E008\nA) LTBB B) 2612221341 C) 2703312059\nE) UNMANNED ACFT WILL TAKE PLACE WI AREA: 403757N0263201E \n403032N0263635E 403554N0265013E 404330N0264547E 403757N0263201E\nF) SFC G) 35000FT AMSL",
+ "year": 2026
+}

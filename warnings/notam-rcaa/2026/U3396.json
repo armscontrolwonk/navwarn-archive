@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-28T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.6167,
+   "lon": 119.4,
+   "radius_nm": 9
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-rcaa/2026/U3396",
+ "issued_at": "2026-12-22T02:36:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "U3396",
+ "positions": [
+  [
+   23.57722,
+   119.25778
+  ],
+  [
+   23.60889,
+   119.28111
+  ],
+  [
+   23.66861,
+   119.53278
+  ],
+  [
+   23.63333,
+   119.52333
+  ],
+  [
+   23.57722,
+   119.25778
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3396/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/010/2337N11924E009\nA) RCAA\nB) 2612311600 C) 2702281600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261208003302\n2.LCA:XIYU TOWNSHIP, PENGHU COUNTY\n3.THE AREA OVERLAPS RCR39, ACFT ARE CTN ADZ.\n4.COOR TEL:0917-097885, 0938-927209\n5.AREA AS FLW:\n233438N 1191528E\n233632N 1191652E\n234007N 1193158E\n233800N 1193124E\n233438N 1191528E\nF) SFC G) 1000FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,48 @@
+{
+ "cancels": [
+  "notam-ltbb/2026/A5831"
+ ],
+ "expires_at": "2026-12-25T17:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "exercise",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 38.6333,
+   "lon": 26.65,
+   "radius_nm": 6
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTBB",
+  "schedule": "DEC 22 0800-1700, 23-25 0300-1700",
+  "starts_at": "2026-12-22T08:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-ltbb/2026/A5904",
+ "issued_at": "2026-12-22T08:19:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "A5904",
+ "positions": [
+  [
+   38.63306,
+   26.65528
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "SEARCH AND RESQUE WILL TAKE PLACE WI : ",
+ "text": "A5904/26 NOTAMR A5831/26\nQ) LTBB/QWELW/IV/BO /W /000/010/3838N02639E006\nA) LTBB B) 2612220800 C) 2612251700\nD) DEC 22 0800-1700, 23-25 0300-1700\nE) SEARCH AND RESQUE WILL TAKE PLACE WI : \nCENTERED ON 383759N0263919E WITH RADIUS 5.5NM\nF) SFC G) 1000FT AMSL",
+ "year": 2026
+}

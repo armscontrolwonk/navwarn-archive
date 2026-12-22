@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-23T23:59:00Z",
+ "extra": {
+  "fir": "LRBB",
+  "kind": "drone",
+  "location": "LRBB",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 45.7833,
+   "lon": 28.05,
+   "radius_nm": 22
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LRBB",
+  "shape": "polygon",
+  "starts_at": "2026-12-23T00:00:00Z",
+  "upper": "1000FT AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-22T14:15:46Z",
+ "id": "notam-lrbb/2026/D7518",
+ "issued_at": "2026-12-22T13:23:00Z",
+ "last_seen": "2026-12-22T14:15:46Z",
+ "number": "D7518",
+ "positions": [
+  [
+   46.10472,
+   28.12222
+  ],
+  [
+   46.11806,
+   27.98611
+  ],
+  [
+   45.48806,
+   27.98722
+  ],
+  [
+   45.43528,
+   28.11222
+  ],
+  [
+   45.46889,
+   28.20639
+  ],
+  [
+   46.10472,
+   28.12222
+  ]
+ ],
+ "series": "notam-lrbb",
+ "source": {
+  "fetched_at": "2026-12-22T14:18:34Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "NAVIGATION WARNING.",
+ "text": "D7518/26 NOTAMN\nQ) LRBB/QWULW/IV/BO /W /000/010/4547N02803E022\nA) LRBB B) 2612230000 C) 2612232359\nE) NAVIGATION WARNING.\n   UNMANNED ACFT FLT WILL TAKE PLACE INTO THE FLW AREA:\n   460617N0280720E-460705N0275910E-452917N0275914E-452607N0280644E\n   452808N0281223E-460617N0280720E\n   EXCEPT CHISINAU FIR\nF) GND G) 1000FT AMSL",
+ "year": 2026
+}
