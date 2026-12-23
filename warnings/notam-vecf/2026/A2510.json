@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T10:30:00Z",
+ "extra": {
+  "fir": "VECF",
+  "kind": "exercise",
+  "location": "VECF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 20.8833,
+   "lon": 87.8,
+   "radius_nm": 71
+  },
+  "qcode": "QWELW",
+  "queried_fir": "VECF",
+  "schedule": "0430-0630 0830-1030",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T04:30:00Z",
+  "upper": "UNL",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-23T23:10:08Z",
+ "id": "notam-vecf/2026/A2510",
+ "issued_at": "2026-12-23T15:44:00Z",
+ "last_seen": "2026-12-23T23:10:08Z",
+ "number": "A2510",
+ "positions": [
+  [
+   21.15889,
+   86.825
+  ],
+  [
+   19.97861,
+   88.16889
+  ],
+  [
+   21.0425,
+   88.83556
+  ],
+  [
+   21.55278,
+   87.26833
+  ],
+  [
+   21.15889,
+   86.825
+  ]
+ ],
+ "series": "notam-vecf",
+ "source": {
+  "fetched_at": "2026-12-23T23:13:42Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AERIAL ACT INPR WI AREA BOUNDED BY COORD:",
+ "text": "A2510/26 NOTAMN\nQ) VECF/QWELW/IV/NBO/W/000/999/2053N08748E071\nA) VECF B) 2612290430 C) 2612311030\nD) 0430-0630 0830-1030\nE) AERIAL ACT INPR WI AREA BOUNDED BY COORD:\nPOINT A-210932.00N 0864930.00E\nPOINT B-195843.00N 0881008.00E\nPOINT C-210233.00N 0885008.00E\nPOINT D-213310.00N 0871606.00E\nTHEN ALONG THE COASTLINE TO\nPOINT A-210932.00N 0864930.00E.EXC COMMON AREA OF VED 53.\nNO OVER FLY ACT IS APPROVED WI THE ABV MENTIONED DNG AREA.\nDRG THE HR OF ACT, THE FLW ATS RTE/SEGMENTS ARE RERTE/NOT AVBL IN\nKOLKATA FIR:\n1. Q10 NOT AVBL BTN BIXON AND CEA.\n2. Q11 NOT AVBL BTN CEA AND SURUP.\n3. A465 NOT AVBL BTN LEGOS AND PALKO. ALTN RTE:\nCEA-G450-JJS-DCT-JRS-DCT-VVZ. (BIDIRECTIONAL)\n4. W41 NOT AVBL BTN LEGOS AND KAKID. ALTN RTE:\nCEA-G450-JJS-DCT-JRS-W50-BBS. (BIDIRECTIONAL)\n5. W111 NOT AVBL BTN VETED AND BUBKO.\n6. M773 NOT AVBL BTN BUBKO AND LEGOS. ALTN RTE FOR M770:\nDABEN-DCT-DOPID-Q26-CEA. (BIDIRECTIONAL)\nF) SFC G) UNL",
+ "year": 2026
+}

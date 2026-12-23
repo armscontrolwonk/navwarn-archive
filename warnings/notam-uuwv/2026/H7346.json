@@ -1,0 +1,61 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T19:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.51472,
+    "lon": 34.99222,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.6833,
+   "lon": 34.9833,
+   "radius_nm": 11
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "schedule": "28-30 0600-1900",
+  "starts_at": "2026-12-28T06:00:00Z",
+  "upper": "1700M AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2026-12-23T23:10:08Z",
+ "id": "notam-uuwv/2026/H7346",
+ "issued_at": "2026-12-23T17:41:00Z",
+ "last_seen": "2026-12-23T23:10:08Z",
+ "number": "H7346",
+ "positions": [
+  [
+   56.51472,
+   34.99222
+  ],
+  [
+   56.51472,
+   35.0
+  ],
+  [
+   56.86278,
+   34.97861
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-23T23:13:42Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "H7346/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/060/5641N03459E011\nA)UUWV B)2612280600 C)2612301900\nD)28-30 0600-1900\nE)AIRSPACE CLSD AS FLW:\n1. WI CIRCLE RADIUS 1KM CENTRE 563053N0345932E\n   SFC-1000M AMSL.\n2. WI 1.5KM EITHER SIDE OF LINE JOINING POINTS:\n   563053N0350000E-565146N0345843E.\n   1000M AMSL-1700M AMSL.\nF)SFC  G)1700M AMSL",
+ "year": 2026
+}

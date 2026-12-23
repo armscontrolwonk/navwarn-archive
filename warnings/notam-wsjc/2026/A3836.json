@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T11:00:00Z",
+ "extra": {
+  "fir": "WSJC",
+  "kind": "drone",
+  "location": "WSJC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 1.35,
+   "lon": 104.15,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WSJC",
+  "schedule": "DEC 31 2300-2359 JAN 01-31 0000-1100 2300-2359, FEB 01-28 0000-1100 2300-2359, MAR 01-30 0000-1100 2300-2359 31 0000-1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T23:00:00Z",
+  "upper": "500FT AMSL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-23T23:10:08Z",
+ "id": "notam-wsjc/2026/A3836",
+ "issued_at": "2026-12-23T14:35:00Z",
+ "last_seen": "2026-12-23T23:10:08Z",
+ "number": "A3836",
+ "positions": [
+  [
+   1.37917,
+   104.11778
+  ],
+  [
+   1.38333,
+   104.18194
+  ],
+  [
+   1.35333,
+   104.18306
+  ],
+  [
+   1.33528,
+   104.13972
+  ],
+  [
+   1.32444,
+   104.12944
+  ],
+  [
+   1.32917,
+   104.11917
+  ],
+  [
+   1.34694,
+   104.13111
+  ],
+  [
+   1.35889,
+   104.11694
+  ],
+  [
+   1.37917,
+   104.11778
+  ]
+ ],
+ "series": "notam-wsjc",
+ "source": {
+  "fetched_at": "2026-12-23T23:13:42Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI FLW COORD",
+ "text": "A3836/26 NOTAMN\nQ)WSJC/QWULW/IV/BO/W/000/005/0121N10409E003\nA)WSJC B)2612312300 C)2703311100\nD)DEC 31 2300-2359 JAN 01-31 0000-1100 2300-2359, FEB 01-28 0000-1100\n2300-2359, MAR 01-30 0000-1100 2300-2359 31 0000-1100 \nE)UA ACT WILL TAKE PLACE WI FLW COORD\n012245N1040704E-012300N1041055E-012112N1041059E-012007N1040823E-\n011928N1040746E-011945N1040709E-012049N1040752E-012132N1040701E-\n012245N1040704E\nF)SFC G)500FT AMSL",
+ "year": 2026
+}
