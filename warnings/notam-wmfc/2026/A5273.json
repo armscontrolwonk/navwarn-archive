@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T11:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 1.35,
+   "lon": 104.15,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 2300-1100",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T23:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-wmfc/2026/A5273",
+ "issued_at": "2026-12-23T08:40:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "A5273",
+ "positions": [
+  [
+   1.37917,
+   104.11778
+  ],
+  [
+   1.38333,
+   104.18194
+  ],
+  [
+   1.35333,
+   104.18306
+  ],
+  [
+   1.33528,
+   104.13972
+  ],
+  [
+   1.32444,
+   104.12944
+  ],
+  [
+   1.32917,
+   104.11917
+  ],
+  [
+   1.34694,
+   104.13111
+  ],
+  [
+   1.35889,
+   104.11694
+  ],
+  [
+   1.37917,
+   104.11778
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI FLW COORDS :",
+ "text": "A5273/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/005/0121N10409E002\nA) WMFC B) 2612312300 C) 2703311100 \nD) DLY 2300-1100\nE) UA ACT WILL TAKE PLACE WI FLW COORDS :\n   012245.00N 1040704.00E - 012300.00N 1041055.00E - \n   012112.00N 1041059.00E - 012007.00N 1040823.00E -\n   011928.00N 1040746.00E - 011945.00N 1040709.00E - \n   012049.00N 1040752.00E - 012132.00N 1040701.00E -\n   012245.00N 1040704.00E \n   (CENTRAL EMERGENCY AND FIRE SERVICES\n   PENGERANG INTEGRATED COMPLEX)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

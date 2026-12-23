@@ -1,0 +1,50 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T13:00:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 66.0833,
+   "lon": 76.6667,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0800-1300",
+  "starts_at": "2026-12-24T08:00:00Z",
+  "upper": "240M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-ustv/2026/E1200",
+ "issued_at": "2026-12-23T07:26:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "E1200",
+ "positions": [
+  [
+   66.08056,
+   76.63611
+  ],
+  [
+   66.08417,
+   76.68417
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.31KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "E1200/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6605N07640E001\nA)USTV B)2612240800 C)2612251300\nD)DAILY 0800-1300\nE)AIRSPACE CLSD WI 0.31KM EITHER SIDE OF LINE JOINING POINTS:\n660450N0763810E-660503N0764103E.\nF)SFC  G)240M AMSL",
+ "year": 2026
+}

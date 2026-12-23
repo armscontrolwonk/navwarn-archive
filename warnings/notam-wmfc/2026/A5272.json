@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-08T10:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 6.5167,
+   "lon": 100.2833,
+   "radius_nm": 8
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 0000-1000",
+  "shape": "polygon",
+  "starts_at": "2027-03-02T00:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-wmfc/2026/A5272",
+ "issued_at": "2026-12-23T08:35:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "A5272",
+ "positions": [
+  [
+   6.66472,
+   100.32222
+  ],
+  [
+   6.62556,
+   100.26611
+  ],
+  [
+   6.47333,
+   100.25389
+  ],
+  [
+   6.38639,
+   100.29
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE ALONG THE FLW COORD:",
+ "text": "A5272/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/007/0631N10017E008\nA) WMFC B) 2703020000 C) 2703081000 \nD) DLY 0000-1000\nE) UA ACT WILL TAKE PLACE ALONG THE FLW COORD:\n   063953.00N 1001920.00E - 063732.00N 1001558.00E -\n   062824.00N 1001514.00E - 062311.00N 1001724.00E \n   (PERLIS)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

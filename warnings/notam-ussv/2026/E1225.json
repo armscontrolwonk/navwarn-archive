@@ -1,0 +1,83 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-29T12:00:00Z",
+ "extra": {
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 59.1,
+   "lon": 60.4,
+   "radius_nm": 15
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0400-1200",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T04:00:00Z",
+  "upper": "400M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-ussv/2026/E1225",
+ "issued_at": "2026-12-23T11:51:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "E1225",
+ "positions": [
+  [
+   58.85167,
+   60.37139
+  ],
+  [
+   58.90472,
+   60.3975
+  ],
+  [
+   58.98667,
+   60.51806
+  ],
+  [
+   59.0375,
+   60.51944
+  ],
+  [
+   59.07889,
+   60.49778
+  ],
+  [
+   59.09,
+   60.46806
+  ],
+  [
+   59.15222,
+   60.44722
+  ],
+  [
+   59.21167,
+   60.4425
+  ],
+  [
+   59.24611,
+   60.45611
+  ],
+  [
+   59.33889,
+   60.44556
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.5KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "E1225/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5906N06024E015\nA)USSV B)2612250400 C)2612291200\nD)DAILY 0400-1200\nE)AIRSPACE CLSD WI 0.5KM EITHER SIDE OF LINE JOINING POINTS:\n585106N0602217E-585417N0602351E-585912N0603105E-590215N0603110E-\n590444N0602952E-590524N0602805E-590908N0602650E-591242N0602633E-\n591446N0602722E-592020N0602644E.\nF)GND  G)400M AMSL",
+ "year": 2026
+}

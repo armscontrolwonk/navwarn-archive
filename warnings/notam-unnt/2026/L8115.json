@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T05:30:00Z",
+ "extra": {
+  "fir": "UNNT",
+  "kind": "restricted",
+  "location": "UNNT",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 53.3333,
+   "lon": 83.8,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UNNT",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T04:30:00Z",
+  "upper": "260M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-unnt/2026/L8115",
+ "issued_at": "2026-12-23T12:42:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "L8115",
+ "positions": [
+  [
+   53.32694,
+   83.79639
+  ],
+  [
+   53.33,
+   83.79917
+  ],
+  [
+   53.33056,
+   83.80222
+  ],
+  [
+   53.32861,
+   83.80417
+  ],
+  [
+   53.32806,
+   83.8075
+  ],
+  [
+   53.32472,
+   83.80361
+  ],
+  [
+   53.32694,
+   83.79639
+  ]
+ ],
+ "series": "notam-unnt",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "L8115/26 NOTAMN\nQ)UNNT/QRTCA/IV/BO/W/000/010/5320N08348E001\nA)UNNT B)2612250430 C)2612250530\nE)AIRSPACE CLSD WI AREA:\n531937N0834747E-531948N0834757E-531950N0834808E-531943N0834815E-\n531941N0834827E-531929N0834813E-531937N0834747E.\nF)GND  G)260M AMSL",
+ "year": 2026
+}

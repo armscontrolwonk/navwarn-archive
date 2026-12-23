@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T15:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 44.27556,
+    "lon": 76.71944,
+    "radius_nm": 10.7
+   }
+  ],
+  "fir": "UAAA",
+  "kind": "restricted",
+  "location": "UAAA",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 44.2833,
+   "lon": 76.7167,
+   "radius_nm": 11
+  },
+  "qcode": "QRPCA",
+  "queried_fir": "UAAA",
+  "schedule": "DAILY 0300-1500",
+  "starts_at": "2026-12-25T03:00:00Z",
+  "upper": "7000FT AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-23T13:58:20Z",
+ "id": "notam-uaaa/2026/A8346",
+ "issued_at": "2026-12-23T12:37:00Z",
+ "last_seen": "2026-12-23T13:58:20Z",
+ "number": "A8346",
+ "positions": [
+  [
+   44.27556,
+   76.71944
+  ]
+ ],
+ "series": "notam-uaaa",
+ "source": {
+  "fetched_at": "2026-12-23T14:02:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "PROHIBITED AREA ACTIVATED RADIUS 10.7 NM CENTER 441632N 0764310E",
+ "text": "A8346/26 NOTAMN\nQ) UAAA/QRPCA/IV/NBO/W /000/070/4417N07643E011\nA) UAAA B) 2612250300 C) 2612301500\nD) DAILY 0300-1500\nE) PROHIBITED AREA ACTIVATED RADIUS 10.7 NM CENTER 441632N 0764310E\nF) GND G) 7000FT AMSL",
+ "year": 2026
+}
