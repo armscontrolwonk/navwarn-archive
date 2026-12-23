@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 57.98333,
+    "lon": 59.96778,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "USSV",
+  "kind": "restricted",
+  "location": "USSV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.9833,
+   "lon": 59.9667,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0500-1100",
+  "starts_at": "2026-12-24T05:00:00Z",
+  "upper": "400M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-23T06:11:16Z",
+ "id": "notam-ussv/2026/E1173",
+ "issued_at": "2026-12-23T04:46:00Z",
+ "last_seen": "2026-12-23T06:11:16Z",
+ "number": "E1173",
+ "positions": [
+  [
+   57.98333,
+   59.96778
+  ]
+ ],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-23T06:14:26Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 575900N0595804E.",
+ "text": "E1173/26 NOTAMN\nQ)USSV/QRTCA/IV/BO/W/000/020/5759N05958E001\nA)USSV B)2612240500 C)2612251100\nD)DAILY 0500-1100\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 575900N0595804E.\nF)GND  G)400M AMSL",
+ "year": 2026
+}

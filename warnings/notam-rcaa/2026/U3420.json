@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-01T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.6167,
+   "lon": 120.5833,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T16:00:00Z",
+  "upper": "1600FT AMSL",
+  "upper_fl": 16
+ },
+ "first_seen": "2026-12-23T06:11:16Z",
+ "id": "notam-rcaa/2026/U3420",
+ "issued_at": "2026-12-23T02:59:00Z",
+ "last_seen": "2026-12-23T06:11:16Z",
+ "number": "U3420",
+ "positions": [
+  [
+   23.62361,
+   120.5775
+  ],
+  [
+   23.62083,
+   120.58278
+  ],
+  [
+   23.61528,
+   120.57833
+  ],
+  [
+   23.61861,
+   120.57361
+  ],
+  [
+   23.62361,
+   120.5775
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-23T06:14:26Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3420/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/016/2337N12035E001\nA) RCAA\nB) 2612291600 C) 2701011600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261209000901\n2.LCA:GUKENG TOWNSHIP, YUNLIN COUNTY\n3.THE AREA OVERLAPS PART OF AREA TWO MIL TRAINING AREA (WEST) \n  AND PART OF VFR CORRIDOR C35, ACFT ARE CTN ADZ.\n4.COOR TEL:0900-180228, 0935-179101\n5.AREA AS FLW:\n233725N 1203439E\n233715N 1203458E\n233655N 1203442E\n233707N 1203425E\n233725N 1203439E\nF) SFC G) 1600FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-14T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.1333,
+   "lon": 120.2667,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T16:00:00Z",
+  "upper": "2400FT AMSL",
+  "upper_fl": 24
+ },
+ "first_seen": "2026-12-23T06:11:16Z",
+ "id": "notam-rcaa/2026/U3422",
+ "issued_at": "2026-12-23T03:04:00Z",
+ "last_seen": "2026-12-23T06:11:16Z",
+ "number": "U3422",
+ "positions": [
+  [
+   23.13,
+   120.28306
+  ],
+  [
+   23.12278,
+   120.25444
+  ],
+  [
+   23.10972,
+   120.26417
+  ],
+  [
+   23.10167,
+   120.24667
+  ],
+  [
+   23.13083,
+   120.2275
+  ],
+  [
+   23.15472,
+   120.27194
+  ],
+  [
+   23.13,
+   120.28306
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-23T06:14:26Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3422/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/024/2308N12016E003\nA) RCAA\nB) 2612291600 C) 2702141600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261204001201\n2.LCA:SHANHUA DISTRICT, TAINAN CITY\n3.THE AREA OVERLAPS PART OF GUEIREN MIL TRAINING AREA \n  AND PART OF VFR CORRIDOR C13, ACFT ARE CTN ADZ.\n4.COOR TEL:0921-787001, 0912-218136\n5.AREA AS FLW:\n230748N 1201659E\n230722N 1201516E\n230635N 1201551E\n230606N 1201448E\n230751N 1201339E\n230917N 1201619E\n230748N 1201659E\nF) SFC G) 2400FT AMSL",
+ "year": 2026
+}
