@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T17:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.5,
+   "lon": 133.8,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0300/1700",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T03:00:00Z",
+  "upper": "1018FT AMSL",
+  "upper_fl": 11
+ },
+ "first_seen": "2026-12-24T06:18:04Z",
+ "id": "notam-rjjj/2026/U4967",
+ "issued_at": "2026-12-24T02:22:00Z",
+ "last_seen": "2026-12-24T06:18:04Z",
+ "number": "U4967",
+ "positions": [
+  [
+   34.50111,
+   133.80139
+  ],
+  [
+   34.49972,
+   133.80111
+  ],
+  [
+   34.49833,
+   133.80194
+  ],
+  [
+   34.49917,
+   133.80222
+  ],
+  [
+   34.49944,
+   133.8025
+  ],
+  [
+   34.49972,
+   133.80222
+  ],
+  [
+   34.50111,
+   133.80139
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-24T06:21:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4967/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/011/3430N13348E001\nA)RJJJ B)2612290300 C)2612311700\nD)0300/1700\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n343004N1334805E - 342959N1334804E - 342954N1334807E - 342957N1334808E\n- 342958N1334809E - 342959N1334808E - 343004N1334805E \n(KURASHIKI-SHI IN OKAYAMA)\nWT: 0.6KG\nNUMBER:1000\nF)SFC G)1018FT AMSL",
+ "year": 2026
+}

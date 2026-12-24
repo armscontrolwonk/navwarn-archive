@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-22T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.0667,
+   "lon": 121.3667,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T16:00:00Z",
+  "upper": "2900FT AMSL",
+  "upper_fl": 29
+ },
+ "first_seen": "2026-12-24T06:18:04Z",
+ "id": "notam-rcaa/2026/U3428",
+ "issued_at": "2026-12-24T02:16:00Z",
+ "last_seen": "2026-12-24T06:18:04Z",
+ "number": "U3428",
+ "positions": [
+  [
+   25.10861,
+   121.39222
+  ],
+  [
+   25.01556,
+   121.38833
+  ],
+  [
+   25.01111,
+   121.34111
+  ],
+  [
+   25.04806,
+   121.30667
+  ],
+  [
+   25.10333,
+   121.37194
+  ],
+  [
+   25.10861,
+   121.39222
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-24T06:21:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3428/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/029/2504N12122E004\nA) RCAA\nB) 2612301600 C) 2702221600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261207001904\n2.LCA:GUISHAN DISTRICT, TAOYUAN CITY\n3.COOR TEL:0937-577492, 0912-218136\n4.AREA AS FLW:\n250631N 1212332E\n250056N 1212318E\n250040N 1212028E\n250253N 1211824E\n250612N 1212219E\n250631N 1212332E\nF) SFC G) 2900FT AMSL",
+ "year": 2026
+}

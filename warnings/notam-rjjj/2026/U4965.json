@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T06:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.1833,
+   "lon": 136.6167,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2027-01-15T04:00:00Z",
+  "upper": "1805FT AMSL",
+  "upper_fl": 19
+ },
+ "first_seen": "2026-12-24T06:18:04Z",
+ "id": "notam-rjjj/2026/U4965",
+ "issued_at": "2026-12-24T00:55:00Z",
+ "last_seen": "2026-12-24T06:18:04Z",
+ "number": "U4965",
+ "positions": [
+  [
+   35.18778,
+   136.60333
+  ],
+  [
+   35.18139,
+   136.60694
+  ],
+  [
+   35.18556,
+   136.61917
+  ],
+  [
+   35.19111,
+   136.61556
+  ],
+  [
+   35.19278,
+   136.60944
+  ],
+  [
+   35.19056,
+   136.6025
+  ],
+  [
+   35.18778,
+   136.60333
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-24T06:21:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4965/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/019/3511N13637E002\nA)RJJJ B)2701150400 C)2701150600\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n351116N1363612E - 351053N1363625E - 351108N1363709E - 351128N1363656E\n- 351134N1363634E - 351126N1363609E - 351116N1363612E \n(KAIZU-SHI IN GIFU)\nWT: 1.1KG\nRMK: THIS AREA IS INCLUDED IN CK1-2-2\nF)SFC G)1805FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-28T16:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.3167,
+   "lon": 121.35,
+   "radius_nm": 6
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "1200FT AMSL",
+  "upper_fl": 12
+ },
+ "first_seen": "2026-12-24T06:18:04Z",
+ "id": "notam-rcaa/2026/U3436",
+ "issued_at": "2026-12-24T02:24:00Z",
+ "last_seen": "2026-12-24T06:18:04Z",
+ "number": "U3436",
+ "positions": [
+  [
+   25.23778,
+   121.36139
+  ],
+  [
+   25.38278,
+   121.30333
+  ],
+  [
+   25.38861,
+   121.33
+  ],
+  [
+   25.23583,
+   121.39056
+  ],
+  [
+   25.23778,
+   121.36139
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-24T06:21:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3436/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/012/2519N12121E006\nA) RCAA\nB) 2612311600 C) 2702281600\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261214002602\n2.LCA:TAMSUI DISTRICT, NEW TAIPEI CITY\n3.THE AREA OVERLAPS PART OF RESTRICTED VFR RTE MT2, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0917-097885, 0906-484520\n5.AREA AS FLW:\n251416N 1212141E\n252258N 1211812E\n252319N 1211948E\n251409N 1212326E\n251416N 1212141E\nF) SFC G) 1200FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-29T14:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 24.8,
+   "lon": 122.0667,
+   "radius_nm": 7
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "2200-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T22:00:00Z",
+  "upper": "2000FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-24T06:18:04Z",
+ "id": "notam-rcaa/2026/U3444",
+ "issued_at": "2026-12-24T02:56:00Z",
+ "last_seen": "2026-12-24T06:18:04Z",
+ "number": "U3444",
+ "positions": [
+  [
+   24.71306,
+   122.00778
+  ],
+  [
+   24.73444,
+   121.97889
+  ],
+  [
+   24.86722,
+   122.12861
+  ],
+  [
+   24.8375,
+   122.14583
+  ],
+  [
+   24.71306,
+   122.00778
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-24T06:21:32Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3444/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/020/2448N12204E007\nA) RCAA\nB) 2612312200 C) 2703291400\nD) 2200-1400\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:M261215000202\n2.LCA:SUAO TOWNSHIP, YILAN COUNTY\n3.COOR TEL:0983-265543, 0975-316278\n4.AREA AS FLW:\n244247N 1220028E\n244404N 1215844E\n245202N 1220743E\n245015N 1220845E\n244247N 1220028E\nF) SFC G) 2000FT AMSL",
+ "year": 2026
+}
