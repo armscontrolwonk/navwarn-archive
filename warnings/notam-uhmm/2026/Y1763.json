@@ -1,0 +1,56 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T23:59:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 53.03306,
+    "lon": 158.66639,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "UHMM",
+  "kind": "restricted",
+  "location": "UHMM",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 53.0333,
+   "lon": 158.65,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHMM",
+  "starts_at": "2026-12-26T00:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-24T18:52:49Z",
+ "id": "notam-uhmm/2026/Y1763",
+ "issued_at": "2026-12-24T14:31:00Z",
+ "last_seen": "2026-12-24T18:52:49Z",
+ "number": "Y1763",
+ "positions": [
+  [
+   53.03306,
+   158.66639
+  ],
+  [
+   53.02972,
+   158.64194
+  ]
+ ],
+ "series": "notam-uhmm",
+ "source": {
+  "fetched_at": "2026-12-24T18:55:48Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1763/26 NOTAMN\nQ)UHMM/QRTCA/IV/BO/W/000/040/5302N15839E001\nA)UHMM B)2612260000 C)2612312359\nE)AIRSPACE CLSD AS FLW:\nWI CIRCLE RADIUS 2KM CENTRE 530159N1583959E\nMANNED ACFT NOT AFFECTED\nEXCLUDING AREA WI RADIUS 0,2KM CENTRE 530147N1583831E,\nGND-150 AMSL, FROM 11.45 TIL 12.45 31.12.26.\nF)GND  G)1000M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-28T14:00:00Z",
+ "extra": {
+  "fir": "UMKK",
+  "kind": "restricted",
+  "location": "UMKK",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 54.6833,
+   "lon": 20.5833,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UMKK",
+  "schedule": "25 28 0800-1400",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T08:00:00Z",
+  "upper": "120M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-24T18:52:49Z",
+ "id": "notam-umkk/2026/Q4783",
+ "issued_at": "2026-12-24T11:34:00Z",
+ "last_seen": "2026-12-24T18:52:49Z",
+ "number": "Q4783",
+ "positions": [
+  [
+   54.67861,
+   20.57389
+  ],
+  [
+   54.68,
+   20.5725
+  ],
+  [
+   54.68028,
+   20.58889
+  ],
+  [
+   54.67667,
+   20.58861
+  ],
+  [
+   54.67861,
+   20.57389
+  ]
+ ],
+ "series": "notam-umkk",
+ "source": {
+  "fetched_at": "2026-12-24T18:55:48Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Q4783/26 NOTAMN\nQ)UMKK/QRTCA/IV/BO/W/000/010/5441N02035E001\nA)UMKK B)2612250800 C)2612281400\nD)25 28 0800-1400\nE)AIRSPACE CLSD WI AREA:\n544043N0203426E-544048N0203421E-544049N0203520E-\n544036N0203519E-544043N0203426E\nF)GND  G)120M AMSL",
+ "year": 2026
+}

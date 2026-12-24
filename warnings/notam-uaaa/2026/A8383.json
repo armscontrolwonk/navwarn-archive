@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-25T15:30:00Z",
+ "extra": {
+  "fir": "UAAA",
+  "kind": "restricted",
+  "location": "UAAA",
+  "lower": "FL260",
+  "lower_fl": 260,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 48.45,
+   "lon": 79.5833,
+   "radius_nm": 149
+  },
+  "qcode": "QRMCA",
+  "queried_fir": "UAAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T08:40:00Z",
+  "upper": "FL360",
+  "upper_fl": 360
+ },
+ "first_seen": "2026-12-24T18:52:49Z",
+ "id": "notam-uaaa/2026/A8383",
+ "issued_at": "2026-12-24T13:15:00Z",
+ "last_seen": "2026-12-24T18:52:49Z",
+ "number": "A8383",
+ "positions": [
+  [
+   48.93972,
+   76.18028
+  ],
+  [
+   47.38861,
+   82.86667
+  ],
+  [
+   47.82917,
+   83.00972
+  ],
+  [
+   49.41,
+   76.1825
+  ],
+  [
+   48.93972,
+   76.18028
+  ]
+ ],
+ "series": "notam-uaaa",
+ "source": {
+  "fetched_at": "2026-12-24T18:55:48Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL OPR AREA ACTIVATED",
+ "text": "A8383/26 NOTAMN\nQ) UAAA/QRMCA/IV/BO /W /260/360/4827N07935E149\nA) UAAA B) 2612250840 C) 2612251530\nE) MIL OPR AREA ACTIVATED\nAREA BOUNDED BY:\n485623N 0761049E - 472319N 0825200E - 474945N 0830035E - \n492436N 0761057E - 485623N 0761049E\nF) FL260 G) FL360",
+ "year": 2026
+}

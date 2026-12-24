@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.6,
+   "lon": 101.7667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "0100-0900",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T01:00:00Z",
+  "upper": "240FT AMSL",
+  "upper_fl": 3
+ },
+ "first_seen": "2026-12-24T18:52:49Z",
+ "id": "notam-wmfc/2026/A5293",
+ "issued_at": "2026-12-24T11:44:00Z",
+ "last_seen": "2026-12-24T18:52:49Z",
+ "number": "A5293",
+ "positions": [
+  [
+   2.60113,
+   101.76886
+  ],
+  [
+   2.60078,
+   101.7694
+  ],
+  [
+   2.6015,
+   101.7699
+  ],
+  [
+   2.60195,
+   101.76941
+  ],
+  [
+   2.60113,
+   101.76886
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-24T18:55:48Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT FOR TELCO TOWER INSPECTION WILL TAKE PLACE WI FLW COORD:",
+ "text": "A5293/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/003/0236N10146E001\nA) WMFC B) 2612300100 C) 2701080900 \nD) 0100-0900\nE) UA ACT FOR TELCO TOWER INSPECTION WILL TAKE PLACE WI FLW COORD:\n\n 023604.06N 1014607.90E - 023602.80N 1014609.83E - 023605.41N \n 1014611.65E - 023607.01N 1014609.86E - 023604.06N 1014607.90E \n (CHUAH,NEGERI SEMBILAN)\nF) SFC                             G) 240FT AMSL",
+ "year": 2026
+}

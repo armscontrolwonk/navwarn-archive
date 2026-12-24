@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T18:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.86194,
+    "lon": 35.90361,
+    "radius_nm": 0.38
+   }
+  ],
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.85,
+   "lon": 35.9,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "schedule": "28-31 0800-1800",
+  "starts_at": "2026-12-28T08:00:00Z",
+  "upper": "270M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-24T18:52:49Z",
+ "id": "notam-uuwv/2026/H7392",
+ "issued_at": "2026-12-24T08:23:00Z",
+ "last_seen": "2026-12-24T18:52:49Z",
+ "number": "H7392",
+ "positions": [
+  [
+   56.86194,
+   35.90361
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-24T18:55:48Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 565143N0355413E.",
+ "text": "H7392/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/010/5651N03554E001\nA)UUWV B)2612280800 C)2612311800\nD)28-31 0800-1800\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 565143N0355413E.\nF)GND  G)270M AMSL",
+ "year": 2026
+}
