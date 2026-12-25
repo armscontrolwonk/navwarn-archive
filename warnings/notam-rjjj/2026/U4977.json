@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-24T06:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 35.4833,
+   "lon": 138.6167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2221/0600",
+  "shape": "polygon",
+  "starts_at": "2026-12-25T22:21:00Z",
+  "upper": "6562FT AMSL",
+  "upper_fl": 66
+ },
+ "first_seen": "2026-12-25T06:19:46Z",
+ "id": "notam-rjjj/2026/U4977",
+ "issued_at": "2026-12-25T04:25:00Z",
+ "last_seen": "2026-12-25T06:19:46Z",
+ "number": "U4977",
+ "positions": [
+  [
+   35.47833,
+   138.61333
+  ],
+  [
+   35.47778,
+   138.61361
+  ],
+  [
+   35.47806,
+   138.61472
+  ],
+  [
+   35.47861,
+   138.61389
+  ],
+  [
+   35.47833,
+   138.61333
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-25T06:23:10Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4977/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/066/3529N13837E001\nA)RJJJ B)2612252221 C)2703240600\nD)2221/0600\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n352842N1383648E - 352840N1383649E - 352841N1383653E - 352843N1383650E\n- 352842N1383648E \n(MINAMITSURU-GUN IN YAMANASHI)\nWT: 20KG\nNUMBER: 2\nFLT TIME: SR/0600\nF)SFC G)6562FT AMSL",
+ "year": 2026
+}
