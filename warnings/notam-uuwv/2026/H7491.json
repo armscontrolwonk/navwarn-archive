@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-27T23:00:00Z",
+ "extra": {
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.3333,
+   "lon": 44.0,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "shape": "polygon",
+  "starts_at": "2026-12-27T07:00:00Z",
+  "upper": "280M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-25T18:47:19Z",
+ "id": "notam-uuwv/2026/H7491",
+ "issued_at": "2026-12-25T11:55:00Z",
+ "last_seen": "2026-12-25T18:47:19Z",
+ "number": "H7491",
+ "positions": [
+  [
+   56.33889,
+   43.96167
+  ],
+  [
+   56.33528,
+   43.97139
+  ],
+  [
+   56.33111,
+   43.96639
+  ],
+  [
+   56.32556,
+   43.97778
+  ],
+  [
+   56.33,
+   43.99083
+  ],
+  [
+   56.33083,
+   44.00583
+  ],
+  [
+   56.33028,
+   44.02028
+  ],
+  [
+   56.32639,
+   44.0375
+  ],
+  [
+   56.32472,
+   44.04333
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-25T18:50:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "H7491/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/010/5620N04400E002\nA)UUWV B)2612270700 C)2612272300\nE)AIRSPACE CLSD WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n562020N0435742E-562007N0435817E-561952N0435759E-561932N0435840E-\n561948N0435927E-561951N0440021E-561949N0440113E-561935N0440215E-\n561929N0440236E.\nF)GND  G)280M AMSL",
+ "year": 2026
+}

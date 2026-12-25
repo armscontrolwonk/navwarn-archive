@@ -1,0 +1,43 @@
+{
+ "cancels": [
+  "notam-ulll/2026/Q4509"
+ ],
+ "expires_at": "2026-12-29T23:59:00Z",
+ "extra": {
+  "fir": "ULLL",
+  "kind": "route",
+  "location": "ULLL",
+  "lower": "FL055",
+  "lower_fl": 55,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 60.3667,
+   "lon": 34.8833,
+   "radius_nm": 79
+  },
+  "qcode": "QARLC",
+  "queried_fir": "ULLL",
+  "schedule": "25 1551-2359, 28 29 0701-2359",
+  "starts_at": "2026-12-25T15:51:00Z",
+  "upper": "FL170",
+  "upper_fl": 170
+ },
+ "first_seen": "2026-12-25T18:47:19Z",
+ "id": "notam-ulll/2026/Q4829",
+ "issued_at": "2026-12-25T15:55:00Z",
+ "last_seen": "2026-12-25T18:47:19Z",
+ "number": "Q4829",
+ "positions": [],
+ "series": "notam-ulll",
+ "source": {
+  "fetched_at": "2026-12-25T18:50:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "Q4829/26 NOTAMR Q4509/26\nQ)ULLL/QARLC/IV/NBO/E/055/170/6022N03453E079\nA)ULLL B)2612251551 C)2612292359\nD)25 1551-2359, 28 29 0701-2359\nE)ATS RTE SEGMENTS CLSD:\nL870 RUROS-MOGPI,\nN87 NEPEN-MIFAN,\nP157 RUROS-OKDON.\nF)FL055  G)FL170",
+ "year": 2026
+}

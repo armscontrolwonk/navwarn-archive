@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T16:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "other",
+  "location": "LTAA",
+  "lower": "24000FT AMSL",
+  "lower_fl": 240,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.3667,
+   "lon": 35.3667,
+   "radius_nm": 44
+  },
+  "qcode": "QWFLW",
+  "queried_fir": "LTAA",
+  "schedule": "0600-1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-28T06:00:00Z",
+  "upper": "27000FT AMSL",
+  "upper_fl": 270
+ },
+ "first_seen": "2026-12-25T18:47:19Z",
+ "id": "notam-ltaa/2026/A5994",
+ "issued_at": "2026-12-25T07:35:00Z",
+ "last_seen": "2026-12-25T18:47:19Z",
+ "number": "A5994",
+ "positions": [
+  [
+   37.71667,
+   34.58333
+  ],
+  [
+   37.71667,
+   36.13333
+  ],
+  [
+   37.03333,
+   36.13333
+  ],
+  [
+   37.03333,
+   34.58333
+  ],
+  [
+   37.71667,
+   34.58333
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-25T18:50:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIR REFUELLING WILL TAKE PLACE.",
+ "text": "A5994/26 NOTAMN\nQ) LTAA/QWFLW/IV/M  /W /240/270/3722N03522E044\nA) LTAA B) 2612280600 C) 2612311600\nD) 0600-1600\nE) AIR REFUELLING WILL TAKE PLACE.\nAREA: 374300N0343500E 374300N0360800E 370200N0360800E \n370200N0343500E 374300N0343500E\nWITHIN ADANA MILITARY TMA\nF) 24000FT AMSL G) 27000FT AMSL",
+ "year": 2026
+}

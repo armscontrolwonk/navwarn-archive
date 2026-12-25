@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.83194,
+    "lon": 124.76944,
+    "radius_nm": 0.38
+   }
+  ],
+  "fir": "UEEE",
+  "kind": "restricted",
+  "location": "UEEE",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.8167,
+   "lon": 124.7667,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UEEE",
+  "schedule": "DAILY 0000-1100",
+  "starts_at": "2026-12-27T00:00:00Z",
+  "upper": "1500M AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-25T18:47:19Z",
+ "id": "notam-ueee/2026/Y1816",
+ "issued_at": "2026-12-25T08:24:00Z",
+ "last_seen": "2026-12-25T18:47:19Z",
+ "number": "Y1816",
+ "positions": [
+  [
+   56.83194,
+   124.76944
+  ]
+ ],
+ "series": "notam-ueee",
+ "source": {
+  "fetched_at": "2026-12-25T18:50:31Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 564955N1244610E.",
+ "text": "Y1816/26 NOTAMN\nQ)UEEE/QRTCA/IV/BO/W/000/050/5649N12446E001\nA)UEEE B)2612270000 C)2612311100\nD)DAILY 0000-1100\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 564955N1244610E.\nF)SFC  G)1500M AMSL",
+ "year": 2026
+}
