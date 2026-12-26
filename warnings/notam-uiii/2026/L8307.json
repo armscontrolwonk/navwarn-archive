@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-28T12:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 60.11306,
+    "lon": 110.55333,
+    "radius_nm": 0.27
+   }
+  ],
+  "fir": "UIII",
+  "kind": "restricted",
+  "location": "UIII",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 60.1,
+   "lon": 110.55,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UIII",
+  "schedule": "DAILY 0700-1200",
+  "starts_at": "2026-12-27T07:00:00Z",
+  "upper": "650M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-26T13:21:26Z",
+ "id": "notam-uiii/2026/L8307",
+ "issued_at": "2026-12-26T10:34:00Z",
+ "last_seen": "2026-12-26T13:21:26Z",
+ "number": "L8307",
+ "positions": [
+  [
+   60.11306,
+   110.55333
+  ]
+ ],
+ "series": "notam-uiii",
+ "source": {
+  "fetched_at": "2026-12-26T13:24:33Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 600647N1103312E.",
+ "text": "L8307/26 NOTAMN\nQ)UIII/QRTCA/IV/BO/W/000/030/6006N11033E001\nA)UIII B)2612270700 C)2612281200\nD)DAILY 0700-1200\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.5KM CENTRE 600647N1103312E.\nF)SFC  G)650M AMSL",
+ "year": 2026
+}

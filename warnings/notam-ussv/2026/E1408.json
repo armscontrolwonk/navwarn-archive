@@ -1,0 +1,41 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T17:00:00Z",
+ "extra": {
+  "fir": "USSV",
+  "kind": "route",
+  "location": "USSV",
+  "lower": "FL065",
+  "lower_fl": 65,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.2333,
+   "lon": 52.5667,
+   "radius_nm": 16
+  },
+  "qcode": "QARLC",
+  "queried_fir": "USSV",
+  "schedule": "DAILY 0400-1700",
+  "starts_at": "2026-12-28T04:00:00Z",
+  "upper": "FL085",
+  "upper_fl": 85
+ },
+ "first_seen": "2026-12-26T13:21:26Z",
+ "id": "notam-ussv/2026/E1408",
+ "issued_at": "2026-12-26T06:50:00Z",
+ "last_seen": "2026-12-26T13:21:26Z",
+ "number": "E1408",
+ "positions": [],
+ "series": "notam-ussv",
+ "source": {
+  "fetched_at": "2026-12-26T13:24:33Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE N984 SEGMENT UROKI-RULEN CLSD.",
+ "text": "E1408/26 NOTAMN\nQ)USSV/QARLC/IV/NBO/E/065/085/5714N05234E016\nA)USSV B)2612280400 C)2612311700\nD)DAILY 0400-1700\nE)ATS RTE N984 SEGMENT UROKI-RULEN CLSD.\nF)FL065  G)FL085",
+ "year": 2026
+}

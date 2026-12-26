@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-20T12:30:00Z",
+ "extra": {
+  "fir": "OIIX",
+  "kind": "firing",
+  "location": "OIIX",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.4667,
+   "lon": 51.0167,
+   "radius_nm": 3
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "OIIX",
+  "schedule": "0230-1230",
+  "starts_at": "2027-01-02T02:30:00Z",
+  "upper": "4000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-26T13:21:26Z",
+ "id": "notam-oiix/2026/B0677",
+ "issued_at": "2026-12-26T07:25:00Z",
+ "last_seen": "2026-12-26T13:21:26Z",
+ "number": "B0677",
+ "positions": [
+  [
+   34.46361,
+   51.01833
+  ]
+ ],
+ "series": "notam-oiix",
+ "source": {
+  "fetched_at": "2026-12-26T13:24:33Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI A CIRCLE RADIUS 3 NM CENTERED AT :",
+ "text": "B0677/26 NOTAMN\nQ)OIIX/QWMLW/IV/BO/W/000/040/3428N05101E003\nA)OIIX B)2701020230 C)2701201230\nD)0230-1230\nE)GUN FIRING WILL TAKE PLACE WI A CIRCLE RADIUS 3 NM CENTERED AT :\n342749N 0510106E\nF)GND G)4000FT AMSL",
+ "year": 2026
+}

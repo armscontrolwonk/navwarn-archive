@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T16:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.85,
+   "lon": 135.2,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "28-30 0300/1600",
+  "shape": "polygon",
+  "starts_at": "2026-12-28T03:00:00Z",
+  "upper": "1608FT AMSL",
+  "upper_fl": 17
+ },
+ "first_seen": "2026-12-26T13:21:26Z",
+ "id": "notam-rjjj/2026/U4988",
+ "issued_at": "2026-12-26T07:50:00Z",
+ "last_seen": "2026-12-26T13:21:26Z",
+ "number": "U4988",
+ "positions": [
+  [
+   34.84444,
+   135.19111
+  ],
+  [
+   34.84472,
+   135.19278
+  ],
+  [
+   34.84389,
+   135.19306
+  ],
+  [
+   34.84361,
+   135.19139
+  ],
+  [
+   34.84444,
+   135.19111
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-26T13:24:33Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4988/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/017/3451N13512E001\nA)RJJJ B)2612280300 C)2612301600\nD)28-30 0300/1600\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n345040N1351128E - 345041N1351134E - 345038N1351135E - 345037N1351129E\n- 345040N1351128E \n(KOBE-SHI IN HYOGO)\nWT: 0.6KG\nNUMBER: 500\nF)SFC G)1608FT AMSL",
+ "year": 2026
+}
