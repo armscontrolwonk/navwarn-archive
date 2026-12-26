@@ -1,0 +1,114 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-02T10:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 52.47611,
+    "lon": 143.005,
+    "radius_nm": 0.11
+   },
+   {
+    "lat": 51.83333,
+    "lon": 141.58333,
+    "radius_nm": 0.11
+   }
+  ],
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 52.0167,
+   "lon": 141.8333,
+   "radius_nm": 54
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "DAILY 2200-1000",
+  "starts_at": "2026-12-28T22:00:00Z",
+  "upper": "2000M AMSL",
+  "upper_fl": 70
+ },
+ "first_seen": "2026-12-26T06:07:08Z",
+ "id": "notam-uhhh/2026/Y1848",
+ "issued_at": "2026-12-26T05:55:00Z",
+ "last_seen": "2026-12-26T06:07:08Z",
+ "number": "Y1848",
+ "positions": [
+  [
+   51.76861,
+   141.59611
+  ],
+  [
+   52.13944,
+   141.57417
+  ],
+  [
+   52.21,
+   142.34833
+  ],
+  [
+   52.45278,
+   142.80167
+  ],
+  [
+   52.51972,
+   143.02944
+  ],
+  [
+   52.40944,
+   143.0125
+  ],
+  [
+   51.76861,
+   141.59611
+  ],
+  [
+   51.41472,
+   140.82194
+  ],
+  [
+   51.50472,
+   140.67389
+  ],
+  [
+   52.10972,
+   141.28528
+  ],
+  [
+   52.13944,
+   141.57417
+  ],
+  [
+   51.76861,
+   141.59611
+  ],
+  [
+   51.41472,
+   140.82194
+  ],
+  [
+   52.47611,
+   143.005
+  ],
+  [
+   51.83333,
+   141.58333
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-26T06:09:42Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "Y1848/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/070/5201N14150E054\nA)UHHH B)2612282200 C)2701021000\nD)DAILY 2200-1000\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 514607N1413546E-520822N1413427E-521236N1422054E-\n         522710N1424806E-523111N1430146E-522434N1430045E-\n         514607N1413546E\n   SFC-2000M AMSL.\n2. AREA: 512453N1404919E-513017N1404026E-520635N1411707E-\n         520822N1413427E-514607N1413546E-512453N1404919E\n   SFC-1000M AMSL.\n3. WI CIRCLE RADIUS 0.2KM CENTRE 522834N1430018E\n   SFC-2000M AMSL.\n4. WI CIRCLE RADIUS 0.2KM CENTRE 515000N1413500E\n   SFC-1000M AMSL.\nF)SFC  G)2000M AMSL",
+ "year": 2026
+}
