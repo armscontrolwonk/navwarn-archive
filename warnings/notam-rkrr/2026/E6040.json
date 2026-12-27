@@ -1,0 +1,58 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T03:00:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "restricted",
+  "location": "RKRR",
+  "lower": "FL140",
+  "lower_fl": 140,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.1167,
+   "lon": 125.15,
+   "radius_nm": 37
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RKRR",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T00:00:00Z",
+  "upper": "FL250",
+  "upper_fl": 250
+ },
+ "first_seen": "2026-12-27T22:25:14Z",
+ "id": "notam-rkrr/2026/E6040",
+ "issued_at": "2026-12-27T14:03:00Z",
+ "last_seen": "2026-12-27T22:25:14Z",
+ "number": "E6040",
+ "positions": [
+  [
+   36.58278,
+   124.68861
+  ],
+  [
+   36.58333,
+   125.6
+  ],
+  [
+   35.66667,
+   125.60194
+  ],
+  [
+   35.66667,
+   124.69028
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-27T22:28:58Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT AS FLW",
+ "text": "E6040/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/140/250/3607N12509E037\nA)RKRR B)2612300000 C)2612300300\nE)TEMPO RESTRICTED AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n363458N1244119E-363500N1253600E-354000N1253607E-354000N1244125E-36345\n8N1244119E\nF)FL140 G)FL250",
+ "year": 2026
+}
