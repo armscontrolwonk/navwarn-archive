@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T06:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 38.3667,
+   "lon": 141.0667,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0600",
+  "shape": "polygon",
+  "starts_at": "2026-12-29T00:00:00Z",
+  "upper": "197FT AMSL",
+  "upper_fl": 2
+ },
+ "first_seen": "2026-12-27T13:31:28Z",
+ "id": "notam-rjjj/2026/U5002",
+ "issued_at": "2026-12-27T09:15:00Z",
+ "last_seen": "2026-12-27T13:31:28Z",
+ "number": "U5002",
+ "positions": [
+  [
+   38.35472,
+   141.06417
+  ],
+  [
+   38.35528,
+   141.06389
+  ],
+  [
+   38.36667,
+   141.06306
+  ],
+  [
+   38.36889,
+   141.06472
+  ],
+  [
+   38.36917,
+   141.06611
+  ],
+  [
+   38.35528,
+   141.07111
+  ],
+  [
+   38.35444,
+   141.07028
+  ],
+  [
+   38.35472,
+   141.06417
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-27T13:34:37Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U5002/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/002/3822N14104E002\nA)RJJJ B)2612290000 C)2612310600\nD)0000/0600\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n382117N1410351E - 382119N1410350E - 382200N1410347E - 382208N1410353E\n- 382209N1410358E - 382119N1410416E - 382116N1410413E -\n382117N1410351E \n(MIYAGI-GUN)\nWT: 0.3KG\nCONTACT INFORMATION: 090-7065-5986\nF)SFC G)197FT AMSL",
+ "year": 2026
+}
