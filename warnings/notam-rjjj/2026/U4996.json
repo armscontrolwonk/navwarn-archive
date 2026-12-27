@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-01T03:30:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 31.2667,
+   "lon": 130.6167,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T20:00:00Z",
+  "upper": "2199FT AMSL",
+  "upper_fl": 22
+ },
+ "first_seen": "2026-12-27T05:56:09Z",
+ "id": "notam-rjjj/2026/U4996",
+ "issued_at": "2026-12-27T01:29:00Z",
+ "last_seen": "2026-12-27T05:56:09Z",
+ "number": "U4996",
+ "positions": [
+  [
+   31.29694,
+   130.60417
+  ],
+  [
+   31.23056,
+   130.67444
+  ],
+  [
+   31.21472,
+   130.64833
+  ],
+  [
+   31.28639,
+   130.57139
+  ],
+  [
+   31.29694,
+   130.60417
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-27T05:59:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4996/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/022/3116N13037E004\nA)RJJJ B)2612312000 C)2701010330\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n311749N1303615E - 311350N1304028E - 311253N1303854E - 311711N1303417E\n- 311749N1303615E \n(IBUSUKI-SHI IN KAGOSHIMA)\nWT: 1.1KG\nNUMBER: 2\nF)SFC G)2199FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-14T08:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.8167,
+   "lon": 137.5833,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "2200/0800",
+  "shape": "polygon",
+  "starts_at": "2027-02-11T22:00:00Z",
+  "upper": "2297FT AMSL",
+  "upper_fl": 23
+ },
+ "first_seen": "2026-12-27T05:56:09Z",
+ "id": "notam-rjjj/2026/U4998",
+ "issued_at": "2026-12-27T02:09:00Z",
+ "last_seen": "2026-12-27T05:56:09Z",
+ "number": "U4998",
+ "positions": [
+  [
+   36.81194,
+   137.585
+  ],
+  [
+   36.81139,
+   137.58611
+  ],
+  [
+   36.80694,
+   137.58667
+  ],
+  [
+   36.80694,
+   137.58222
+  ],
+  [
+   36.80972,
+   137.58222
+  ],
+  [
+   36.81167,
+   137.58222
+  ],
+  [
+   36.81194,
+   137.585
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-27T05:59:43Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U4998/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/023/3649N13735E001\nA)RJJJ B)2702112200 C)2702140800\nD)2200/0800\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n364843N1373506E - 364841N1373510E - 364825N1373512E - 364825N1373456E\n- 364835N1373456E - 364842N1373456E - 364843N1373506E \n(KUROBE-SHI IN TOYAMA)\nWT: 0.8KG\nF)SFC G)2297FT AMSL",
+ "year": 2026
+}
