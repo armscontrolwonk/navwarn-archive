@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T19:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "firing",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.5667,
+   "lon": 26.8833,
+   "radius_nm": 3
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTBB",
+  "schedule": "0630-1900",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T06:30:00Z",
+  "upper": "5000FT AMSL",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-ltbb/2026/A6024",
+ "issued_at": "2026-12-28T11:30:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "A6024",
+ "positions": [
+  [
+   40.56639,
+   26.84639
+  ],
+  [
+   40.58444,
+   26.90278
+  ],
+  [
+   40.54083,
+   26.90833
+  ],
+  [
+   40.53167,
+   26.88444
+  ],
+  [
+   40.56639,
+   26.84639
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE",
+ "text": "A6024/26 NOTAMN\nQ) LTBB/QWMLW/IV/BO /W /000/050/4034N02653E003\nA) LTBB B) 2701040630 C) 2701081900\nD) 0630-1900\nE) GUN FIRING WILL TAKE PLACE\nAREA: 403359N0265047E 403504N0265410E 403227N0265430E \n403154N0265304E 403359N0265047E\nF) SFC G) 5000FT AMSL",
+ "year": 2026
+}

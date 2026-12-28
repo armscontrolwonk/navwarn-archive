@@ -1,0 +1,113 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-06T19:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.02833,
+    "lon": 49.99583,
+    "radius_nm": 1.08
+   }
+  ],
+  "fir": "UWWW",
+  "kind": "restricted",
+  "location": "UWWW",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.0333,
+   "lon": 49.9667,
+   "radius_nm": 11
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UWWW",
+  "schedule": "DAILY 0600-1900",
+  "starts_at": "2027-01-01T06:00:00Z",
+  "upper": "800M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-uwww/2026/N2914",
+ "issued_at": "2026-12-28T10:58:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "N2914",
+ "positions": [
+  [
+   55.86556,
+   49.93167
+  ],
+  [
+   55.89444,
+   49.87917
+  ],
+  [
+   55.93361,
+   49.88417
+  ],
+  [
+   55.98889,
+   49.97278
+  ],
+  [
+   56.03111,
+   49.9625
+  ],
+  [
+   56.05583,
+   49.98139
+  ],
+  [
+   56.11333,
+   49.98417
+  ],
+  [
+   56.21472,
+   50.0075
+  ],
+  [
+   56.19389,
+   50.07028
+  ],
+  [
+   56.11444,
+   50.04972
+  ],
+  [
+   56.05472,
+   50.06972
+  ],
+  [
+   55.97528,
+   50.04556
+  ],
+  [
+   55.91861,
+   49.94639
+  ],
+  [
+   55.86611,
+   49.94083
+  ],
+  [
+   55.86556,
+   49.93167
+  ],
+  [
+   56.02833,
+   49.99583
+  ]
+ ],
+ "series": "notam-uwww",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N2914/26 NOTAMN\nQ)UWWW/QRTCA/IV/BO/W/000/030/5602N04958E011\nA)UWWW B)2701010600 C)2701061900\nD)DAILY 0600-1900\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 555156N0495554E-555340N0495245E-555601N0495303E-\n         555920N0495822E-560152N0495745E-560321N0495853E-\n         560648N0495903E-561253N0500027E-561138N0500413E-\n         560652N0500259E-560317N0500411E-555831N0500244E-\n         555507N0495647E-555158N0495627E-555156N0495554E\n   350M AMSL-800M AMSL.\n2. WI CIRCLE RADIUS 2KM CENTRE 560142N0495945E\n   GND-800M AMSL.\nF)GND  G)800M AMSL",
+ "year": 2026
+}

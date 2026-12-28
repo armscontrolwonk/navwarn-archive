@@ -1,0 +1,66 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T05:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 33.8333,
+   "lon": 130.8,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T02:30:00Z",
+  "upper": "3682FT AMSL",
+  "upper_fl": 37
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-rjjj/2026/U5016",
+ "issued_at": "2026-12-28T21:23:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "U5016",
+ "positions": [
+  [
+   33.84361,
+   130.76917
+  ],
+  [
+   33.85139,
+   130.78083
+  ],
+  [
+   33.85694,
+   130.81194
+  ],
+  [
+   33.8175,
+   130.82167
+  ],
+  [
+   33.81083,
+   130.77389
+  ],
+  [
+   33.84361,
+   130.76917
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U5016/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/037/3350N13048E003\nA)RJJJ B)2612300230 C)2612300500\nE)UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n335037N1304609E - 335105N1304651E - 335125N1304843E - 334903N1304918E\n- 334839N1304626E - 335037N1304609E \n(KITAKYUSHU-SHI IN FUKUOKA)\nWT: 4.3KG\nF)SFC G)3682FT AMSL",
+ "year": 2026
+}

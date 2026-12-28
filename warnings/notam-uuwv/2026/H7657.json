@@ -1,0 +1,78 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-04T11:00:00Z",
+ "extra": {
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 57.25,
+   "lon": 37.8667,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T09:00:00Z",
+  "upper": "220M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-uuwv/2026/H7657",
+ "issued_at": "2026-12-28T09:55:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "H7657",
+ "positions": [
+  [
+   57.24222,
+   37.85139
+  ],
+  [
+   57.25306,
+   37.85083
+  ],
+  [
+   57.25778,
+   37.86639
+  ],
+  [
+   57.25639,
+   37.87444
+  ],
+  [
+   57.24972,
+   37.8725
+  ],
+  [
+   57.24556,
+   37.87
+  ],
+  [
+   57.24222,
+   37.86778
+  ],
+  [
+   57.24306,
+   37.86028
+  ],
+  [
+   57.24222,
+   37.85139
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "H7657/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/010/5715N03752E001\nA)UUWV B)2701040900 C)2701041100\nE)AIRSPACE CLSD WI AREA:\n571432N0375105E-571511N0375103E-571528N0375159E-571523N0375228E-\n571459N0375221E-571444N0375212E-571432N0375204E-571435N0375137E-\n571432N0375105E\nF)GND  G)220M AMSL",
+ "year": 2026
+}

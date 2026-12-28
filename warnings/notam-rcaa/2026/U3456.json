@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-02-21T13:00:00Z",
+ "extra": {
+  "fir": "RCAA",
+  "kind": "drone",
+  "location": "RCAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 25.0167,
+   "lon": 121.4333,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RCAA",
+  "schedule": "2300-1300",
+  "shape": "polygon",
+  "starts_at": "2027-01-03T23:00:00Z",
+  "upper": "2500FT AMSL",
+  "upper_fl": 25
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-rcaa/2026/U3456",
+ "issued_at": "2026-12-28T08:11:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "U3456",
+ "positions": [
+  [
+   25.01889,
+   121.43167
+  ],
+  [
+   25.01806,
+   121.44667
+  ],
+  [
+   25.00611,
+   121.44278
+  ],
+  [
+   25.00694,
+   121.42889
+  ],
+  [
+   25.01889,
+   121.43167
+  ]
+ ],
+ "series": "notam-rcaa",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL BE RELEASED:",
+ "text": "U3456/26 NOTAMN\nQ) RCAA/QWULW/IV/BO/W/000/025/2501N12126E001\nA) RCAA\nB) 2701032300 C) 2702211300\nD) 2300-1300\nE) UNMANNED ACFT WILL BE RELEASED:\n1.CASE NR:AB261214001802\n2.LCA:BANQIAO DISTRICT, NEW TAIPEI CITY\n3.THE AREA OVERLAPS PART OF VFR HEL RTE H2, \n  ACFT ARE CTN ADZ.\n4.COOR TEL:0939-600675, 0912-218136\n5.AREA AS FLW:\n250108N 1212554E\n250105N 1212648E\n250022N 1212634E\n250025N 1212544E\n250108N 1212554E\nF) SFC G) 2500FT AMSL",
+ "year": 2026
+}

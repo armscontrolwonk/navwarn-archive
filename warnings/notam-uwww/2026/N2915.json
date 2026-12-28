@@ -1,0 +1,143 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-06T19:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 55.51667,
+    "lon": 53.36667,
+    "radius_nm": 0.54
+   },
+   {
+    "lat": 55.63583,
+    "lon": 53.67444,
+    "radius_nm": 0.54
+   },
+   {
+    "lat": 55.60389,
+    "lon": 53.69056,
+    "radius_nm": 0.54
+   }
+  ],
+  "fir": "UWWW",
+  "kind": "restricted",
+  "location": "UWWW",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 55.55,
+   "lon": 53.45,
+   "radius_nm": 20
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UWWW",
+  "schedule": "DAILY 0600-1900",
+  "starts_at": "2027-01-01T06:00:00Z",
+  "upper": "750M AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-28T22:37:41Z",
+ "id": "notam-uwww/2026/N2915",
+ "issued_at": "2026-12-28T11:03:00Z",
+ "last_seen": "2026-12-28T22:37:41Z",
+ "number": "N2915",
+ "positions": [
+  [
+   55.79639,
+   53.835
+  ],
+  [
+   55.71111,
+   53.69639
+  ],
+  [
+   55.62278,
+   53.68944
+  ],
+  [
+   55.60444,
+   53.71139
+  ],
+  [
+   55.59222,
+   53.69694
+  ],
+  [
+   55.60083,
+   53.65972
+  ],
+  [
+   55.52111,
+   53.55083
+  ],
+  [
+   55.43556,
+   53.34361
+  ],
+  [
+   55.28694,
+   53.11056
+  ],
+  [
+   55.31028,
+   53.06306
+  ],
+  [
+   55.47611,
+   53.31833
+  ],
+  [
+   55.53667,
+   53.35917
+  ],
+  [
+   55.51667,
+   53.42472
+  ],
+  [
+   55.54639,
+   53.51222
+  ],
+  [
+   55.63722,
+   53.63333
+  ],
+  [
+   55.73139,
+   53.64222
+  ],
+  [
+   55.81722,
+   53.79306
+  ],
+  [
+   55.79639,
+   53.835
+  ],
+  [
+   55.51667,
+   53.36667
+  ],
+  [
+   55.63583,
+   53.67444
+  ],
+  [
+   55.60389,
+   53.69056
+  ]
+ ],
+ "series": "notam-uwww",
+ "source": {
+  "fetched_at": "2026-12-28T22:41:11Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD AS FLW:",
+ "text": "N2915/26 NOTAMN\nQ)UWWW/QRTCA/IV/BO/W/000/030/5533N05327E020\nA)UWWW B)2701010600 C)2701061900\nD)DAILY 0600-1900\nE)AIRSPACE CLSD AS FLW:\n1. AREA: 554747N0535006E-554240N0534147E-553722N0534122E-\n         553616N0534241E-553532N0534149E-553603N0533935E-\n         553116N0533303E-552608N0532037E-551713N0530638E-\n         551837N0530347E-552834N0531906E-553212N0532133E-\n         553100N0532529E-553247N0533044E-553814N0533800E-\n         554353N0533832E-554902N0534735E-554747N0535006E\n   300M AMSL-750M AMSL.\n2. WI CIRCLE RADIUS 1KM CENTRE 553100N0532200E\n   GND-750M AMSL.\n3. WI CIRCLE RADIUS 1KM CENTRE 553809N0534028E\n   GND-750M AMSL.\n4. WI CIRCLE RADIUS 1KM CENTRE 553614N0534126E\n   GND-750M AMSL.\nF)GND  G)750M AMSL",
+ "year": 2026
+}
