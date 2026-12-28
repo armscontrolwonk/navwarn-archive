@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T07:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.3,
+   "lon": 141.4833,
+   "radius_nm": 5
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "RJJJ",
+  "schedule": "0000/0700",
+  "shape": "polygon",
+  "starts_at": "2027-01-09T00:00:00Z",
+  "upper": "3610FT AMSL",
+  "upper_fl": 37
+ },
+ "first_seen": "2026-12-28T06:52:06Z",
+ "id": "notam-rjjj/2026/P6588",
+ "issued_at": "2026-12-28T04:31:00Z",
+ "last_seen": "2026-12-28T06:52:06Z",
+ "number": "P6588",
+ "positions": [
+  [
+   41.33611,
+   141.54639
+  ],
+  [
+   41.30278,
+   141.56306
+  ],
+  [
+   41.25278,
+   141.44639
+  ],
+  [
+   41.25278,
+   141.41306
+  ],
+  [
+   41.26944,
+   141.41306
+  ],
+  [
+   41.33611,
+   141.54639
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-28T06:54:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "FRNG EXER",
+ "text": "P6588/26 NOTAMN\nQ)RJJJ/QWMLW/IV/BO/W/000/037/4118N14129E005\nA)RJJJ B)2701090000 C)2701150700\nD)0000/0700\nE)FRNG EXER\nAREA : BOUNDED BY FLW POINTS\n       412010N1413247E - 411810N1413347E -\n       411510N1412647E - 411510N1412447E -\n       411610N1412447E - 412010N1413247E\n(SHIMOKITA-GUN IN AOMORI)\nF)SFC G)3610FT AMSL",
+ "year": 2026
+}

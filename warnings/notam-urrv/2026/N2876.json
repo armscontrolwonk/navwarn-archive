@@ -1,0 +1,42 @@
+{
+ "cancels": [
+  "notam-urrv/2026/N2624"
+ ],
+ "expires_at": "2027-01-05T00:45:00Z",
+ "extra": {
+  "fir": "URRV",
+  "kind": "route",
+  "location": "URRV",
+  "lower": "FL045",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 47.35,
+   "lon": 46.6833,
+   "radius_nm": 85
+  },
+  "qcode": "QARLC",
+  "queried_fir": "URRV",
+  "starts_at": "2026-12-28T05:35:00Z",
+  "upper": "FL320",
+  "upper_fl": 999
+ },
+ "first_seen": "2026-12-28T06:52:06Z",
+ "id": "notam-urrv/2026/N2876",
+ "issued_at": "2026-12-28T05:47:00Z",
+ "last_seen": "2026-12-28T06:52:06Z",
+ "number": "N2876",
+ "positions": [],
+ "series": "notam-urrv",
+ "source": {
+  "fetched_at": "2026-12-28T06:54:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "ATS RTE SEGMENTS CLSD:",
+ "text": "N2876/26 NOTAMR N2624/26\nQ)URRV/QARLC/IV/NBO/E/000/999/4721N04641E085\nA)URRV B)2612280535 C)2701050045\nE)ATS RTE SEGMENTS CLSD:\n  N50 LIDUS-SOLODNIKI (SL)         FL115-FL320,\n  W87 LIDUS-ASTRAKHAN VORDME (AST) FL045-FL320.\nF)FL045  G)FL320",
+ "year": 2026
+}
