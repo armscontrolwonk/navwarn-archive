@@ -1,0 +1,59 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T14:59:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "restricted",
+  "location": "RKRR",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.1333,
+   "lon": 129.3667,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RKRR",
+  "schedule": "DEC 31 1500-2359, JAN 01-31 0000-0100 1100-2359, FEB 01-28 0000-0100 1100-2359, MAR 01-30 0000-0100 1100-2359, 31 0000-0100 1100-1459",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T15:00:00Z",
+  "upper": "1500FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-29T07:19:06Z",
+ "id": "notam-rkrr/2026/E6081",
+ "issued_at": "2026-12-29T01:39:00Z",
+ "last_seen": "2026-12-29T07:19:06Z",
+ "number": "E6081",
+ "positions": [
+  [
+   37.09972,
+   129.34861
+  ],
+  [
+   37.09944,
+   129.39361
+  ],
+  [
+   37.15361,
+   129.39389
+  ],
+  [
+   37.15361,
+   129.34889
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-29T07:22:22Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT AS FLW",
+ "text": "E6081/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/000/015/3708N12922E003\nA)RKRR B)2612311500 C)2703311459\nD)DEC 31 1500-2359, JAN 01-31 0000-0100 1100-2359, FEB 01-28 \n0000-0100 1100-2359, MAR 01-30 0000-0100 1100-2359, 31 0000-0100 \n1100-1459\nE)TEMPO RESTRICTED AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n370559N1292055E-370558N1292337E-370913N1292338E-370913N1292056E-37055\n9N1292055E\nF)SFC G)1500FT AMSL",
+ "year": 2026
+}
