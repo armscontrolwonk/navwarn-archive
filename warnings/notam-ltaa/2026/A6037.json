@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-04-01T20:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "31000FT AMSL",
+  "lower_fl": 310,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.9167,
+   "lon": 33.6333,
+   "radius_nm": 61
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T21:00:00Z",
+  "upper": "31000FT AMSL",
+  "upper_fl": 310
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-ltaa/2026/A6037",
+ "issued_at": "2026-12-29T07:29:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "A6037",
+ "positions": [
+  [
+   42.33333,
+   34.83333
+  ],
+  [
+   42.16667,
+   32.33333
+  ],
+  [
+   41.5,
+   32.41667
+  ],
+  [
+   41.66667,
+   34.91667
+  ],
+  [
+   42.33333,
+   34.83333
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRBORNE EARLY WARNING AND CONTROL FLIGHT WILL TAKE PLACE WITHIN: ",
+ "text": "A6037/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /310/310/4155N03338E061\nA) LTAA B) 2701012100 C) 2704012059\nE) AIRBORNE EARLY WARNING AND CONTROL FLIGHT WILL TAKE PLACE WITHIN: \n422000N0345000E 421000N0322000E 413000N0322500E \n414000N0345500E 422000N0345000E\nF) 31000FT AMSL G) 31000FT AMSL",
+ "year": 2026
+}

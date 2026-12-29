@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-05T09:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.05,
+   "lon": 102.2,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 0100-0900",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T01:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 8
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-wmfc/2026/A5337",
+ "issued_at": "2026-12-29T11:44:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "A5337",
+ "positions": [
+  [
+   3.06556,
+   102.20611
+  ],
+  [
+   3.06611,
+   102.21556
+  ],
+  [
+   3.06278,
+   102.21583
+  ],
+  [
+   3.06167,
+   102.20833
+  ],
+  [
+   3.06556,
+   102.20611
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORDS:",
+ "text": "A5337/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/008/0303N10212E001\nA) WMFC B) 2701040100 C) 2701050900 \nD)DLY 0100-0900\nE)UA ACT WILL TAKE PLACE WI THE FLW COORDS:\n\n030356.00N 1021222.00E - 030358.00N 1021256.00E -\n030346.00N 1021257.00E - 030342.00N 1021230.00E -\n030356.00N 1021222.00E\n\n(SIMPANG DURIAN,NEGERI SEMBILAN)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

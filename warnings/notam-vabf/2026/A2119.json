@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-11T10:15:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "drone",
+  "location": "VABF",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 19.0,
+   "lon": 73.1333,
+   "radius_nm": 4
+  },
+  "qcode": "QWULW",
+  "queried_fir": "VABF",
+  "schedule": "07 11 0900-1015",
+  "shape": "polygon",
+  "starts_at": "2027-01-07T09:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 7
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-vabf/2026/A2119",
+ "issued_at": "2026-12-29T12:40:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "A2119",
+ "positions": [
+  [
+   19.07551,
+   73.13584
+  ],
+  [
+   19.02888,
+   73.18256
+  ],
+  [
+   18.95101,
+   73.13176
+  ],
+  [
+   18.97678,
+   73.08627
+  ],
+  [
+   19.07551,
+   73.13584
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "DRONE SURVEY NEAR NAVI MUMBAI AIRPORT WI THE AREA BOUNDED BY CORD:",
+ "text": "A2119/26 NOTAMN\nQ) VABF/QWULW/IV/BO/W/000/007/1900N07308E004\nA) VABF B) 2701070900 C) 2701111015\nD) 07 11 0900-1015\nE) DRONE SURVEY NEAR NAVI MUMBAI AIRPORT WI THE AREA BOUNDED BY CORD:\n190431.83N 0730809.02E- 190143.96N 0731057.20E- 185703.65N\n0730754.32E- 185836.42N 0730510.56E- 190431.83N 0730809.02E\nF) SFC G) 400FT AGL",
+ "year": 2026
+}

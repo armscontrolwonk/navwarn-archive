@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-30T23:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "drone",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.1167,
+   "lon": 33.3167,
+   "radius_nm": 18
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T00:01:00Z",
+  "upper": "7500FT AMSL",
+  "upper_fl": 75
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-ltaa/2026/A6041",
+ "issued_at": "2026-12-29T07:49:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "A6041",
+ "positions": [
+  [
+   36.27222,
+   33.03944
+  ],
+  [
+   36.3025,
+   33.48083
+  ],
+  [
+   36.00556,
+   33.64111
+  ],
+  [
+   35.99861,
+   33.00444
+  ],
+  [
+   36.27222,
+   33.03944
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT FLT WILL TAKE PLACE WI: 361620N0330222E ",
+ "text": "A6041/26 NOTAMN\nQ) LTAA/QWULW/IV/BO /W /000/075/3607N03319E018\nA) LTAA B) 2612300001 C) 2703302359\nE) UNMANNED ACFT FLT WILL TAKE PLACE WI: 361620N0330222E \n361809N0332851E 360020N0333828E 355955N0330016E 361620N0330222E\nF) SFC G) 7500FT AMSL",
+ "year": 2026
+}

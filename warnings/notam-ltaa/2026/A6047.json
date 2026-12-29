@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-30T23:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "drone",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.75,
+   "lon": 34.25,
+   "radius_nm": 13
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T00:01:00Z",
+  "upper": "7500FT AMSL",
+  "upper_fl": 75
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-ltaa/2026/A6047",
+ "issued_at": "2026-12-29T08:44:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "A6047",
+ "positions": [
+  [
+   36.76028,
+   33.99583
+  ],
+  [
+   36.955,
+   34.3075
+  ],
+  [
+   36.7025,
+   34.45944
+  ],
+  [
+   36.53944,
+   34.23472
+  ],
+  [
+   36.76028,
+   33.99583
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT FLT WILL TAKE PLACE ",
+ "text": "A6047/26 NOTAMN\nQ) LTAA/QWULW/IV/BO /W /000/075/3645N03415E013\nA) LTAA B) 2612300001 C) 2703302359\nE) UNMANNED ACFT FLT WILL TAKE PLACE \nAREA: 364537N0335945E 365718N0341827E 364209N0342734E \n363222N0341405E 364537N0335945E\nWITHIN: ADANA MILITARY TMA\nF) SFC G) 7500FT AMSL",
+ "year": 2026
+}

@@ -1,0 +1,54 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-30T03:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.1,
+   "lon": 137.0,
+   "radius_nm": 3
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-30T01:00:00Z",
+  "upper": "1969FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-29T20:05:15Z",
+ "id": "notam-rjjj/2026/U5022",
+ "issued_at": "2026-12-29T09:43:00Z",
+ "last_seen": "2026-12-29T20:05:15Z",
+ "number": "U5022",
+ "positions": [
+  [
+   37.09333,
+   137.01694
+  ],
+  [
+   37.11806,
+   137.00889
+  ],
+  [
+   37.105,
+   136.97861
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-29T20:08:53Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U5022/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/020/3706N13700E003\nA)RJJJ B)2612300100 C)2612300300\nE)UNMANNED ACFT:\n(1)AREA: RADIUS 989M CENTER 370536N1370101E \n(2)AREA: RADIUS 939M CENTER 370705N1370032E \n(3)AREA: RADIUS 523M CENTER 370618N1365843E \n(NANAO-SHI IN ISHIKAWA)\nWT: 1.3KG\nF)SFC G)1969FT AMSL",
+ "year": 2026
+}
