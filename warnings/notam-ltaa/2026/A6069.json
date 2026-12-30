@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T14:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 41.4,
+   "lon": 39.9333,
+   "radius_nm": 9
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "schedule": "0400-1400",
+  "shape": "polygon",
+  "starts_at": "2027-01-12T04:00:00Z",
+  "upper": "1500FT AMSL",
+  "upper_fl": 15
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-ltaa/2026/A6069",
+ "issued_at": "2026-12-30T08:57:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A6069",
+ "positions": [
+  [
+   41.5,
+   39.81667
+  ],
+  [
+   41.31667,
+   39.81667
+  ],
+  [
+   41.31667,
+   40.03333
+  ],
+  [
+   41.5,
+   40.03333
+  ],
+  [
+   41.5,
+   39.81667
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI TRABZON TMA: 413000N0394900E ",
+ "text": "A6069/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/015/4124N03956E009\nA) LTAA B) 2701120400 C) 2701151400\nD) 0400-1400\nE) GUN FIRING WILL TAKE PLACE WI TRABZON TMA: 413000N0394900E \n411900N0394900E 411900N0400200E 413000N0400200E 413000N0394900E\nF) SFC G) 1500FT AMSL",
+ "year": 2026
+}

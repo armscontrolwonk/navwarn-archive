@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-03T20:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "18000FT AMSL",
+  "lower_fl": 180,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.3333,
+   "lon": 38.0,
+   "radius_nm": 51
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T06:00:00Z",
+  "upper": "21000FT AMSL",
+  "upper_fl": 210
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-ltaa/2026/A6061",
+ "issued_at": "2026-12-30T06:50:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A6061",
+ "positions": [
+  [
+   40.66667,
+   37.0
+  ],
+  [
+   40.66667,
+   39.0
+  ],
+  [
+   40.0,
+   39.0
+  ],
+  [
+   40.0,
+   37.0
+  ],
+  [
+   40.66667,
+   37.0
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "PATROL FLIGHT WILL TAKE PLACE.",
+ "text": "A6061/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /180/210/4020N03800E051\nA) LTAA B) 2612310600 C) 2701032059\nE) PATROL FLIGHT WILL TAKE PLACE.\nAREA: 404000N0370000E 404000N0390000E 400000N0390000E \n400000N0370000E 404000N0370000E\nF) 18000FT AMSL G) 21000FT AMSL",
+ "year": 2026
+}

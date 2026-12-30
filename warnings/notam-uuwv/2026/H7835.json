@@ -1,0 +1,95 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-01T23:59:00Z",
+ "extra": {
+  "fir": "UUWV",
+  "kind": "restricted",
+  "location": "UUWV",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.3333,
+   "lon": 44.0,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UUWV",
+  "schedule": "DEC 31 0840-2359, JAN 01 0700-2359",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T08:40:00Z",
+  "upper": "290M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-uuwv/2026/H7835",
+ "issued_at": "2026-12-30T08:56:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "H7835",
+ "positions": [
+  [
+   56.33583,
+   43.96972
+  ],
+  [
+   56.33417,
+   43.97389
+  ],
+  [
+   56.32806,
+   43.96222
+  ],
+  [
+   56.32833,
+   43.97222
+  ],
+  [
+   56.32556,
+   43.97861
+  ],
+  [
+   56.32972,
+   43.98889
+  ],
+  [
+   56.33167,
+   44.00083
+  ],
+  [
+   56.33111,
+   44.00972
+  ],
+  [
+   56.32583,
+   44.04639
+  ],
+  [
+   56.32722,
+   44.01028
+  ],
+  [
+   56.32833,
+   44.00222
+  ],
+  [
+   56.325,
+   43.99833
+  ],
+  [
+   56.32972,
+   43.99167
+  ]
+ ],
+ "series": "notam-uuwv",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:",
+ "text": "H7835/26 NOTAMN\nQ)UUWV/QRTCA/IV/BO/W/000/010/5620N04400E002\nA)UUWV B)2612310840 C)2701012359\nD)DEC 31 0840-2359, JAN 01 0700-2359\nE)AIRSPACE CLSD WI 0.25KM EITHER SIDE OF LINE JOINING POINTS:\n562009N0435811E-562003N0435826E-561941N0435744E-561942N0435820E-\n561932N0435843E-561947N0435920E-561954N0440003E-561952N0440035E-\n561933N0440247E-561938N0440037E-561942N0440008E-561930N0435954E-\n561947N0435930E.\nF)GND  G)290M AMSL",
+ "year": 2026
+}

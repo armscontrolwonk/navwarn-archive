@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T06:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "firing",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.8833,
+   "lon": 132.6167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T00:00:00Z",
+  "upper": "1818FT AMSL",
+  "upper_fl": 19
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-rjjj/2026/U5026",
+ "issued_at": "2026-12-30T12:01:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "U5026",
+ "positions": [
+  [
+   34.87944,
+   132.62028
+  ],
+  [
+   34.88111,
+   132.62389
+  ],
+  [
+   34.88028,
+   132.62694
+  ],
+  [
+   34.87972,
+   132.62722
+  ],
+  [
+   34.87361,
+   132.62222
+  ],
+  [
+   34.87806,
+   132.62028
+  ],
+  [
+   34.87944,
+   132.62028
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:",
+ "text": "U5026/26 NOTAMN\nQ)RJJJ/QWULW/IV/BO/W/000/019/3453N13237E001\nA)RJJJ B)2612310000 C)2612310600\nE)BEYOND VISUAL LINE OF SIGHT UNMANNED ACFT:\nAREA: BOUNDED BY FLW POINTS\n345246N1323713E - 345252N1323726E - 345249N1323737E - 345247N1323738E\n- 345225N1323720E - 345241N1323713E - 345246N1323713E \n(OCHI-GUN IN SHIMANE)\nWT: 1.1KG\nCONTACT INFORMATION: 0856-32-3116\nF)SFC G)1818FT AMSL",
+ "year": 2026
+}

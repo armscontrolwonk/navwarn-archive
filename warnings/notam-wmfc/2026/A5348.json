@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T11:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.1333,
+   "lon": 101.7167,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 2300-1100",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T23:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 6
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-wmfc/2026/A5348",
+ "issued_at": "2026-12-30T07:27:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A5348",
+ "positions": [
+  [
+   3.14389,
+   101.71667
+  ],
+  [
+   3.14278,
+   101.71972
+  ],
+  [
+   3.14083,
+   101.71889
+  ],
+  [
+   3.14139,
+   101.71694
+  ],
+  [
+   3.14333,
+   101.71611
+  ],
+  [
+   3.14389,
+   101.71667
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE COORD: ",
+ "text": "A5348/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/006/0308N10143E001\nA) WMFC B) 2701042300 C) 2701151100 \nD)DLY 2300-1100\nE)UA ACT WILL TAKE PLACE WI THE COORD: \n \n030838.00N 1014300.00E - 030834.00N 1014311.00E -\n030827.00N 1014308.00E - 030829.00N 1014301.00E -\n030836.00N 1014258.00E - 030838.00N 1014300.00E\n\n(THE EXCHANGE 106)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

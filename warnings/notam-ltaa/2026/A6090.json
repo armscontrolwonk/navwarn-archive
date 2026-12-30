@@ -1,0 +1,70 @@
+{
+ "cancels": [],
+ "expires_at": "2026-12-31T16:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "firing",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 42.3333,
+   "lon": 35.9167,
+   "radius_nm": 62
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T09:00:00Z",
+  "upper": "26000FT AMSL",
+  "upper_fl": 260
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-ltaa/2026/A6090",
+ "issued_at": "2026-12-30T15:23:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A6090",
+ "positions": [
+  [
+   42.01278,
+   34.64278
+  ],
+  [
+   42.70278,
+   34.655
+  ],
+  [
+   42.67944,
+   36.8975
+  ],
+  [
+   42.52167,
+   37.26
+  ],
+  [
+   41.75833,
+   36.62417
+  ],
+  [
+   41.61667,
+   35.53333
+  ],
+  [
+   42.01278,
+   34.64278
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "EXERCISE WILL TAKE PLACE(FIRING).",
+ "text": "A6090/26 NOTAMN\nQ) LTAA/QWMLW/IV/BO /W /000/260/4220N03555E062\nA) LTAA B) 2612310900 C) 2612311600\nE) EXERCISE WILL TAKE PLACE(FIRING).\nRMK: AIR FLOW REGULATION NOTAM SHALL BE ISSUED\nAREA(LTTSA-26R): 420046N0343834E 424210N0343918E 424046N0365351E \n423118N0371536E 414530N0363727E 413700N0353200E 420046N0343834E\nWITHIN SINOP TMA\nF) SFC G) 26000FT AMSL",
+ "year": 2026
+}

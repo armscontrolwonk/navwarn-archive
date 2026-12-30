@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-06T10:00:00Z",
+ "extra": {
+  "fir": "UIII",
+  "kind": "restricted",
+  "location": "UIII",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.85,
+   "lon": 104.85,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UIII",
+  "schedule": "DAILY 0200-1000",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T02:00:00Z",
+  "upper": "560M AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-uiii/2026/L8495",
+ "issued_at": "2026-12-30T06:45:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "L8495",
+ "positions": [
+  [
+   51.87444,
+   104.83167
+  ],
+  [
+   51.84528,
+   104.90639
+  ],
+  [
+   51.83083,
+   104.87639
+  ],
+  [
+   51.87056,
+   104.80917
+  ],
+  [
+   51.87444,
+   104.83167
+  ]
+ ],
+ "series": "notam-uiii",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "L8495/26 NOTAMN\nQ)UIII/QRTCA/IV/BO/W/000/020/5151N10451E002\nA)UIII B)2701040200 C)2701061000\nD)DAILY 0200-1000\nE)AIRSPACE CLSD WI AREA:\n515228N1044954E-515043N1045423E-514951N1045235E-\n515214N1044833E-515228N1044954E.\nF)SFC  G)560M AMSL",
+ "year": 2026
+}

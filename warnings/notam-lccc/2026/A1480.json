@@ -1,0 +1,75 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T16:00:00Z",
+ "extra": {
+  "fir": "LCCC",
+  "kind": "restricted",
+  "location": "LCCC",
+  "lower": "FL030",
+  "lower_fl": 30,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 34.1667,
+   "lon": 31.1167,
+   "radius_nm": 44
+  },
+  "qcode": "QRALW",
+  "queried_fir": "LCCC",
+  "schedule": "0500-1600",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T05:00:00Z",
+  "upper": "FL280",
+  "upper_fl": 280
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-lccc/2026/A1480",
+ "issued_at": "2026-12-30T08:25:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A1480",
+ "positions": [
+  [
+   33.99944,
+   31.94194
+  ],
+  [
+   34.0675,
+   31.77778
+  ],
+  [
+   34.19861,
+   31.68944
+  ],
+  [
+   34.5725,
+   31.68778
+  ],
+  [
+   34.73139,
+   30.5825
+  ],
+  [
+   33.70833,
+   30.58333
+  ],
+  [
+   33.51583,
+   31.43722
+  ],
+  [
+   33.99944,
+   31.94194
+  ]
+ ],
+ "series": "notam-lccc",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MILITARY TRAINING FLIGHTS WILL TAKE PLACE IN AREA:",
+ "text": "A1480/26 NOTAMN\nQ) LCCC/QRALW/IV/NBO/W /030/280/3410N03107E044\nA) LCCC B) 2701010500 C) 2701311600\nD) 0500-1600\nE) MILITARY TRAINING FLIGHTS WILL TAKE PLACE IN AREA:\n335958N 0315631E - 340403N 0314640E - 341155N 0314122E -\n343421N 0314116E - 344353N 0303457E - 334230N 0303500E -\n333057N 0312614E - 335958N 0315631E/AH CY AF1/AREA ARIS\nTHE AREA WILL BE ACTIVATED IN REAL TIME THROUGH FULL\nCOORDINATION BETWEEN THE USER AND NICOSIA ACC\nTHE AREA INCLUDES 2000FT VERTICAL BUFFER\nF) FL030 G) FL280",
+ "year": 2026
+}

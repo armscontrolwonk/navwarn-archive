@@ -1,0 +1,62 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-03T20:59:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "exercise",
+  "location": "LTAA",
+  "lower": "31000FT AMSL",
+  "lower_fl": 310,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 40.5,
+   "lon": 38.75,
+   "radius_nm": 64
+  },
+  "qcode": "QWELW",
+  "queried_fir": "LTAA",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T06:00:00Z",
+  "upper": "31000FT AMSL",
+  "upper_fl": 310
+ },
+ "first_seen": "2026-12-30T19:40:16Z",
+ "id": "notam-ltaa/2026/A6060",
+ "issued_at": "2026-12-30T06:47:00Z",
+ "last_seen": "2026-12-30T19:40:16Z",
+ "number": "A6060",
+ "positions": [
+  [
+   40.08333,
+   37.5
+  ],
+  [
+   40.91667,
+   37.5
+  ],
+  [
+   40.91667,
+   40.0
+  ],
+  [
+   40.08333,
+   40.0
+  ],
+  [
+   40.08333,
+   37.5
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2026-12-30T19:43:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRBORNE EARLY WARINING SYSTEM WILL TAKE PLACE",
+ "text": "A6060/26 NOTAMN\nQ) LTAA/QWELW/IV/BO /W /310/310/4030N03845E064\nA) LTAA B) 2612310600 C) 2701032059\nE) AIRBORNE EARLY WARINING SYSTEM WILL TAKE PLACE\nAREA: 400500N0373000E 405500N0373000E 405500N0400000E 400500N0400000E\n400500N0373000E\nF) 31000FT AMSL G) 31000FT AMSL",
+ "year": 2026
+}
