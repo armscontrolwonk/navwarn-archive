@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T15:59:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 2.9333,
+   "lon": 101.3,
+   "radius_nm": 2
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 1600-1559",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T16:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 4
+ },
+ "first_seen": "2026-12-30T06:43:47Z",
+ "id": "notam-wmfc/2026/C0280",
+ "issued_at": "2026-12-30T01:59:00Z",
+ "last_seen": "2026-12-30T06:43:47Z",
+ "number": "C0280",
+ "positions": [
+  [
+   2.98417,
+   101.32972
+  ],
+  [
+   2.97972,
+   101.33944
+  ],
+  [
+   2.96083,
+   101.31833
+  ],
+  [
+   2.90083,
+   101.28556
+  ],
+  [
+   2.90639,
+   101.27556
+  ],
+  [
+   2.96778,
+   101.30972
+  ],
+  [
+   2.98417,
+   101.32972
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-30T06:46:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI THE FLW COORD:",
+ "text": "C0280/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/004/0256N10118E002\nA) WMFC B) 2612311600 C) 2703311559 \nD)DLY 1600-1559\nE)UA ACT WILL TAKE PLACE WI THE FLW COORD:\n\n025903.00N 1011947.00E - 025847.00N 1012022.00E -\n025739.00N 1011906.00E - 025403.00N 1011708.00E -\n025423.00N 1011632.00E - 025804.00N 1011835.00E -\n025903.00N 1011947.00E\n   \n(WESTPORTS MALAYSIA) \nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

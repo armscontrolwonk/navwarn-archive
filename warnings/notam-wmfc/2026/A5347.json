@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T11:00:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "drone",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 3.1333,
+   "lon": 101.6833,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "WMFC",
+  "schedule": "DLY 2300-1100",
+  "shape": "polygon",
+  "starts_at": "2027-01-03T23:00:00Z",
+  "upper": "400FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-30T06:43:47Z",
+ "id": "notam-wmfc/2026/A5347",
+ "issued_at": "2026-12-30T03:01:00Z",
+ "last_seen": "2026-12-30T06:43:47Z",
+ "number": "A5347",
+ "positions": [
+  [
+   3.14917,
+   101.69444
+  ],
+  [
+   3.14917,
+   101.69472
+  ],
+  [
+   3.1475,
+   101.695
+  ],
+  [
+   3.14778,
+   101.69389
+  ],
+  [
+   3.14917,
+   101.69444
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-30T06:46:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UA ACT WILL TAKE PLACE WI FLW COORD:",
+ "text": "A5347/26 NOTAMN\nQ) WMFC/QWULW/IV/BO /W /000/005/0308N10141E001\nA) WMFC B) 2701032300 C) 2701151100 \nD)DLY 2300-1100\nE)UA ACT WILL TAKE PLACE WI FLW COORD:\n\n030857.00N 1014140.00E - 030857.00N 1014141.00E -\n030851.00N 1014142.00E - 030852.00N 1014138.00E -\n030857.00N 1014140.00E\n\n(BANGUNAN SULTAN ABDUL SAMAD)\nF) SFC                             G) 400FT AGL",
+ "year": 2026
+}

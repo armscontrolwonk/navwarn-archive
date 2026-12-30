@@ -1,0 +1,79 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-06T09:00:00Z",
+ "extra": {
+  "fir": "UHHH",
+  "kind": "restricted",
+  "location": "UHHH",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 48.0,
+   "lon": 132.7,
+   "radius_nm": 17
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UHHH",
+  "schedule": "DAILY 0000-0900",
+  "shape": "polygon",
+  "starts_at": "2027-01-05T00:00:00Z",
+  "upper": "1200M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-30T06:43:47Z",
+ "id": "notam-uhhh/2026/Y1966",
+ "issued_at": "2026-12-30T02:18:00Z",
+ "last_seen": "2026-12-30T06:43:47Z",
+ "number": "Y1966",
+ "positions": [
+  [
+   47.93222,
+   132.59111
+  ],
+  [
+   48.05944,
+   132.4575
+  ],
+  [
+   48.195,
+   132.93167
+  ],
+  [
+   48.11444,
+   133.01194
+  ],
+  [
+   47.95861,
+   132.64222
+  ],
+  [
+   47.82139,
+   132.57667
+  ],
+  [
+   47.78917,
+   132.45944
+  ],
+  [
+   47.90222,
+   132.31806
+  ],
+  [
+   47.93222,
+   132.59111
+  ]
+ ],
+ "series": "notam-uhhh",
+ "source": {
+  "fetched_at": "2026-12-30T06:46:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "Y1966/26 NOTAMN\nQ)UHHH/QRTCA/IV/BO/W/000/040/4800N13242E017\nA)UHHH B)2701050000 C)2701060900\nD)DAILY 0000-0900\nE)AIRSPACE CLSD WI AREA:\n475556N1323528E-480334N1322727E-481142N1325554E-480652N1330043E-\n475731N1323832E-474917N1323436E-474721N1322734E-475408N1321905E-\n475556N1323528E.\nF)SFC  G)1200M AMSL",
+ "year": 2026
+}

@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-08T11:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 56.83194,
+    "lon": 124.76944,
+    "radius_nm": 0.38
+   }
+  ],
+  "fir": "UEEE",
+  "kind": "restricted",
+  "location": "UEEE",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 56.8167,
+   "lon": 124.7667,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UEEE",
+  "schedule": "DAILY 0100-1100",
+  "starts_at": "2027-01-03T01:00:00Z",
+  "upper": "1000M AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2026-12-30T06:43:47Z",
+ "id": "notam-ueee/2026/Y1970",
+ "issued_at": "2026-12-30T02:43:00Z",
+ "last_seen": "2026-12-30T06:43:47Z",
+ "number": "Y1970",
+ "positions": [
+  [
+   56.83194,
+   124.76944
+  ]
+ ],
+ "series": "notam-ueee",
+ "source": {
+  "fetched_at": "2026-12-30T06:46:20Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 564955N1244610E.",
+ "text": "Y1970/26 NOTAMN\nQ)UEEE/QRTCA/IV/BO/W/000/040/5649N12446E001\nA)UEEE B)2701030100 C)2701081100\nD)DAILY 0100-1100\nE)AIRSPACE CLSD WI CIRCLE RADIUS 0.7KM CENTRE 564955N1244610E.\nF)SFC  G)1000M AMSL",
+ "year": 2026
+}
