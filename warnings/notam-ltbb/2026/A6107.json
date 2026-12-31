@@ -1,0 +1,63 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-11T16:00:00Z",
+ "extra": {
+  "fir": "LTBB",
+  "kind": "firing",
+  "location": "LTBB",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 36.8167,
+   "lon": 28.4333,
+   "radius_nm": 6
+  },
+  "qcode": "QWMLW",
+  "queried_fir": "LTBB",
+  "schedule": "08 0500-1600, 11 0500-1600",
+  "shape": "polygon",
+  "starts_at": "2027-01-08T05:00:00Z",
+  "upper": "12000FT AMSL",
+  "upper_fl": 120
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-ltbb/2026/A6107",
+ "issued_at": "2026-12-31T09:12:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "A6107",
+ "positions": [
+  [
+   36.88833,
+   28.36389
+  ],
+  [
+   36.88833,
+   28.51111
+  ],
+  [
+   36.75,
+   28.51111
+  ],
+  [
+   36.75,
+   28.36389
+  ],
+  [
+   36.88833,
+   28.36389
+  ]
+ ],
+ "series": "notam-ltbb",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "GUN FIRING WILL TAKE PLACE WI DALAMAN TMA.",
+ "text": "A6107/26 NOTAMN\nQ) LTBB/QWMLW/IV/BO /W /000/120/3649N02826E006\nA) LTBB B) 2701080500 C) 2701111600\nD) 08 0500-1600, 11 0500-1600\nE) GUN FIRING WILL TAKE PLACE WI DALAMAN TMA.\nAREA: 365318N0282150E 365318N0283040E 364500N0283040E \n364500N0282150E 365318N0282150E\nF) SFC G) 12000FT AMSL",
+ "year": 2026
+}

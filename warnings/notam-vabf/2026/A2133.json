@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T14:00:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "restricted",
+  "location": "VABF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.25,
+   "lon": 77.4167,
+   "radius_nm": 20
+  },
+  "qcode": "QRACA",
+  "queried_fir": "VABF",
+  "schedule": "12 13 15 1230-1400",
+  "starts_at": "2027-01-12T12:30:00Z",
+  "upper": "FL050",
+  "upper_fl": 50
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-vabf/2026/A2133",
+ "issued_at": "2026-12-31T10:00:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "A2133",
+ "positions": [
+  [
+   23.24576,
+   77.4139
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE RESERVATION FOR ARMY DAY PARADE WI RADIUS 20NM OF AREA",
+ "text": "A2133/26 NOTAMN\nQ) VABF/QRACA/IV/NBO/W/000/050/2315N07725E020\nA) VABF B) 2701121230 C) 2701151400\nD) 12 13 15 1230-1400\nE) AIRSPACE RESERVATION FOR ARMY DAY PARADE WI RADIUS 20NM OF AREA\n   CENTERED AROUND COORD 231444.75N 0772450.052E\n   PORTION OF ATS ROUTES W10N, W10S, W38, W40, W79, W122, W140, G590,\n   A791 WI THE EX AREA NOT AVBL\nF) GND G) FL050",
+ "year": 2026
+}

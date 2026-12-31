@@ -1,0 +1,74 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-04T10:00:00Z",
+ "extra": {
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 64.4333,
+   "lon": 76.5,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "shape": "polygon",
+  "starts_at": "2027-01-04T05:00:00Z",
+  "upper": "150M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-ustv/2026/E1717",
+ "issued_at": "2026-12-31T09:39:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "E1717",
+ "positions": [
+  [
+   64.44222,
+   76.53694
+  ],
+  [
+   64.43833,
+   76.46056
+  ],
+  [
+   64.42583,
+   76.46806
+  ],
+  [
+   64.4225,
+   76.47222
+  ],
+  [
+   64.42417,
+   76.5025
+  ],
+  [
+   64.42667,
+   76.51889
+  ],
+  [
+   64.43389,
+   76.5325
+  ],
+  [
+   64.44222,
+   76.53694
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI AREA:",
+ "text": "E1717/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6426N07630E002\nA)USTV B)2701040500 C)2701041000\nE)AIRSPACE CLSD WI AREA:\n642632N0763213E-642618N0762738E-642533N0762805E-642521N0762820E-\n642527N0763009E-642536N0763108E-642602N0763157E-642632N0763213E.\nF)SFC  G)150M AMSL",
+ "year": 2026
+}

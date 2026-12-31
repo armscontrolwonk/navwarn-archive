@@ -1,0 +1,46 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T12:30:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "restricted",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 48.25,
+   "lon": 70.1833,
+   "radius_nm": 1
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UACN",
+  "schedule": "DAILY 0330-1230",
+  "starts_at": "2027-01-01T03:30:00Z",
+  "upper": "3000FT AMSL",
+  "upper_fl": 30
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-uacn/2026/K4935",
+ "issued_at": "2026-12-31T12:28:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "K4935",
+ "positions": [
+  [
+   48.25833,
+   70.17639
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPORARY RESTRICTED AREA ACTIVATED",
+ "text": "K4935/26 NOTAMN\nQ) UACN/QRTCA/IV/BO /W /000/030/4815N07011E001\nA) UACN B) 2701010330 C) 2703311230\nD) DAILY 0330-1230\nE) TEMPORARY RESTRICTED AREA ACTIVATED\nWI 0.3 NM RADIUS CENTRED ON 481530N 0701035E.\nF) GND G) 3000FT AMSL",
+ "year": 2026
+}

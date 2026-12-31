@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T15:00:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "other",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 52.6167,
+   "lon": 62.5167,
+   "radius_nm": 1
+  },
+  "qcode": "QWHLW",
+  "queried_fir": "UACN",
+  "schedule": "DAILY 0400-1500",
+  "shape": "polygon",
+  "starts_at": "2027-01-01T04:00:00Z",
+  "upper": "2600FT AMSL",
+  "upper_fl": 26
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-uacn/2026/K4933",
+ "issued_at": "2026-12-31T12:05:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "K4933",
+ "positions": [
+  [
+   52.60611,
+   62.50361
+  ],
+  [
+   52.60833,
+   62.50444
+  ],
+  [
+   52.61167,
+   62.51889
+  ],
+  [
+   52.6075,
+   62.51972
+  ],
+  [
+   52.60472,
+   62.51472
+  ],
+  [
+   52.60611,
+   62.50361
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "BLASTING WILL TAKE PLACE",
+ "text": "K4933/26 NOTAMN\nQ) UACN/QWHLW/IV/M  /W /000/026/5237N06231E001\nA) UACN B) 2701010400 C) 2701311500\nD) DAILY 0400-1500\nE) BLASTING WILL TAKE PLACE\nAREA BOUNDED BY:\n523622N 0623013E - 523630N 0623016E - 523642N 0623108E - \n523627N 0623111E - 523617N 0623053E - 523622N 0623013E.\nF) GND G) 2600FT AMSL",
+ "year": 2026
+}

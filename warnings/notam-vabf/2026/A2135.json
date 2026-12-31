@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T07:00:00Z",
+ "extra": {
+  "fir": "VABF",
+  "kind": "restricted",
+  "location": "VABF",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 23.2833,
+   "lon": 77.25,
+   "radius_nm": 49
+  },
+  "qcode": "QRACA",
+  "queried_fir": "VABF",
+  "schedule": "10 12 13 15 0330-0700",
+  "shape": "polygon",
+  "starts_at": "2027-01-10T03:30:00Z",
+  "upper": "FL140",
+  "upper_fl": 140
+ },
+ "first_seen": "2026-12-31T19:57:08Z",
+ "id": "notam-vabf/2026/A2135",
+ "issued_at": "2026-12-31T10:09:00Z",
+ "last_seen": "2026-12-31T19:57:08Z",
+ "number": "A2135",
+ "positions": [
+  [
+   23.6,
+   76.48333
+  ],
+  [
+   23.28028,
+   76.47917
+  ],
+  [
+   23.13333,
+   76.47917
+  ],
+  [
+   22.85417,
+   76.6
+  ],
+  [
+   22.86667,
+   78.0
+  ],
+  [
+   23.6,
+   78.0
+  ],
+  [
+   23.6,
+   76.48333
+  ]
+ ],
+ "series": "notam-vabf",
+ "source": {
+  "fetched_at": "2026-12-31T19:59:46Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE RESERVATION FOR ARMY DAY PARADE WI THE AREA BOUNDED BY",
+ "text": "A2135/26 NOTAMN\nQ) VABF/QRACA/IV/NBO/W/000/140/2317N07715E049\nA) VABF B) 2701100330 C) 2701150700\nD) 10 12 13 15 0330-0700\nE) AIRSPACE RESERVATION FOR ARMY DAY PARADE WI THE AREA BOUNDED BY\n   COORD:\n   233600N 0762900E- 231649N 0762845E- 230800N 0762845E-\n   225115N 0763600E- 225200N 0780000E- 233600N 0780000E-\n   233600N 0762900E\n   PORTION OF ATS ROUTES W10N, W10S, W38, W40, W79, W122, W140, G590,\n   A791 WI THE EX AREA NOT AVBL\nF) GND G) FL140",
+ "year": 2026
+}
