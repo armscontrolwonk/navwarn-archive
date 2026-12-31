@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-06T05:25:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 65.03861,
+    "lon": 77.75361,
+    "radius_nm": 1.62
+   }
+  ],
+  "fir": "USTV",
+  "kind": "restricted",
+  "location": "USTV",
+  "lower": "10M AMSL",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 65.0333,
+   "lon": 77.75,
+   "radius_nm": 2
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "USTV",
+  "schedule": "DAILY 0510-0525",
+  "starts_at": "2027-01-04T05:10:00Z",
+  "upper": "120M AMSL",
+  "upper_fl": 10
+ },
+ "first_seen": "2026-12-31T06:41:16Z",
+ "id": "notam-ustv/2026/E1695",
+ "issued_at": "2026-12-31T02:56:00Z",
+ "last_seen": "2026-12-31T06:41:16Z",
+ "number": "E1695",
+ "positions": [
+  [
+   65.03861,
+   77.75361
+  ]
+ ],
+ "series": "notam-ustv",
+ "source": {
+  "fetched_at": "2026-12-31T06:44:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 650219N0774513E.",
+ "text": "E1695/26 NOTAMN\nQ)USTV/QRTCA/IV/BO/W/000/010/6502N07745E002\nA)USTV B)2701040510 C)2701060525\nD)DAILY 0510-0525\nE)AIRSPACE CLSD WI CIRCLE RADIUS 3KM CENTRE 650219N0774513E.\nF)10M AMSL  G)120M AMSL",
+ "year": 2026
+}

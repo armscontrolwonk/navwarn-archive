@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-15T15:59:00Z",
+ "extra": {
+  "fir": "WMFC",
+  "kind": "exercise",
+  "location": "WMFC",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 5.6667,
+   "lon": 100.75,
+   "radius_nm": 15
+  },
+  "qcode": "QWELW",
+  "queried_fir": "WMFC",
+  "schedule": "1601-1559",
+  "shape": "polygon",
+  "starts_at": "2027-01-10T16:01:00Z",
+  "upper": "12000FT AMSL",
+  "upper_fl": 120
+ },
+ "first_seen": "2026-12-31T06:41:16Z",
+ "id": "notam-wmfc/2026/A5354",
+ "issued_at": "2026-12-31T01:19:00Z",
+ "last_seen": "2026-12-31T06:41:16Z",
+ "number": "A5354",
+ "positions": [
+  [
+   5.83333,
+   100.66667
+  ],
+  [
+   5.83333,
+   100.91667
+  ],
+  [
+   5.5,
+   100.91667
+  ],
+  [
+   5.5,
+   100.58333
+  ],
+  [
+   5.75,
+   100.58333
+  ],
+  [
+   5.75,
+   100.66667
+  ],
+  [
+   5.83333,
+   100.66667
+  ]
+ ],
+ "series": "notam-wmfc",
+ "source": {
+  "fetched_at": "2026-12-31T06:44:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "MIL EXER WILL TAKE PLACE AT FLW COORD:",
+ "text": "A5354/26 NOTAMN\nQ) WMFC/QWELW/IV/BO /W /000/120/0540N10045E015\nA) WMFC B) 2701101601 C) 2701151559 \nD)1601-1559\nE)MIL EXER WILL TAKE PLACE AT FLW COORD:\n\n055000.00N 1004000.00E-055000.00N 1005500.00E-\n053000.00N 1005500.00E-053000.00N 1003500.00E-\n054500.00N 1003500.00E-054500.00N 1004000.00E-\n055000.00N 1004000.00E\n\n(TELUI KANAN)\n\nF) SFC                             G) 12000FT AMSL",
+ "year": 2026
+}

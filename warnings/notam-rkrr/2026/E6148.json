@@ -1,0 +1,71 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T14:59:00Z",
+ "extra": {
+  "fir": "RKRR",
+  "kind": "restricted",
+  "location": "RKRR",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.0667,
+   "lon": 126.7167,
+   "radius_nm": 5
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "RKRR",
+  "schedule": "DEC 31 1500-1800 2100-2359, JAN 01-31 0000-0900 1300-1800 2100-2359, FEB 01-28 0000-0900 1300-1800 2100-2359, MAR 01-30 0000-0900 1300-1800 2100-2359, 31 0000-0900 1300-1459",
+  "shape": "polygon",
+  "starts_at": "2026-12-31T15:00:00Z",
+  "upper": "500FT AGL",
+  "upper_fl": 5
+ },
+ "first_seen": "2026-12-31T06:41:16Z",
+ "id": "notam-rkrr/2026/E6148",
+ "issued_at": "2026-12-31T01:14:00Z",
+ "last_seen": "2026-12-31T06:41:16Z",
+ "number": "E6148",
+ "positions": [
+  [
+   37.11389,
+   126.70389
+  ],
+  [
+   37.05861,
+   126.77306
+  ],
+  [
+   37.02694,
+   126.77389
+  ],
+  [
+   37.00667,
+   126.74083
+  ],
+  [
+   37.06917,
+   126.71639
+  ],
+  [
+   37.11389,
+   126.68167
+  ],
+  [
+   37.11389,
+   126.70389
+  ]
+ ],
+ "series": "notam-rkrr",
+ "source": {
+  "fetched_at": "2026-12-31T06:44:30Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "TEMPO RESTRICTED AREA ACT AS FLW",
+ "text": "E6148/26 NOTAMN  \nQ)RKRR/QRTCA/IV/BO/W/000/005/3704N12643E005\nA)RKRR B)2612311500 C)2703311459\nD)DEC 31 1500-1800 2100-2359, JAN 01-31 0000-0900 1300-1800 \n2100-2359, FEB 01-28 0000-0900 1300-1800 2100-2359, MAR 01-30 \n0000-0900 1300-1800 2100-2359, 31 0000-0900 1300-1459\nE)TEMPO RESTRICTED AREA ACT AS FLW\nAREA BOUNDED BY THE FOLLOWING\n370650N1264214E-370331N1264623E-370137N1264626E-370024N1264427E-37012\n7N1264304E-370409N1264259E-370650N1264054E-370650N1264214E\nF)SFC G)500FT AGL",
+ "year": 2026
+}
