@@ -1,0 +1,41 @@
+{
+ "cancels": [],
+ "expires_at": "2027-03-31T13:00:00Z",
+ "extra": {
+  "fir": "UACN",
+  "kind": "restricted",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.7333,
+   "lon": 75.4,
+   "radius_nm": 1
+  },
+  "qcode": "QRRCA",
+  "queried_fir": "UACN",
+  "schedule": "DAILY 0700-1300",
+  "starts_at": "2027-01-02T07:00:00Z",
+  "upper": "4000FT AMSL",
+  "upper_fl": 40
+ },
+ "first_seen": "2027-01-01T19:58:03Z",
+ "id": "notam-uacn/2027/K0007",
+ "issued_at": "2027-01-01T12:11:00Z",
+ "last_seen": "2027-01-01T19:58:03Z",
+ "number": "K0007",
+ "positions": [],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2027-01-01T20:01:39Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "RESTRICTED AREA UAR208 ACTIVATED.",
+ "text": "K0007/27 NOTAMN\nQ) UACN/QRRCA/IV/BO /W /000/040/5144N07524E001\nA) UACN B) 2701020700 C) 2703311300\nD) DAILY 0700-1300\nE) RESTRICTED AREA UAR208 ACTIVATED.\nF) GND G) 4000FT AMSL",
+ "year": 2027
+}
