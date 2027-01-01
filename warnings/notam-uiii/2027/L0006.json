@@ -1,0 +1,53 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-12T10:00:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 53.92639,
+    "lon": 119.26167,
+    "radius_nm": 2.16
+   }
+  ],
+  "fir": "UIII",
+  "kind": "restricted",
+  "location": "UIII",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 53.9167,
+   "lon": 119.25,
+   "radius_nm": 3
+  },
+  "qcode": "QRTCA",
+  "queried_fir": "UIII",
+  "schedule": "07-12 0300-1000",
+  "starts_at": "2027-01-07T03:00:00Z",
+  "upper": "1800M AMSL",
+  "upper_fl": 60
+ },
+ "first_seen": "2027-01-01T07:08:08Z",
+ "id": "notam-uiii/2027/L0006",
+ "issued_at": "2027-01-01T03:39:00Z",
+ "last_seen": "2027-01-01T07:08:08Z",
+ "number": "L0006",
+ "positions": [
+  [
+   53.92639,
+   119.26167
+  ]
+ ],
+ "series": "notam-uiii",
+ "source": {
+  "fetched_at": "2027-01-01T07:11:24Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "AIRSPACE CLSD WI CIRCLE RADIUS 4KM CENTRE 535535N1191542E.",
+ "text": "L0006/27 NOTAMN\nQ)UIII/QRTCA/IV/BO/W/000/060/5355N11915E003\nA)UIII B)2701070300 C)2701121000\nD)07-12 0300-1000\nE)AIRSPACE CLSD WI CIRCLE RADIUS 4KM CENTRE 535535N1191542E.\nF)SFC  G)1800M AMSL",
+ "year": 2027
+}
