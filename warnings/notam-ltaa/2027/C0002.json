@@ -1,0 +1,67 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-31T16:00:00Z",
+ "extra": {
+  "fir": "LTAA",
+  "kind": "drone",
+  "location": "LTAA",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 37.7167,
+   "lon": 34.25,
+   "radius_nm": 17
+  },
+  "qcode": "QWULW",
+  "queried_fir": "LTAA",
+  "schedule": "0530-1600",
+  "shape": "polygon",
+  "starts_at": "2027-01-02T05:30:00Z",
+  "upper": "FL145",
+  "upper_fl": 145
+ },
+ "first_seen": "2027-01-02T06:39:35Z",
+ "id": "notam-ltaa/2027/C0002",
+ "issued_at": "2027-01-02T06:27:00Z",
+ "last_seen": "2027-01-02T06:39:35Z",
+ "number": "C0002",
+ "positions": [
+  [
+   37.77111,
+   34.01
+  ],
+  [
+   37.86944,
+   34.52667
+  ],
+  [
+   37.68944,
+   34.53861
+  ],
+  [
+   37.57778,
+   33.97194
+  ],
+  [
+   37.64972,
+   33.93028
+  ],
+  [
+   37.77111,
+   34.01
+  ]
+ ],
+ "series": "notam-ltaa",
+ "source": {
+  "fetched_at": "2027-01-02T06:42:15Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT FLT WILL TAKE PLACE WI: 374616N0340036E ",
+ "text": "C0002/27 NOTAMN\nQ) LTAA/QWULW/IV/BO /W /000/145/3743N03415E017\nA) LTAA B) 2701020530 C) 2701311600\nD) 0530-1600\nE) UNMANNED ACFT FLT WILL TAKE PLACE WI: 374616N0340036E \n375210N0343136E 374122N0343219E 373440N0335819E 373859N0335549E \n374616N0340036E\nF) SFC G) FL145",
+ "year": 2027
+}

@@ -1,0 +1,48 @@
+{
+ "cancels": [
+  "notam-rjjj/2026/U4437"
+ ],
+ "expires_at": "2027-02-23T10:00:00Z",
+ "extra": {
+  "fir": "RJJJ",
+  "kind": "drone",
+  "location": "RJJJ",
+  "lower": "SFC",
+  "lower_fl": 0,
+  "notam_type": "replace",
+  "q_circle": {
+   "lat": 36.6167,
+   "lon": 136.7667,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "RJJJ",
+  "schedule": "02 0118/1000 03-FEB 23 0100/1000",
+  "starts_at": "2027-01-02T01:18:00Z",
+  "upper": "1149FT AMSL",
+  "upper_fl": 12
+ },
+ "first_seen": "2027-01-02T06:39:35Z",
+ "id": "notam-rjjj/2027/U0002",
+ "issued_at": "2027-01-02T01:18:00Z",
+ "last_seen": "2027-01-02T06:39:35Z",
+ "number": "U0002",
+ "positions": [
+  [
+   36.62278,
+   136.77389
+  ]
+ ],
+ "series": "notam-rjjj",
+ "source": {
+  "fetched_at": "2027-01-02T06:42:15Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT:",
+ "text": "U0002/27 NOTAMR U4437/26\nQ)RJJJ/QWULW/IV/BO/W/000/012/3637N13646E001\nA)RJJJ B)2701020118 C)2702231000\nD)02 0118/1000 03-FEB 23 0100/1000\nE)UNMANNED ACFT:\nAREA: RADIUS 337M CENTER 363722N1364626E \n(KANAZAWA-SHI IN ISHIKAWA)\nWT: 0.6KG\nNUMBER: 1000\nF)SFC G)1149FT AMSL",
+ "year": 2027
+}

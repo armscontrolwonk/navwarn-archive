@@ -1,0 +1,52 @@
+{
+ "cancels": [],
+ "expires_at": "2027-01-02T14:30:00Z",
+ "extra": {
+  "circles": [
+   {
+    "lat": 51.15167,
+    "lon": 71.44444,
+    "radius_nm": 0.14
+   }
+  ],
+  "fir": "UACN",
+  "kind": "drone",
+  "location": "UACN",
+  "lower": "GND",
+  "lower_fl": 0,
+  "notam_type": "new",
+  "q_circle": {
+   "lat": 51.15,
+   "lon": 71.45,
+   "radius_nm": 1
+  },
+  "qcode": "QWULW",
+  "queried_fir": "UACN",
+  "starts_at": "2027-01-02T14:00:00Z",
+  "upper": "2000FT AMSL",
+  "upper_fl": 20
+ },
+ "first_seen": "2027-01-02T06:39:35Z",
+ "id": "notam-uacn/2027/K0017",
+ "issued_at": "2027-01-01T20:33:00Z",
+ "last_seen": "2027-01-02T06:39:35Z",
+ "number": "K0017",
+ "positions": [
+  [
+   51.15167,
+   71.44444
+  ]
+ ],
+ "series": "notam-uacn",
+ "source": {
+  "fetched_at": "2027-01-02T06:42:15Z",
+  "name": "daip",
+  "parser_version": 1,
+  "raw_path": "raw/daip/notams.jsonl",
+  "url": "https://www.daip.jcs.mil/daip/mobile/index"
+ },
+ "status": "active",
+ "subject": "UNMANNED ACFT WILL TAKE PLACE AREA RADIUS 0.14 NM CENTER 510906N ",
+ "text": "K0017/27 NOTAMN\nQ) UACN/QWULW/IV/BO /W /000/020/5109N07127E001\nA) UACN B) 2701021400 C) 2701021430\nE) UNMANNED ACFT WILL TAKE PLACE AREA RADIUS 0.14 NM CENTER 510906N \n0712640E\nF) GND G) 2000FT AMSL",
+ "year": 2027
+}
